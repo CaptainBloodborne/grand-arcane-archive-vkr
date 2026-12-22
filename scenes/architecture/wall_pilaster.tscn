@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/production/architecture/meridian_bay/meridian_pilaster.glb" id="Post"]
+
+[node name="Pilaster" type="Node3D"]
+
+[node name="OakPier" parent="." instance=ExtResource("Post")]
+position = Vector3(0, 0, 0.002)

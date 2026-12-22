@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://dbuds1w2t3ap5"]
+
+[ext_resource type="PackedScene" path="res://assets/production/containers/apothecary_190/cabinet.glb" id="model"]
+[ext_resource type="FontFile" path="res://assets/production/containers/apothecary_190/LiberationSerif-Bold.ttf" id="font"]
+[ext_resource type="Script" path="res://scripts/apothecary_plaques.gd" id="ink"]
+[ext_resource type="PackedScene" path="res://staging/containers/apothecary/dragonfire_display.glb" id="bottle"]
+[ext_resource type="Resource" path="res://data/items/potion_fire.tres" id="fire"]
+
+[node name="FullDisplay" type="Node3D"]
+
+[node name="Cabinet" parent="." instance=ExtResource("model")]
+
+[node name="BottomLegend" type="Label3D" parent="."]
+position = Vector3(0, 0.618, 0.1932)
+pixel_size = 0.00033
+modulate = Color(0.22353, 0.10588, 0.06275, 1)
+font = ExtResource("font")
+font_size = 90
+outline_size = 0
+text = "Potion"
+
+[node name="TopLegend" type="Label3D" parent="."]
+position = Vector3(0, 1.258, 0.1932)
+pixel_size = 0.00033
+modulate = Color(0.22353, 0.10588, 0.06275, 1)
+font = ExtResource("font")
+font_size = 90
+outline_size = 0
+text = "Potion"
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 0.938, 0.1932)
+pixel_size = 0.00033
+modulate = Color(0.22353, 0.10588, 0.06275, 1)
+font = ExtResource("font")
+font_size = 90
+outline_size = 0
+text = "Potion"
+script = ExtResource("ink")
+display_item = ExtResource("fire")
+
+[node name="Stock" type="Node3D" parent="."]
+
+[node name="Bottom1" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(-0.42, 0.72, 0.08)
+
+[node name="Bottom2" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(-0.21, 0.72, 0.08)
+
+[node name="Bottom3" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0, 0.72, 0.08)
+
+[node name="Bottom4" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0.21, 0.72, 0.08)
+
+[node name="Bottom5" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0.42, 0.72, 0.08)
+
+[node name="Middle1" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(-0.42, 1.04, 0.08)
+
+[node name="Middle2" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(-0.21, 1.04, 0.08)
+
+[node name="Middle3" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0, 1.04, 0.08)
+
+[node name="Middle4" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0.21, 1.04, 0.08)
+
+[node name="Middle5" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0.42, 1.04, 0.08)
+
+[node name="Top1" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(-0.42, 1.36, 0.08)
+
+[node name="Top2" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(-0.21, 1.36, 0.08)
+
+[node name="Top3" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0, 1.36, 0.08)
+
+[node name="Top4" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0.21, 1.36, 0.08)
+
+[node name="Top5" parent="Stock" instance=ExtResource("bottle")]
+position = Vector3(0.42, 1.36, 0.08)

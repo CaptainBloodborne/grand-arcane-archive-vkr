@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Quarry | reed teal"
+albedo_color = Color(0.24, 0.5, 0.48, 0.42)
+transparency = 1
+cull_mode = 0
+roughness = 0.14
+metallic = 0.0

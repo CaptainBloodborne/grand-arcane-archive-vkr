@@ -1,0 +1,577 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/production/architecture/meridian_nexus/final/meridian_nexus_stage6_1_final.glb" id="1_1a4pe"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/meridian_nexus/mn_globe_atlas.tres" id="2_gqnex"]
+[ext_resource type="Shader" path="res://assets/production/shared/materials/meridian_nexus/stage6/finish.gdshader" id="3_gcxhh"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/meridian_nexus/stage6/glass.tres" id="4_tjqvq"]
+[ext_resource type="Shader" path="res://assets/production/shared/materials/meridian_nexus/stage6/energy.gdshader" id="5_w8hrx"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/meridian_nexus/stage6/teal.tres" id="6_0xgh4"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mtlv7"]
+resource_name = "MN | Antique brass"
+render_priority = 0
+shader = ExtResource("3_gcxhh")
+shader_parameter/linear_albedo = Vector3(0.467784, 0.323143, 0.109462)
+shader_parameter/metal = 0.56
+shader_parameter/rough = 0.34
+shader_parameter/variation = 0.08
+shader_parameter/grain_scale = 16.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qejaw"]
+resource_name = "MN | Aged bronze"
+render_priority = 0
+shader = ExtResource("3_gcxhh")
+shader_parameter/linear_albedo = Vector3(0.119716, 0.087618, 0.049586)
+shader_parameter/metal = 0.42
+shader_parameter/rough = 0.461
+shader_parameter/variation = 0.24
+shader_parameter/grain_scale = 12.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wx2rw"]
+resource_name = "MN5R | Arcane core"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.12, 0.01, 0.7)
+shader_parameter/strength = 0.8
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4tpf0"]
+resource_name = "MN5R | Arcane filament"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.1, 0.01, 0.6)
+shader_parameter/strength = 0.7
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_d36si"]
+resource_name = "MN5R | Arcane accent"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.45, 0.12, 1)
+shader_parameter/strength = 1.6
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vcwfo"]
+resource_name = "MN5R | Arcane node"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.45, 0.1, 1)
+shader_parameter/strength = 1.5
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7we1o"]
+resource_name = "MN5R | Fire molten heart"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(1, 0.48, 0.015)
+shader_parameter/strength = 2.4
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wv20w"]
+resource_name = "MN5R | Fire flame"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.95, 0.06, 0)
+shader_parameter/strength = 0.9
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_m0cql"]
+resource_name = "MN5R | Fire flame hot"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(1, 0.45, 0.01)
+shader_parameter/strength = 1.6
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ty7ua"]
+resource_name = "MN5R | Fire ember"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(1, 0.62, 0.045)
+shader_parameter/strength = 2.0
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w2o10"]
+resource_name = "MN5R | Fire ember dark"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.6, 0.02, 0)
+shader_parameter/strength = 0.6
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l1gkf"]
+resource_name = "MN5R | Frost star heart"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.55, 0.92, 1)
+shader_parameter/strength = 2.0
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dpoyp"]
+resource_name = "MN5R | Frost crystal"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.15, 0.55, 1)
+shader_parameter/strength = 1.5
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tl33v"]
+resource_name = "MN5R | Frost shard"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.08, 0.3, 0.9)
+shader_parameter/strength = 0.9
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0on7n"]
+resource_name = "MN5R | Frost dust"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.7, 0.9, 1)
+shader_parameter/strength = 1.8
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5d24u"]
+resource_name = "MN5R | Nature leaf"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.2, 0.9, 0.04)
+shader_parameter/strength = 1.3
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4elsv"]
+resource_name = "MN5R | Nature seed"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.06, 0.2, 0.01)
+shader_parameter/strength = 0.35
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_r3dlt"]
+resource_name = "MN5R | Nature heart"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.25, 1, 0.08)
+shader_parameter/strength = 1.6
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7fg3v"]
+resource_name = "MN5R | Nature vine"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.06, 0.4, 0.02)
+shader_parameter/strength = 0.7
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_swbed"]
+resource_name = "MN5R | Nature spore"
+render_priority = 0
+shader = ExtResource("5_w8hrx")
+shader_parameter/linear_tint = Vector3(0.7, 1, 0.1)
+shader_parameter/strength = 1.6
+shader_parameter/gain = 0.8
+shader_parameter/noise_scale = null
+shader_parameter/lit_base = null
+shader_parameter/face_gain = null
+shader_parameter/edge_gain = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5y2jx"]
+resource_name = "MN | Limestone"
+render_priority = 0
+shader = ExtResource("3_gcxhh")
+shader_parameter/linear_albedo = Vector3(0.473531, 0.417885, 0.304987)
+shader_parameter/metal = 0.0
+shader_parameter/rough = 0.82
+shader_parameter/variation = 0.085
+shader_parameter/grain_scale = 7.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nn1ok"]
+resource_name = "MN | Bearing race"
+render_priority = 0
+shader = ExtResource("3_gcxhh")
+shader_parameter/linear_albedo = Vector3(0.017642, 0.016807, 0.013702)
+shader_parameter/metal = 0.48
+shader_parameter/rough = 0.36
+shader_parameter/variation = 0.1
+shader_parameter/grain_scale = 16.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fbne2"]
+resource_name = "MN | Limestone recess"
+render_priority = 0
+shader = ExtResource("3_gcxhh")
+shader_parameter/linear_albedo = Vector3(0.296138, 0.258183, 0.184475)
+shader_parameter/metal = 0.0
+shader_parameter/rough = 0.9
+shader_parameter/variation = 0.085
+shader_parameter/grain_scale = 7.0
+
+[node name="MeridianNexusStage6_1" type="Node3D" unique_id=940670284]
+
+[node name="Model" parent="." unique_id=1754152044 instance=ExtResource("1_1a4pe")]
+
+[node name="Globe | Celestial atlas body" parent="Model/Armillary | origin/GlobePivot" parent_id_path=PackedInt32Array(1754152044, 1617262571) index="0" unique_id=32001686]
+surface_material_override/0 = ExtResource("2_gqnex")
+
+[node name="Globe | Equatorial band" parent="Model/Armillary | origin/GlobePivot" parent_id_path=PackedInt32Array(1754152044, 1617262571) index="1" unique_id=1653652953]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Globe | North polar fitting" parent="Model/Armillary | origin/GlobePivot" parent_id_path=PackedInt32Array(1754152044, 1617262571) index="2" unique_id=1906582461]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Globe | South polar fitting" parent="Model/Armillary | origin/GlobePivot" parent_id_path=PackedInt32Array(1754152044, 1617262571) index="3" unique_id=671380372]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Element | Arcane claw setting" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Arcane | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 43165691) index="0" unique_id=1378538239]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Arcane mount arm" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Arcane | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 43165691) index="1" unique_id=1457861155]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Arcane mount shoe" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Arcane | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 43165691) index="2" unique_id=1062312805]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5R | Element | Arcane containment shell" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Arcane | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 43165691) index="3" unique_id=1544563658]
+surface_material_override/0 = ExtResource("4_tjqvq")
+
+[node name="MN5R | Element | Arcane elemental core" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Arcane | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 43165691) index="4" unique_id=1930463662]
+surface_material_override/0 = SubResource("ShaderMaterial_wx2rw")
+surface_material_override/1 = SubResource("ShaderMaterial_4tpf0")
+surface_material_override/2 = SubResource("ShaderMaterial_d36si")
+surface_material_override/3 = SubResource("ShaderMaterial_vcwfo")
+
+[node name="MN5 | Element | Fire claw setting" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Fire | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 1324481531) index="0" unique_id=1496686036]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Fire mount arm" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Fire | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 1324481531) index="1" unique_id=834257760]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Fire mount shoe" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Fire | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 1324481531) index="2" unique_id=1907424594]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5R | Element | Fire containment shell" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Fire | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 1324481531) index="3" unique_id=1152221802]
+surface_material_override/0 = ExtResource("4_tjqvq")
+
+[node name="MN5R | Element | Fire elemental core" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Fire | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 1324481531) index="4" unique_id=1328201715]
+surface_material_override/0 = SubResource("ShaderMaterial_7we1o")
+surface_material_override/1 = SubResource("ShaderMaterial_wv20w")
+surface_material_override/2 = SubResource("ShaderMaterial_m0cql")
+surface_material_override/3 = SubResource("ShaderMaterial_ty7ua")
+surface_material_override/4 = SubResource("ShaderMaterial_w2o10")
+
+[node name="MN5 | Element | Frost claw setting" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Frost | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 974447703) index="0" unique_id=1884825660]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Frost mount arm" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Frost | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 974447703) index="1" unique_id=637965165]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Frost mount shoe" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Frost | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 974447703) index="2" unique_id=1391384940]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5R | Element | Frost containment shell" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Frost | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 974447703) index="3" unique_id=255233892]
+surface_material_override/0 = ExtResource("4_tjqvq")
+
+[node name="MN5R | Element | Frost elemental core" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Frost | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 974447703) index="4" unique_id=1410703896]
+surface_material_override/0 = SubResource("ShaderMaterial_l1gkf")
+surface_material_override/1 = SubResource("ShaderMaterial_dpoyp")
+surface_material_override/2 = SubResource("ShaderMaterial_tl33v")
+surface_material_override/3 = SubResource("ShaderMaterial_0on7n")
+
+[node name="MN5 | Element | Nature claw setting" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Nature | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 322072161) index="0" unique_id=1145712811]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Nature mount arm" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Nature | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 322072161) index="1" unique_id=1073488452]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Element | Nature mount shoe" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Nature | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 322072161) index="2" unique_id=1292602998]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5R | Element | Nature containment shell" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Nature | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 322072161) index="3" unique_id=847173674]
+surface_material_override/0 = ExtResource("4_tjqvq")
+
+[node name="MN5R | Element | Nature elemental core" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Element | Nature | Fixed pivot" parent_id_path=PackedInt32Array(1754152044, 322072161) index="4" unique_id=1104679483]
+surface_material_override/0 = SubResource("ShaderMaterial_5d24u")
+surface_material_override/1 = SubResource("ShaderMaterial_4elsv")
+surface_material_override/2 = SubResource("ShaderMaterial_r3dlt")
+surface_material_override/3 = SubResource("ShaderMaterial_7fg3v")
+surface_material_override/4 = SubResource("ShaderMaterial_swbed")
+
+[node name="MN5 | Guide | Ecliptic roller brackets" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="4" unique_id=1085986468]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Guide | Ecliptic roller wheel A" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="5" unique_id=1812244951]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Guide | Ecliptic roller wheel B" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="6" unique_id=2037684039]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Guide | Oblique roller brackets" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="7" unique_id=705494050]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Guide | Oblique roller wheel A" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="8" unique_id=1053180888]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Guide | Oblique roller wheel B" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="9" unique_id=842390562]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Ring | Ecliptic band" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Pivot | Ecliptic ring" parent_id_path=PackedInt32Array(1754152044, 1752797818) index="0" unique_id=2043120811]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Ring | Ecliptic face keys" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Pivot | Ecliptic ring" parent_id_path=PackedInt32Array(1754152044, 1752797818) index="1" unique_id=1408702263]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Ring | Ecliptic graduations" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Pivot | Ecliptic ring" parent_id_path=PackedInt32Array(1754152044, 1752797818) index="2" unique_id=1007465314]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Ring | Oblique band" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Pivot | Oblique ring" parent_id_path=PackedInt32Array(1754152044, 579331171) index="0" unique_id=2109810535]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Ring | Oblique face keys" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Pivot | Oblique ring" parent_id_path=PackedInt32Array(1754152044, 579331171) index="1" unique_id=1032399671]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Ring | Oblique graduations" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)/MN5 | Pivot | Oblique ring" parent_id_path=PackedInt32Array(1754152044, 579331171) index="2" unique_id=655547446]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Ring | Prime band" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="12" unique_id=715856408]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Ring | Prime face keys" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="13" unique_id=1594912862]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Ring | Prime graduations" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="14" unique_id=358970295]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Ring | Prime outer keys" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="15" unique_id=1092592707]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Spindle | North trunnion" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="16" unique_id=743519912]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Spindle | South trunnion" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="17" unique_id=794403700]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Support | Bearing yoke" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="18" unique_id=1470824541]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+surface_material_override/1 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Support | Central tapered column" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="19" unique_id=54266634]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Support | Lower polar bearing" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="20" unique_id=677942904]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+surface_material_override/1 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="MN5 | Support | North polar seat" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="21" unique_id=1691111603]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Support | Pedestal bearing adapter" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="22" unique_id=2123171609]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Support | South polar seat" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="23" unique_id=1581362124]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="MN5 | Support | Upper bearing bridge" parent="Model/Armillary | origin/MN5 | Pivot | Prime ring (fixed)" parent_id_path=PackedInt32Array(1754152044, 215178669) index="24" unique_id=1263169448]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+surface_material_override/1 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Foundation | Brass cornice band" parent="Model/Foundation | origin" parent_id_path=PackedInt32Array(1754152044, 1331121949) index="0" unique_id=264215469]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Foundation | Brass lower band" parent="Model/Foundation | origin" parent_id_path=PackedInt32Array(1754152044, 1331121949) index="1" unique_id=1213569073]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Foundation | Octagonal plinth" parent="Model/Foundation | origin" parent_id_path=PackedInt32Array(1754152044, 1331121949) index="2" unique_id=1099419929]
+surface_material_override/0 = SubResource("ShaderMaterial_5y2jx")
+
+[node name="Foundation | Top bronze keys" parent="Model/Foundation | origin" parent_id_path=PackedInt32Array(1754152044, 1331121949) index="3" unique_id=367832479]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Abacus" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="0" unique_id=106754285]
+surface_material_override/0 = SubResource("ShaderMaterial_5y2jx")
+
+[node name="Pedestal | Abacus brass fillet" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="1" unique_id=1871110030]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Abacus bronze knops" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="2" unique_id=1010838234]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Bearing bolts" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="3" unique_id=457052359]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Bearing dais" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="4" unique_id=869328843]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Bearing degree ticks" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="5" unique_id=584073049]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Bearing hub" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="6" unique_id=1402503843]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Bearing hub cap" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="7" unique_id=798908915]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Bearing outer lip" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="8" unique_id=647208134]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Bearing outer ring" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="9" unique_id=1914902534]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Bearing race" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="10" unique_id=1101219554]
+surface_material_override/0 = SubResource("ShaderMaterial_nn1ok")
+
+[node name="Pedestal | Bearing spokes" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="11" unique_id=1062805106]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Brass panel borders" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="12" unique_id=464792214]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Bronze collars" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="13" unique_id=270928448]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Bronze reinforcing ribs" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="14" unique_id=1229139206]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Capital bell" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="15" unique_id=78790923]
+surface_material_override/0 = SubResource("ShaderMaterial_5y2jx")
+
+[node name="Pedestal | Capital bronze brackets" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="16" unique_id=1174071314]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Collar bolts" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="17" unique_id=381122106]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Emblem bezel" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="18" unique_id=1666708036]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Emblem bezel_001" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="19" unique_id=1448530983]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Emblem bezel_002" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="20" unique_id=419537059]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Emblem bezel_003" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="21" unique_id=1516540145]
+surface_material_override/0 = SubResource("ShaderMaterial_qejaw")
+
+[node name="Pedestal | Faceted stone core" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="22" unique_id=1633989672]
+surface_material_override/0 = SubResource("ShaderMaterial_5y2jx")
+
+[node name="Pedestal | Foot brass band lower" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="23" unique_id=577015969]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Foot brass band upper" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="24" unique_id=708736985]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Meridian emblem" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="25" unique_id=689728455]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Meridian emblem_001" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="26" unique_id=528487091]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Meridian emblem_002" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="27" unique_id=1101581153]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Meridian emblem_003" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="28" unique_id=126186309]
+surface_material_override/0 = SubResource("ShaderMaterial_mtlv7")
+
+[node name="Pedestal | Raised stone tablets" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="29" unique_id=1704807976]
+surface_material_override/0 = SubResource("ShaderMaterial_5y2jx")
+
+[node name="Pedestal | Splayed foot" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="30" unique_id=2085304967]
+surface_material_override/0 = SubResource("ShaderMaterial_5y2jx")
+
+[node name="Pedestal | Stone recessed panels" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="31" unique_id=113806952]
+surface_material_override/0 = SubResource("ShaderMaterial_fbne2")
+
+[node name="Pedestal | Teal enamel panels" parent="Model/Pedestal | origin" parent_id_path=PackedInt32Array(1754152044, 469882348) index="32" unique_id=1309137250]
+surface_material_override/0 = ExtResource("6_0xgh4")
+
+[editable path="Model"]

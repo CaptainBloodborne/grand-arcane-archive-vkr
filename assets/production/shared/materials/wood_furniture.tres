@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cvq8m0kiikjcm" path="res://assets/production/shared/textures/hinoki_planks_diff_2k.jpg" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://cqiq15a7om328" path="res://assets/production/shared/textures/hinoki_planks_nor_gl_2k.jpg" id="2_nor"]
+[ext_resource type="Texture2D" uid="uid://p2vh2h1lww4l" path="res://assets/production/shared/textures/hinoki_planks_rough_2k.jpg" id="3_rgh"]
+
+[resource]
+resource_name = "wood_furniture"
+albedo_color = Color(0.85, 0.75, 0.65, 1)
+albedo_texture = ExtResource("1_tex")
+roughness = 0.8
+roughness_texture = ExtResource("3_rgh")
+normal_enabled = true
+normal_scale = 1.0
+normal_texture = ExtResource("2_nor")
+uv1_scale = Vector3(1, 1, 1)

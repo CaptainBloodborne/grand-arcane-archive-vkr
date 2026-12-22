@@ -1,0 +1,50 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_qa_combined_v1",
+  "generated_utc": "2026-12-12T20:33:37.971799+00:00",
+  "reports": [
+    {
+      "file": "meridian_nexus_stage2_refinement_c1_smooth_qa.json",
+      "source": "meridian_nexus/meridian_nexus_stage2_refinement_c1_smooth.blend",
+      "assigned_candidate": "candidate_01_smooth",
+      "target_sha256": "3911407a4768c572d16c659c962323eea81932dcacb821a9ebc3b07abb1714b3",
+      "target_size_bytes": 1814786,
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_c2_balanced_qa.json",
+      "source": "meridian_nexus/meridian_nexus_stage2_refinement_c2_balanced.blend",
+      "assigned_candidate": "candidate_02_balanced",
+      "target_sha256": "ba36773641789bf8648103b59f0bb9f961c84723fb92f3ffc2a9aed7ca0af952",
+      "target_size_bytes": 1813896,
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_c3_rich_qa.json",
+      "source": "meridian_nexus/meridian_nexus_stage2_refinement_c3_rich.blend",
+      "assigned_candidate": "candidate_03_rich",
+      "target_sha256": "a7b6d9aefae42238bef2bddec9fc73e5b317d14f6398c2f12ec3af016b799482",
+      "target_size_bytes": 1814786,
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_qa.json",
+      "source": "meridian_nexus/meridian_nexus_stage2_refinement.blend",
+      "assigned_candidate": "candidate_01_smooth",
+      "target_sha256": "b64bef97c4e28606353201916426aa9744e631bea2227b6cb81abc417b3f8c71",
+      "target_size_bytes": 1814438,
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    }
+  ],
+  "report_count": 4,
+  "total_checks": 136,
+  "passed": true,
+  "failures": []
+}

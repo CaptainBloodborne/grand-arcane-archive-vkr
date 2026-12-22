@@ -1,0 +1,3317 @@
+{
+  "source": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5_revision1.blend",
+  "source_sha256": "139b89f87968f150e3166fe5e296664c89051354dd0ef04a57c57c4e9ea6f658",
+  "export": {
+    "path": "staging/environment/nexus/stage6/meridian_nexus_stage6.glb",
+    "sha256": "d6b73b3d57e31b071dd9a482d116a2498f4ffaf617c6acc84b78a2d04e9f9fc6",
+    "bytes": 12394200,
+    "node_count": 97,
+    "mesh_count": 86,
+    "material_count": 26,
+    "primitive_count": 125,
+    "triangle_count": 192256
+  },
+  "objects": [
+    {
+      "name": "Foundation | origin",
+      "parent": null,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Foundation | Brass cornice band",
+      "parent": "Foundation | origin",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 448,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Foundation | Brass lower band",
+      "parent": "Foundation | origin",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 448,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Foundation | Octagonal plinth",
+      "parent": "Foundation | origin",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Limestone"
+      ],
+      "triangles": 2188,
+      "source_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Foundation | Top bronze keys",
+      "parent": "Foundation | origin",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 864,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | origin",
+      "parent": null,
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Pedestal | Abacus",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Limestone"
+      ],
+      "triangles": 444,
+      "source_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Abacus brass fillet",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 448,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Abacus bronze knops",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 1792,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing bolts",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 864,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing dais",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 892,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing degree ticks",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 2592,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing hub",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 768,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing hub cap",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 768,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing outer lip",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 1536,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing outer ring",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 1536,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing race",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Bearing race"
+      ],
+      "triangles": 1536,
+      "source_slots": [
+        "MN | Bearing race"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing spokes",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 864,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Brass panel borders",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 3456,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bronze collars",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 824,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bronze reinforcing ribs",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 9936,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Capital bell",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Limestone"
+      ],
+      "triangles": 636,
+      "source_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Capital bronze brackets",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 2928,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Collar bolts",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 2624,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 768,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel.001",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 768,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel.002",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 768,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel.003",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 768,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Faceted stone core",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Limestone"
+      ],
+      "triangles": 2556,
+      "source_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Foot brass band lower",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 448,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Foot brass band upper",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 448,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.6864168643951416,
+        1.6700000762939453,
+        -0.28432315587997437
+      ],
+      "basis": [
+        [
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 3004,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem.001",
+      "parent": "Pedestal | origin",
+      "origin": [
+        -0.28432315587997437,
+        1.6700000762939453,
+        -0.6864168643951416
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 3004,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem.002",
+      "parent": "Pedestal | origin",
+      "origin": [
+        -0.6864168643951416,
+        1.6700000762939453,
+        0.28432315587997437
+      ],
+      "basis": [
+        [
+          0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.7071067690849304,
+          0.0,
+          0.7071067690849304
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 3004,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem.003",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.28432315587997437,
+        1.6700000762939453,
+        0.6864168643951416
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 3004,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Raised stone tablets",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Limestone"
+      ],
+      "triangles": 432,
+      "source_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Splayed foot",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Limestone"
+      ],
+      "triangles": 876,
+      "source_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Stone recessed panels",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Limestone recess"
+      ],
+      "triangles": 432,
+      "source_slots": [
+        "MN | Limestone recess"
+      ]
+    },
+    {
+      "name": "Pedestal | Teal enamel panels",
+      "parent": "Pedestal | origin",
+      "origin": [
+        0.0,
+        0.7200000286102295,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Meridian teal"
+      ],
+      "triangles": 432,
+      "source_slots": [
+        "MN | Meridian teal"
+      ]
+    },
+    {
+      "name": "Armillary | origin",
+      "parent": null,
+      "origin": [
+        0.0,
+        2.6500000953674316,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "GlobePivot",
+      "parent": "Armillary | origin",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Globe | Celestial atlas body",
+      "parent": "GlobePivot",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum"
+      ],
+      "triangles": 25280,
+      "source_slots": [
+        "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum"
+      ]
+    },
+    {
+      "name": "Globe | Equatorial band",
+      "parent": "GlobePivot",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 2784,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Globe | North polar fitting",
+      "parent": "GlobePivot",
+      "origin": [
+        0.0,
+        5.019999980926514,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 1824,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Globe | South polar fitting",
+      "parent": "GlobePivot",
+      "origin": [
+        0.0,
+        3.1399998664855957,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -8.742277657347586e-08
+        ],
+        [
+          0.0,
+          8.742277657347586e-08,
+          -1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 1824,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Pivot | Prime ring (fixed)",
+      "parent": "Armillary | origin",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.0294629027594056e-07,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -3.0294629027594056e-07
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        -3.0294629027594056e-07,
+        1.0
+      ]
+    },
+    {
+      "name": "MN5 | Element | Arcane mount arm",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.7201733589172363,
+        5.215946674346924,
+        0.0729999989271164
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 148,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Arcane mount shoe",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.7201733589172363,
+        5.215946674346924,
+        0.0430000014603138
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 176,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Arcane | Fixed pivot",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.6517549753189087,
+        5.108028888702393,
+        0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "MN5 | Element | Arcane claw setting",
+      "parent": "MN5 | Element | Arcane | Fixed pivot",
+      "origin": [
+        0.6517549753189087,
+        5.108028888702393,
+        0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 2172,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Arcane containment shell",
+      "parent": "MN5 | Element | Arcane | Fixed pivot",
+      "origin": [
+        0.6517549753189087,
+        5.108028888702393,
+        0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Containment glass"
+      ],
+      "triangles": 3968,
+      "source_slots": [
+        "MN5R | Containment glass"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Arcane elemental core",
+      "parent": "MN5 | Element | Arcane | Fixed pivot",
+      "origin": [
+        0.6517549753189087,
+        5.108028888702393,
+        0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Arcane core",
+        "MN5R | Arcane filament",
+        "MN5R | Arcane accent",
+        "MN5R | Arcane node"
+      ],
+      "triangles": 5880,
+      "source_slots": [
+        "MN5R | Arcane core",
+        "MN5R | Arcane filament",
+        "MN5R | Arcane accent",
+        "MN5R | Arcane node"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Fire mount arm",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -1.2022866010665894,
+        4.682936191558838,
+        0.0729999989271164
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 148,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Fire mount shoe",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -1.2022866010665894,
+        4.682936191558838,
+        0.0430000014603138
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 176,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Fire | Fixed pivot",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -1.2024580240249634,
+        4.6830220222473145,
+        0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "MN5 | Element | Fire claw setting",
+      "parent": "MN5 | Element | Fire | Fixed pivot",
+      "origin": [
+        -1.2024580240249634,
+        4.6830220222473145,
+        0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 2172,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Fire containment shell",
+      "parent": "MN5 | Element | Fire | Fixed pivot",
+      "origin": [
+        -1.2024580240249634,
+        4.6830220222473145,
+        0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Containment glass"
+      ],
+      "triangles": 3968,
+      "source_slots": [
+        "MN5R | Containment glass"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Fire elemental core",
+      "parent": "MN5 | Element | Fire | Fixed pivot",
+      "origin": [
+        -1.2024580240249634,
+        4.6830220222473145,
+        0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Fire molten heart",
+        "MN5R | Fire flame",
+        "MN5R | Fire flame hot",
+        "MN5R | Fire ember",
+        "MN5R | Fire ember dark"
+      ],
+      "triangles": 15560,
+      "source_slots": [
+        "MN5R | Fire molten heart",
+        "MN5R | Fire flame",
+        "MN5R | Fire flame hot",
+        "MN5R | Fire ember",
+        "MN5R | Fire ember dark"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Frost mount arm",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        1.2022863626480103,
+        3.4770631790161133,
+        -0.0729999989271164
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 148,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Frost mount shoe",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        1.2022863626480103,
+        3.4770631790161133,
+        -0.0430000014603138
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 176,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Frost | Fixed pivot",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        1.2024580240249634,
+        3.4769771099090576,
+        -0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "MN5 | Element | Frost claw setting",
+      "parent": "MN5 | Element | Frost | Fixed pivot",
+      "origin": [
+        1.2024580240249634,
+        3.4769771099090576,
+        -0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 2172,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Frost containment shell",
+      "parent": "MN5 | Element | Frost | Fixed pivot",
+      "origin": [
+        1.2024580240249634,
+        3.4769771099090576,
+        -0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Containment glass"
+      ],
+      "triangles": 3968,
+      "source_slots": [
+        "MN5R | Containment glass"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Frost elemental core",
+      "parent": "MN5 | Element | Frost | Fixed pivot",
+      "origin": [
+        1.2024580240249634,
+        3.4769771099090576,
+        -0.26036500930786133
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Frost star heart",
+        "MN5R | Frost crystal",
+        "MN5R | Frost shard",
+        "MN5R | Frost dust"
+      ],
+      "triangles": 3604,
+      "source_slots": [
+        "MN5R | Frost star heart",
+        "MN5R | Frost crystal",
+        "MN5R | Frost shard",
+        "MN5R | Frost dust",
+        "MN5R | Frost mist"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Nature mount arm",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -0.7201733589172363,
+        2.9440531730651855,
+        -0.0729999989271164
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 148,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Nature mount shoe",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -0.7201733589172363,
+        2.9440531730651855,
+        -0.0430000014603138
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 176,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Element | Nature | Fixed pivot",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -0.6517549753189087,
+        3.051970958709717,
+        -0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "name": "MN5 | Element | Nature claw setting",
+      "parent": "MN5 | Element | Nature | Fixed pivot",
+      "origin": [
+        -0.6517549753189087,
+        3.051970958709717,
+        -0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 2172,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Nature containment shell",
+      "parent": "MN5 | Element | Nature | Fixed pivot",
+      "origin": [
+        -0.6517549753189087,
+        3.051970958709717,
+        -0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Containment glass"
+      ],
+      "triangles": 3968,
+      "source_slots": [
+        "MN5R | Containment glass"
+      ]
+    },
+    {
+      "name": "MN5R | Element | Nature elemental core",
+      "parent": "MN5 | Element | Nature | Fixed pivot",
+      "origin": [
+        -0.6517549753189087,
+        3.051970958709717,
+        -0.6290500164031982
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN5R | Nature leaf",
+        "MN5R | Nature seed",
+        "MN5R | Nature heart",
+        "MN5R | Nature vine",
+        "MN5R | Nature spore"
+      ],
+      "triangles": 9140,
+      "source_slots": [
+        "MN5R | Nature leaf",
+        "MN5R | Nature seed",
+        "MN5R | Nature heart",
+        "MN5R | Nature vine",
+        "MN5R | Nature spore"
+      ]
+    },
+    {
+      "name": "MN5 | Guide | Ecliptic roller brackets",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 768,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Guide | Ecliptic roller wheel A",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        1.2901546955108643,
+        3.9244332313537598,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9945889115333557,
+          -0.08999553322792053,
+          -0.05190126225352287
+        ],
+        [
+          -0.103889100253582,
+          -0.8615790009498596,
+          -0.49688035249710083
+        ],
+        [
+          -1.602954924351252e-08,
+          0.49958372116088867,
+          -0.8662666082382202
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 192,
+      "axis": [
+        -0.10388902574777603,
+        -0.8615784049034119,
+        -0.4968799948692322
+      ],
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Guide | Ecliptic roller wheel B",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -1.2901546955108643,
+        4.23556661605835,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9945889115333557,
+          -0.08999553322792053,
+          -0.05190126225352287
+        ],
+        [
+          -0.103889100253582,
+          -0.8615790009498596,
+          -0.49688035249710083
+        ],
+        [
+          -1.602954924351252e-08,
+          0.49958372116088867,
+          -0.8662666082382202
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 192,
+      "axis": [
+        -0.10388902574777603,
+        -0.8615784049034119,
+        -0.4968799948692322
+      ],
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Guide | Oblique roller brackets",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 776,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Guide | Oblique roller wheel A",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.5847508311271667,
+        3.067183494567871,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9075902700424194,
+          -0.11213807761669159,
+          0.4046046733856201
+        ],
+        [
+          -0.4198569655418396,
+          -0.2424052208662033,
+          0.8746199607849121
+        ],
+        [
+          2.4943155096934788e-08,
+          -0.9636727571487427,
+          -0.26708659529685974
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 192,
+      "axis": [
+        -0.4198569059371948,
+        -0.24240519106388092,
+        0.8746198415756226
+      ],
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Guide | Oblique roller wheel B",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        -0.5847508311271667,
+        5.092816352844238,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9075902700424194,
+          -0.11213807761669159,
+          0.4046046733856201
+        ],
+        [
+          -0.4198569655418396,
+          -0.2424052208662033,
+          0.8746199607849121
+        ],
+        [
+          2.4943155096934788e-08,
+          -0.9636727571487427,
+          -0.26708659529685974
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 192,
+      "axis": [
+        -0.4198569059371948,
+        -0.24240519106388092,
+        0.8746198415756226
+      ],
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Pivot | Ecliptic ring",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9945889115333557,
+          -0.08999553322792053,
+          -0.05190126225352287
+        ],
+        [
+          -0.103889100253582,
+          -0.8615790009498596,
+          -0.49688035249710083
+        ],
+        [
+          -1.602954924351252e-08,
+          0.49958372116088867,
+          -0.8662666082382202
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        -0.10388902574777603,
+        -0.8615784049034119,
+        -0.4968799948692322
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Ecliptic band",
+      "parent": "MN5 | Pivot | Ecliptic ring",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9945889115333557,
+          -0.08999553322792053,
+          -0.05190126225352287
+        ],
+        [
+          -0.103889100253582,
+          -0.8615790009498596,
+          -0.49688035249710083
+        ],
+        [
+          -1.602954924351252e-08,
+          0.49958372116088867,
+          -0.8662666082382202
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 3840,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Ecliptic face keys",
+      "parent": "MN5 | Pivot | Ecliptic ring",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9945889115333557,
+          -0.08999553322792053,
+          -0.05190126225352287
+        ],
+        [
+          -0.103889100253582,
+          -0.8615790009498596,
+          -0.49688035249710083
+        ],
+        [
+          -1.602954924351252e-08,
+          0.49958372116088867,
+          -0.8662666082382202
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 288,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Ecliptic graduations",
+      "parent": "MN5 | Pivot | Ecliptic ring",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9945889115333557,
+          -0.08999553322792053,
+          -0.05190126225352287
+        ],
+        [
+          -0.103889100253582,
+          -0.8615790009498596,
+          -0.49688035249710083
+        ],
+        [
+          -1.602954924351252e-08,
+          0.49958372116088867,
+          -0.8662666082382202
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 2304,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Pivot | Oblique ring",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9075902700424194,
+          -0.11213807761669159,
+          0.4046046733856201
+        ],
+        [
+          -0.4198569655418396,
+          -0.2424052208662033,
+          0.8746199607849121
+        ],
+        [
+          2.4943155096934788e-08,
+          -0.9636727571487427,
+          -0.26708659529685974
+        ]
+      ],
+      "materials": [],
+      "triangles": 0,
+      "axis": [
+        -0.4198569059371948,
+        -0.24240519106388092,
+        0.8746198415756226
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Oblique band",
+      "parent": "MN5 | Pivot | Oblique ring",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9075902700424194,
+          -0.11213807761669159,
+          0.4046046733856201
+        ],
+        [
+          -0.4198569655418396,
+          -0.2424052208662033,
+          0.8746199607849121
+        ],
+        [
+          2.4943155096934788e-08,
+          -0.9636727571487427,
+          -0.26708659529685974
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 3840,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Oblique face keys",
+      "parent": "MN5 | Pivot | Oblique ring",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9075902700424194,
+          -0.11213807761669159,
+          0.4046046733856201
+        ],
+        [
+          -0.4198569655418396,
+          -0.2424052208662033,
+          0.8746199607849121
+        ],
+        [
+          2.4943155096934788e-08,
+          -0.9636727571487427,
+          -0.26708659529685974
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 288,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Oblique graduations",
+      "parent": "MN5 | Pivot | Oblique ring",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          0.9075902700424194,
+          -0.11213807761669159,
+          0.4046046733856201
+        ],
+        [
+          -0.4198569655418396,
+          -0.2424052208662033,
+          0.8746199607849121
+        ],
+        [
+          2.4943155096934788e-08,
+          -0.9636727571487427,
+          -0.26708659529685974
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 2304,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Prime band",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.0294629027594056e-07,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -3.0294629027594056e-07
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 4244,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Prime face keys",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.0294629027594056e-07,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -3.0294629027594056e-07
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 144,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Prime graduations",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.0294629027594056e-07,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -3.0294629027594056e-07
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 1272,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Ring | Prime outer keys",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        4.079999923706055,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -3.0294629027594056e-07,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          -3.0294629027594056e-07
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 48,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Spindle | North trunnion",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        5.02400016784668,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 1148,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Spindle | South trunnion",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        3.0,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "triangles": 380,
+      "source_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Support | Bearing yoke",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        2.7699999809265137,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze",
+        "MN | Antique brass"
+      ],
+      "triangles": 2928,
+      "source_slots": [
+        "MN | Aged bronze",
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Support | Central tapered column",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        2.7279999256134033,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 2768,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Support | Lower polar bearing",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        2.9600000381469727,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze",
+        "MN | Antique brass"
+      ],
+      "triangles": 3072,
+      "source_slots": [
+        "MN | Aged bronze",
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "MN5 | Support | North polar seat",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        5.041999816894531,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 1536,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Support | Pedestal bearing adapter",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        2.7100000381469727,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 3200,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Support | South polar seat",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        3.059999942779541,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "triangles": 1536,
+      "source_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "MN5 | Support | Upper bearing bridge",
+      "parent": "MN5 | Pivot | Prime ring (fixed)",
+      "origin": [
+        0.0,
+        5.360000133514404,
+        0.0
+      ],
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "materials": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ],
+      "triangles": 3948,
+      "source_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    }
+  ]
+}

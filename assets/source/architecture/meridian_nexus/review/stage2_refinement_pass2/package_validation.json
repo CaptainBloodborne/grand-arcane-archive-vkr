@@ -1,0 +1,977 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_pass2_package_validation_v1",
+  "generated_utc": "2026-12-12T21:46:26.758938+00:00",
+  "checks": [
+    {
+      "check": "render manifest records the intended full-resolution Pass 2 run",
+      "pass": true,
+      "detail": {
+        "engine": "CYCLES",
+        "resolution": [
+          1600,
+          1600
+        ],
+        "samples": 48,
+        "device": "CPU",
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast"
+      }
+    },
+    {
+      "check": "render manifest defines the required and supporting Pass 2 views",
+      "pass": true,
+      "detail": [
+        "01_full_monument_three_quarter",
+        "02_full_monument_front_orthographic",
+        "03_globe_isolated_front",
+        "04_globe_isolated_three_quarter",
+        "05_globe_isolated_rear",
+        "06_atlas_detail_closeup",
+        "07_full_monument_5m",
+        "08_globe_isolated_left_three_quarter",
+        "09_flattened_atlas"
+      ]
+    },
+    {
+      "check": "three required view sets and eight square renders per variant exist",
+      "pass": true,
+      "detail": "3 x (8 square + 1 atlas) images checked"
+    },
+    {
+      "check": "all fifteen variant texture maps exist at the authored resolutions",
+      "pass": true,
+      "detail": "15 maps checked"
+    },
+    {
+      "check": "the three flattened atlases are distinct authored maps",
+      "pass": true,
+      "detail": {
+        "variant_a_moderate": "44046736eb0508f39b5b52b867ea5296f3df4d17c23fb06780194adcf40845de",
+        "variant_b_balanced": "6adad1ca2e6bed6a22a640c7ba64eed8381caf95c7f2c8243b7fb24b50a4c27f",
+        "variant_c_maximum": "d9504b223641c43e31ac2db8464fa9b982a02e591a56246483ce7edafe4e1dcc"
+      }
+    },
+    {
+      "check": "texture summary hashes, seams and artwork counts match the authored files",
+      "pass": true,
+      "detail": "3 variants / 15 files / counts pass"
+    },
+    {
+      "check": "all three sources preserve the nine C2 groups and meet density limits",
+      "pass": true,
+      "detail": {
+        "variant_a_moderate": {
+          "groups": 15,
+          "stars": 96,
+          "isolated": 48,
+          "annotations": 10,
+          "support": 5,
+          "view_counts": {
+            "front": 5,
+            "right_three_quarter": 5,
+            "right": 5,
+            "rear": 6,
+            "left": 5,
+            "left_three_quarter": 5
+          },
+          "hierarchy": {
+            "primary": 13,
+            "secondary": 41,
+            "background": 42,
+            "glow": 13
+          }
+        },
+        "variant_b_balanced": {
+          "groups": 17,
+          "stars": 107,
+          "isolated": 52,
+          "annotations": 14,
+          "support": 9,
+          "view_counts": {
+            "front": 6,
+            "right_three_quarter": 6,
+            "right": 5,
+            "rear": 6,
+            "left": 6,
+            "left_three_quarter": 7
+          },
+          "hierarchy": {
+            "primary": 15,
+            "secondary": 44,
+            "background": 48,
+            "glow": 15
+          }
+        },
+        "variant_c_maximum": {
+          "groups": 19,
+          "stars": 117,
+          "isolated": 56,
+          "annotations": 18,
+          "support": 13,
+          "view_counts": {
+            "front": 7,
+            "right_three_quarter": 7,
+            "right": 6,
+            "rear": 6,
+            "left": 6,
+            "left_three_quarter": 7
+          },
+          "hierarchy": {
+            "primary": 17,
+            "secondary": 47,
+            "background": 53,
+            "glow": 17
+          }
+        }
+      }
+    },
+    {
+      "check": "variant, per-view, atlas and C2 gameplay comparison sheets are complete",
+      "pass": true,
+      "detail": "17 sheets checked"
+    },
+    {
+      "check": "approved Stage 2 source is unchanged",
+      "pass": true,
+      "detail": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d"
+    },
+    {
+      "check": "final renders postdate the Pass 2 working blend and all variant atlases",
+      "pass": true,
+      "detail": {
+        "oldest_render": "2026-12-12T21:33:59.132025+00:00",
+        "newest_source": "2026-12-12T21:31:46.068031+00:00"
+      }
+    },
+    {
+      "check": "all four Pass 2 Blender QA reports pass",
+      "pass": true,
+      "detail": [
+        {
+          "file": "meridian_nexus_stage2_refinement_pass2_a_moderate_qa.json",
+          "assigned_variant": "variant_a_moderate",
+          "passed": true,
+          "checks": 36,
+          "failures": []
+        },
+        {
+          "file": "meridian_nexus_stage2_refinement_pass2_b_balanced_qa.json",
+          "assigned_variant": "variant_b_balanced",
+          "passed": true,
+          "checks": 36,
+          "failures": []
+        },
+        {
+          "file": "meridian_nexus_stage2_refinement_pass2_c_maximum_qa.json",
+          "assigned_variant": "variant_c_maximum",
+          "passed": true,
+          "checks": 36,
+          "failures": []
+        },
+        {
+          "file": "meridian_nexus_stage2_refinement_pass2_qa.json",
+          "assigned_variant": "variant_b_balanced",
+          "passed": true,
+          "checks": 36,
+          "failures": []
+        }
+      ]
+    }
+  ],
+  "passed": true,
+  "failures": [],
+  "render_manifest": {
+    "settings": {
+      "engine": "CYCLES",
+      "resolution": [
+        1600,
+        1600
+      ],
+      "samples": 48,
+      "device": "CPU",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast"
+    },
+    "views": [
+      "01_full_monument_three_quarter",
+      "02_full_monument_front_orthographic",
+      "03_globe_isolated_front",
+      "04_globe_isolated_three_quarter",
+      "05_globe_isolated_rear",
+      "06_atlas_detail_closeup",
+      "07_full_monument_5m",
+      "08_globe_isolated_left_three_quarter",
+      "09_flattened_atlas"
+    ],
+    "required_views": [
+      "01_full_monument_three_quarter",
+      "02_full_monument_front_orthographic",
+      "03_globe_isolated_front",
+      "04_globe_isolated_three_quarter",
+      "05_globe_isolated_rear",
+      "06_atlas_detail_closeup",
+      "09_flattened_atlas"
+    ],
+    "render_times_seconds": {
+      "variant_a_moderate": {
+        "01_full_monument_three_quarter": 27.66,
+        "02_full_monument_front_orthographic": 24.36,
+        "03_globe_isolated_front": 26.96,
+        "04_globe_isolated_three_quarter": 27.18,
+        "05_globe_isolated_rear": 25.95,
+        "06_atlas_detail_closeup": 27.75,
+        "07_full_monument_5m": 26.39,
+        "08_globe_isolated_left_three_quarter": 26.62
+      },
+      "variant_b_balanced": {
+        "01_full_monument_three_quarter": 27.4,
+        "02_full_monument_front_orthographic": 24.52,
+        "03_globe_isolated_front": 26.31,
+        "04_globe_isolated_three_quarter": 26.16,
+        "05_globe_isolated_rear": 25.35,
+        "06_atlas_detail_closeup": 27.49,
+        "07_full_monument_5m": 25.87,
+        "08_globe_isolated_left_three_quarter": 25.9
+      },
+      "variant_c_maximum": {
+        "01_full_monument_three_quarter": 26.89,
+        "02_full_monument_front_orthographic": 24.18,
+        "03_globe_isolated_front": 25.96,
+        "04_globe_isolated_three_quarter": 25.71,
+        "05_globe_isolated_rear": 25.48,
+        "06_atlas_detail_closeup": 27.32,
+        "07_full_monument_5m": 25.82,
+        "08_globe_isolated_left_three_quarter": 25.88
+      }
+    },
+    "image_rows": [
+      {
+        "variant": "variant_a_moderate",
+        "view": "01_full_monument_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.318,
+          45.257,
+          42.555
+        ],
+        "stdev_rgb": [
+          51.272,
+          47.451,
+          43.327
+        ]
+      },
+      {
+        "variant": "variant_a_moderate",
+        "view": "02_full_monument_front_orthographic",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.291,
+          27.917,
+          25.464
+        ],
+        "stdev_rgb": [
+          52.196,
+          47.789,
+          42.337
+        ]
+      },
+      {
+        "variant": "variant_a_moderate",
+        "view": "03_globe_isolated_front",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          22.942,
+          41.555,
+          51.536
+        ],
+        "stdev_rgb": [
+          28.988,
+          33.379,
+          39.046
+        ]
+      },
+      {
+        "variant": "variant_a_moderate",
+        "view": "04_globe_isolated_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          31.123,
+          46.959,
+          54.955
+        ],
+        "stdev_rgb": [
+          32.391,
+          34.975,
+          39.563
+        ]
+      },
+      {
+        "variant": "variant_a_moderate",
+        "view": "05_globe_isolated_rear",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.075,
+          43.295,
+          49.679
+        ],
+        "stdev_rgb": [
+          33.107,
+          36.978,
+          40.662
+        ]
+      },
+      {
+        "variant": "variant_a_moderate",
+        "view": "06_atlas_detail_closeup",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          32.827,
+          68.149,
+          87.791
+        ],
+        "stdev_rgb": [
+          29.926,
+          20.974,
+          19.827
+        ]
+      },
+      {
+        "variant": "variant_a_moderate",
+        "view": "09_flattened_atlas",
+        "size": [
+          4096,
+          2048
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.423,
+          62.062,
+          82.881
+        ],
+        "stdev_rgb": [
+          11.465,
+          8.39,
+          4.469
+        ]
+      },
+      {
+        "variant": "variant_b_balanced",
+        "view": "01_full_monument_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.34,
+          45.273,
+          42.566
+        ],
+        "stdev_rgb": [
+          51.281,
+          47.465,
+          43.339
+        ]
+      },
+      {
+        "variant": "variant_b_balanced",
+        "view": "02_full_monument_front_orthographic",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.308,
+          27.928,
+          25.471
+        ],
+        "stdev_rgb": [
+          52.206,
+          47.801,
+          42.348
+        ]
+      },
+      {
+        "variant": "variant_b_balanced",
+        "view": "03_globe_isolated_front",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          23.023,
+          41.611,
+          51.571
+        ],
+        "stdev_rgb": [
+          29.076,
+          33.44,
+          39.08
+        ]
+      },
+      {
+        "variant": "variant_b_balanced",
+        "view": "04_globe_isolated_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          31.123,
+          46.959,
+          54.953
+        ],
+        "stdev_rgb": [
+          32.39,
+          34.974,
+          39.562
+        ]
+      },
+      {
+        "variant": "variant_b_balanced",
+        "view": "05_globe_isolated_rear",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.075,
+          43.295,
+          49.677
+        ],
+        "stdev_rgb": [
+          33.105,
+          36.977,
+          40.661
+        ]
+      },
+      {
+        "variant": "variant_b_balanced",
+        "view": "06_atlas_detail_closeup",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.22,
+          68.436,
+          87.989
+        ],
+        "stdev_rgb": [
+          30.254,
+          21.154,
+          19.882
+        ]
+      },
+      {
+        "variant": "variant_b_balanced",
+        "view": "09_flattened_atlas",
+        "size": [
+          4096,
+          2048
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.554,
+          62.158,
+          82.932
+        ],
+        "stdev_rgb": [
+          12.039,
+          8.805,
+          4.681
+        ]
+      },
+      {
+        "variant": "variant_c_maximum",
+        "view": "01_full_monument_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.341,
+          45.273,
+          42.565
+        ],
+        "stdev_rgb": [
+          51.28,
+          47.465,
+          43.339
+        ]
+      },
+      {
+        "variant": "variant_c_maximum",
+        "view": "02_full_monument_front_orthographic",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.32,
+          27.936,
+          25.475
+        ],
+        "stdev_rgb": [
+          52.212,
+          47.807,
+          42.352
+        ]
+      },
+      {
+        "variant": "variant_c_maximum",
+        "view": "03_globe_isolated_front",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          23.062,
+          41.635,
+          51.586
+        ],
+        "stdev_rgb": [
+          29.117,
+          33.461,
+          39.088
+        ]
+      },
+      {
+        "variant": "variant_c_maximum",
+        "view": "04_globe_isolated_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          31.355,
+          47.113,
+          55.051
+        ],
+        "stdev_rgb": [
+          32.618,
+          35.132,
+          39.638
+        ]
+      },
+      {
+        "variant": "variant_c_maximum",
+        "view": "05_globe_isolated_rear",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.108,
+          43.32,
+          49.698
+        ],
+        "stdev_rgb": [
+          33.126,
+          36.999,
+          40.681
+        ]
+      },
+      {
+        "variant": "variant_c_maximum",
+        "view": "06_atlas_detail_closeup",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.195,
+          68.417,
+          87.978
+        ],
+        "stdev_rgb": [
+          30.214,
+          21.126,
+          19.87
+        ]
+      },
+      {
+        "variant": "variant_c_maximum",
+        "view": "09_flattened_atlas",
+        "size": [
+          4096,
+          2048
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.69,
+          62.258,
+          82.99
+        ],
+        "stdev_rgb": [
+          12.568,
+          9.199,
+          4.913
+        ]
+      }
+    ]
+  },
+  "texture_hashes": {
+    "textures/stage2_refinement_pass2/variant_a_moderate/globe_basecolor.png": "44046736eb0508f39b5b52b867ea5296f3df4d17c23fb06780194adcf40845de",
+    "textures/stage2_refinement_pass2/variant_a_moderate/globe_emission_mask.png": "5d741efc785fc956bc557d38643ccbe9839275a7c87b06bd2983c9d0fa3ed4ac",
+    "textures/stage2_refinement_pass2/variant_a_moderate/globe_roughness.png": "cb903753aecfd36132cc4da0dd4ab4f0a0979a53ce4fcd5eb0a190ef9f0a6460",
+    "textures/stage2_refinement_pass2/variant_a_moderate/globe_metallic.png": "a1f9febebc20c13dac96c2ee5b525a49d8c927262da15eb00a3ff838aa17369d",
+    "textures/stage2_refinement_pass2/variant_a_moderate/globe_normal.png": "ab5cb6909f295b93dab9eb1555eab4dbd3b148e150d18e19abfdeb60453489f3",
+    "textures/stage2_refinement_pass2/variant_b_balanced/globe_basecolor.png": "6adad1ca2e6bed6a22a640c7ba64eed8381caf95c7f2c8243b7fb24b50a4c27f",
+    "textures/stage2_refinement_pass2/variant_b_balanced/globe_emission_mask.png": "d7599fd5b796c4135e6b2c993c13c1d7f8ea5c3f1835cb2a76bcdc710f57c379",
+    "textures/stage2_refinement_pass2/variant_b_balanced/globe_roughness.png": "06dc411a587af2b116ad4fddb03300afc791f3cfc2361a4a846fa6fae29452c9",
+    "textures/stage2_refinement_pass2/variant_b_balanced/globe_metallic.png": "a3317347d653382af33ceb04aa570ce6d05badeec6e2812bccae7162b7851a1d",
+    "textures/stage2_refinement_pass2/variant_b_balanced/globe_normal.png": "5763d81dc99d9457d713919d50ec2947cedbbb2b49114e763aa7abcedd3b6c6c",
+    "textures/stage2_refinement_pass2/variant_c_maximum/globe_basecolor.png": "d9504b223641c43e31ac2db8464fa9b982a02e591a56246483ce7edafe4e1dcc",
+    "textures/stage2_refinement_pass2/variant_c_maximum/globe_emission_mask.png": "56ac10ae8c36c70a55cea708fe8800871fb44975db06e7cd1e9a6c3a6999522f",
+    "textures/stage2_refinement_pass2/variant_c_maximum/globe_roughness.png": "df13560ea54ad184c048e85d218352ff368dc319a68b28caee00c4b7ef9cc7c4",
+    "textures/stage2_refinement_pass2/variant_c_maximum/globe_metallic.png": "b7fa57487e06a7a1c7f6d9cfd5f5788baea8d5d0c657d7c42b05ca6bec425b64",
+    "textures/stage2_refinement_pass2/variant_c_maximum/globe_normal.png": "dcf5411f800f47cd5683f09c797b57142c04f1fcb63d5ba2c4d0f933e30921d5"
+  },
+  "flattened_atlas_hashes": {
+    "variant_a_moderate": "44046736eb0508f39b5b52b867ea5296f3df4d17c23fb06780194adcf40845de",
+    "variant_b_balanced": "6adad1ca2e6bed6a22a640c7ba64eed8381caf95c7f2c8243b7fb24b50a4c27f",
+    "variant_c_maximum": "d9504b223641c43e31ac2db8464fa9b982a02e591a56246483ce7edafe4e1dcc"
+  },
+  "contact_sheets": {
+    "contact_sheet_variant_a_moderate.png": {
+      "size": [
+        2880,
+        1440
+      ],
+      "mean_rgb": [
+        30.189,
+        40.369,
+        44.9
+      ]
+    },
+    "contact_sheet_variant_b_balanced.png": {
+      "size": [
+        2880,
+        1440
+      ],
+      "mean_rgb": [
+        30.292,
+        40.448,
+        44.957
+      ]
+    },
+    "contact_sheet_variant_c_maximum.png": {
+      "size": [
+        2880,
+        1440
+      ],
+      "mean_rgb": [
+        30.368,
+        40.511,
+        45.01
+      ]
+    },
+    "contact_sheet_variant_a_moderate_large.png": {
+      "size": [
+        2544,
+        1272
+      ],
+      "mean_rgb": [
+        30.263,
+        40.501,
+        45.06
+      ]
+    },
+    "contact_sheet_variant_b_balanced_large.png": {
+      "size": [
+        2544,
+        1272
+      ],
+      "mean_rgb": [
+        30.367,
+        40.582,
+        45.119
+      ]
+    },
+    "contact_sheet_variant_c_maximum_large.png": {
+      "size": [
+        2544,
+        1272
+      ],
+      "mean_rgb": [
+        30.443,
+        40.645,
+        45.172
+      ]
+    },
+    "comparison_01_full_monument_three_quarter.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        41.356,
+        40.477,
+        38.178
+      ]
+    },
+    "comparison_02_full_monument_front_orthographic.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        26.533,
+        26.402,
+        24.151
+      ]
+    },
+    "comparison_03_globe_isolated_front.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        22.107,
+        37.382,
+        45.494
+      ]
+    },
+    "comparison_04_globe_isolated_three_quarter.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        28.947,
+        41.919,
+        48.394
+      ]
+    },
+    "comparison_05_globe_isolated_rear.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        26.278,
+        38.75,
+        43.931
+      ]
+    },
+    "comparison_06_atlas_detail_closeup.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        30.37,
+        59.31,
+        75.317
+      ]
+    },
+    "comparison_07_full_monument_5m.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        40.985,
+        39.859,
+        36.658
+      ]
+    },
+    "comparison_08_globe_isolated_left_three_quarter.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        26.283,
+        40.417,
+        48.67
+      ]
+    },
+    "contact_sheet_variant_comparison.png": {
+      "size": [
+        1596,
+        4256
+      ],
+      "mean_rgb": [
+        30.122,
+        40.4,
+        44.995
+      ]
+    },
+    "contact_sheet_atlas_comparison.png": {
+      "size": [
+        1432,
+        2294
+      ],
+      "mean_rgb": [
+        31.977,
+        57.566,
+        76.136
+      ]
+    },
+    "comparison_5m_with_c2.png": {
+      "size": [
+        2880,
+        720
+      ],
+      "mean_rgb": [
+        40.863,
+        39.743,
+        36.557
+      ]
+    }
+  },
+  "qa": [
+    {
+      "file": "meridian_nexus_stage2_refinement_pass2_a_moderate_qa.json",
+      "assigned_variant": "variant_a_moderate",
+      "passed": true,
+      "checks": 36,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_pass2_b_balanced_qa.json",
+      "assigned_variant": "variant_b_balanced",
+      "passed": true,
+      "checks": 36,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_pass2_c_maximum_qa.json",
+      "assigned_variant": "variant_c_maximum",
+      "passed": true,
+      "checks": 36,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_pass2_qa.json",
+      "assigned_variant": "variant_b_balanced",
+      "passed": true,
+      "checks": 36,
+      "failures": []
+    }
+  ],
+  "sources": {
+    "variant_a_moderate": {
+      "groups": 15,
+      "stars": 96,
+      "isolated": 48,
+      "annotations": 10,
+      "support": 5,
+      "view_counts": {
+        "front": 5,
+        "right_three_quarter": 5,
+        "right": 5,
+        "rear": 6,
+        "left": 5,
+        "left_three_quarter": 5
+      },
+      "hierarchy": {
+        "primary": 13,
+        "secondary": 41,
+        "background": 42,
+        "glow": 13
+      }
+    },
+    "variant_b_balanced": {
+      "groups": 17,
+      "stars": 107,
+      "isolated": 52,
+      "annotations": 14,
+      "support": 9,
+      "view_counts": {
+        "front": 6,
+        "right_three_quarter": 6,
+        "right": 5,
+        "rear": 6,
+        "left": 6,
+        "left_three_quarter": 7
+      },
+      "hierarchy": {
+        "primary": 15,
+        "secondary": 44,
+        "background": 48,
+        "glow": 15
+      }
+    },
+    "variant_c_maximum": {
+      "groups": 19,
+      "stars": 117,
+      "isolated": 56,
+      "annotations": 18,
+      "support": 13,
+      "view_counts": {
+        "front": 7,
+        "right_three_quarter": 7,
+        "right": 6,
+        "rear": 6,
+        "left": 6,
+        "left_three_quarter": 7
+      },
+      "hierarchy": {
+        "primary": 17,
+        "secondary": 47,
+        "background": 53,
+        "glow": 17
+      }
+    }
+  },
+  "git_status": ["Historical checkout details omitted."]
+}

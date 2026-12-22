@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://drxxy5w28lhak"]
+
+[ext_resource type="Script" uid="uid://byhy15xidfyu8" path="res://scripts/slot.gd" id="1_c24ra"]
+[ext_resource type="Material" uid="uid://wpyudu2ymv86" path="res://assets/production/shared/materials/highlight_material_slot.tres" id="2_khion"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_we06s"]
+size = Vector3(0.12, 0.28, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_we06s"]
+size = Vector3(0.12, 0.28, 0.22)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e8h5k"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0)
+
+[node name="Slot" type="Area3D" unique_id=183931454]
+collision_layer = 8
+script = ExtResource("1_c24ra")
+highlight_material = ExtResource("2_khion")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=914848596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+shape = SubResource("BoxShape3D_we06s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1509183099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+mesh = SubResource("BoxMesh_we06s")
+surface_material_override/0 = SubResource("StandardMaterial3D_e8h5k")

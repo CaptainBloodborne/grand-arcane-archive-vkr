@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://d30yuj3pmxsjj"]
+
+[ext_resource type="Script" uid="uid://cl14aa4lj7d4p" path="res://scripts/title.gd" id="1_y7k74"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_we06s"]
+font_size = 48
+
+[node name="Title" type="Control" unique_id=1250699064]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1112.0
+offset_bottom = -608.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y7k74")
+game_scene = "uid://b8ou7xlx8da2t"
+
+[node name="Background" type="ColorRect" parent="." unique_id=581770092]
+layout_mode = 0
+offset_right = 1154.0
+offset_bottom = 646.0
+color = Color(0.9411765, 0.62352943, 0.6117647, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1830451746]
+layout_mode = 0
+offset_right = 1155.0
+offset_bottom = 649.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=318227595]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=258953181]
+layout_mode = 2
+text = "Tidy Up!"
+label_settings = SubResource("LabelSettings_we06s")
+
+[node name="PlayButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1763734702]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "Play"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=488187993]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "Quit"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

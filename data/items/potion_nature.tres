@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"potion_nature"
+display_name = "Verdant Tonic"
+category = 1
+element = 2
+rarity = 2
+color = Color(0.3, 0.7, 0.3, 1)
+size_class = 0
+shape = 1
+size = Vector3(0.07, 0.16, 0.07)

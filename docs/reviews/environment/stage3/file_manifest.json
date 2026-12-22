@@ -1,0 +1,428 @@
+{
+  "schema": "meridian_nexus_stage3_file_manifest_v1",
+  "generated_utc": "2026-12-13T10:55:52+00:00",
+  "stage": "3.1-3.3",
+  "status": "Technically verified in an isolated preview; human visual acceptance PENDING; production promotion NOT AUTHORIZED.",
+  "file_count": 47,
+  "groups": {
+    "Production export": {
+      "count": 1,
+      "bytes": 4906964
+    },
+    "Approved runtime textures": {
+      "count": 5,
+      "bytes": 1802333
+    },
+    "Godot materials": {
+      "count": 7,
+      "bytes": 2548
+    },
+    "Scenes and runtime scripts": {
+      "count": 4,
+      "bytes": 8803
+    },
+    "Export and validation tools": {
+      "count": 4,
+      "bytes": 54489
+    },
+    "Review package": {
+      "count": 4,
+      "bytes": 65051
+    },
+    "Review renders": {
+      "count": 11,
+      "bytes": 12172076
+    },
+    "Review logs": {
+      "count": 11,
+      "bytes": 28075
+    }
+  },
+  "source_reference": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+    "bytes": 1849935,
+    "sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343",
+    "modified_by_stage3": false,
+    "hash_verified_before_and_after_export": true
+  },
+  "runtime_import": {
+    "glb": {
+      "path": "assets/models/architecture/meridian_nexus/meridian_nexus_stage3.glb",
+      "importer": "scene",
+      "ensure_tangents": true,
+      "generate_lods": true,
+      "create_shadow_meshes": true,
+      "light_baking": 1
+    },
+    "textures": {
+      "compress_mode": 2,
+      "compress_mode_meaning": "VRAM compression",
+      "mipmaps_generate": true,
+      "detect_3d_compress_to": 0,
+      "normal_map_compress_mode": 1,
+      "original_pngs_preserved": true
+    }
+  },
+  "validation": {
+    "stage3_checker": {
+      "status": "PASS",
+      "checks": 86,
+      "failed": 0,
+      "command": "godot --headless --fixed-fps 60 --path . --script res://tools/check_meridian_nexus_stage3.gd",
+      "exit_code": 0,
+      "evidence": "review/stage3/logs/check_stage3.log"
+    },
+    "headless_import": {
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "godot --headless --path . --import",
+      "evidence": "review/stage3/logs/import.log",
+      "note": "Same pre-existing Tripo addon port error as baseline; no new import errors."
+    },
+    "mvp_smoke": {
+      "status": "PASS",
+      "checks": 55,
+      "exit_code": 0,
+      "command": "godot --headless --path . res://tests/smoke.tscn",
+      "evidence": "review/stage3/logs/smoke.log",
+      "note": "Same pre-existing shutdown diagnostics as baseline: 68 leaked ObjectDB instances, 2 resources in use."
+    },
+    "sandbox_routes": {
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "godot --headless --fixed-fps 60 --path . --script res://tools/check_sandbox_routes.gd",
+      "evidence": "review/stage3/logs/sandbox_routes.log"
+    },
+    "meridian_structural_review": {
+      "status": "PASS",
+      "checks": 21,
+      "exit_code": 0,
+      "command": "godot --headless --fixed-fps 60 --path . --script res://tools/check_meridian_nexus_review.gd",
+      "evidence": "review/stage3/logs/meridian_review.log"
+    },
+    "sandbox_gameplay": {
+      "status": "FAIL",
+      "exit_code": 1,
+      "command": "godot --headless --fixed-fps 60 --path . --script res://tests/check_level_sandbox.gd",
+      "evidence": "review/stage3/logs/sandbox_gameplay.log",
+      "note": "Pre-existing baseline failure, unchanged: 7 shelves / 9 slots / 8 items against expected 6 shelves / 8 slots. Stage 3 adds zero shelves, slots or items."
+    },
+    "existing_review_preview": {
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "godot --headless --path . --quit-after 10 res://scenes/previews/meridian_nexus_review.tscn",
+      "evidence": "review/stage3/logs/preview_existing_review.log"
+    },
+    "stage3_review_preview": {
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "godot --headless --path . --quit-after 10 res://scenes/previews/meridian_nexus_stage3_review.tscn",
+      "evidence": "review/stage3/logs/preview_stage3_review.log",
+      "note": "Reported STAGE3 MATERIALS applied_surfaces=43 with zero missing overrides."
+    },
+    "review_capture": {
+      "status": "PASS",
+      "exit_code": 0,
+      "renders": 11,
+      "command": "godot --path . --resolution 1920x1080 --script res://tools/capture_meridian_nexus_stage3.gd",
+      "evidence": "review/stage3/logs/capture.log"
+    },
+    "performance_sample": {
+      "status": "PASS",
+      "exit_code": 0,
+      "command": "godot --path . --resolution 1920x1080 --script res://tools/benchmark_meridian_nexus_stage3.gd",
+      "evidence": "review/stage3/logs/performance.log",
+      "note": "Measurement only; no frame-rate threshold was defined. Values are evidence, not acceptance thresholds."
+    }
+  },
+  "excluded_generated_metadata": [
+    "*.uid",
+    "*.import",
+    ".gdignore",
+    ".godot/"
+  ],
+  "files": [
+    {
+      "group": "Production export",
+      "path": "assets/models/architecture/meridian_nexus/meridian_nexus_stage3.glb",
+      "bytes": 4906964,
+      "sha256": "d71f819891f8cd5f89be68742ee30a083a8ac0f18a1b05f1477de10617e1f7a0"
+    },
+    {
+      "group": "Approved runtime textures",
+      "path": "assets/models/architecture/meridian_nexus/textures/globe_basecolor.png",
+      "bytes": 898050,
+      "sha256": "d9504b223641c43e31ac2db8464fa9b982a02e591a56246483ce7edafe4e1dcc"
+    },
+    {
+      "group": "Approved runtime textures",
+      "path": "assets/models/architecture/meridian_nexus/textures/globe_emission_mask.png",
+      "bytes": 401719,
+      "sha256": "56ac10ae8c36c70a55cea708fe8800871fb44975db06e7cd1e9a6c3a6999522f"
+    },
+    {
+      "group": "Approved runtime textures",
+      "path": "assets/models/architecture/meridian_nexus/textures/globe_metallic.png",
+      "bytes": 46155,
+      "sha256": "b7fa57487e06a7a1c7f6d9cfd5f5788baea8d5d0c657d7c42b05ca6bec425b64"
+    },
+    {
+      "group": "Approved runtime textures",
+      "path": "assets/models/architecture/meridian_nexus/textures/globe_normal.png",
+      "bytes": 294484,
+      "sha256": "dcf5411f800f47cd5683f09c797b57142c04f1fcb63d5ba2c4d0f933e30921d5"
+    },
+    {
+      "group": "Approved runtime textures",
+      "path": "assets/models/architecture/meridian_nexus/textures/globe_roughness.png",
+      "bytes": 161925,
+      "sha256": "df13560ea54ad184c048e85d218352ff368dc319a68b28caee00c4b7ef9cc7c4"
+    },
+    {
+      "group": "Godot materials",
+      "path": "materials/meridian_nexus/mn_aged_bronze.tres",
+      "bytes": 199,
+      "sha256": "54a1c6e9993615e252376d42b021794d868e485e432e87051d94090b7538476f"
+    },
+    {
+      "group": "Godot materials",
+      "path": "materials/meridian_nexus/mn_antique_brass.tres",
+      "bytes": 242,
+      "sha256": "c9de42d0dbdafd81f2e664688de2a9fd5527501a8b40ee8bb7ed50775cbe2bd9"
+    },
+    {
+      "group": "Godot materials",
+      "path": "materials/meridian_nexus/mn_bearing_race.tres",
+      "bytes": 198,
+      "sha256": "42f63bad5b05db1838775b1f9f214420da9242a837a9d87672130572407b2329"
+    },
+    {
+      "group": "Godot materials",
+      "path": "materials/meridian_nexus/mn_globe_atlas.tres",
+      "bytes": 1249,
+      "sha256": "efc57b34702ab7bd3cdb3adc63dab02dd8d578566c5a99efb9685fc4b9d54150"
+    },
+    {
+      "group": "Godot materials",
+      "path": "materials/meridian_nexus/mn_limestone_recess.tres",
+      "bytes": 200,
+      "sha256": "58c14eff14a10dd7332572d99f5a0050b35f445756c514915f3beb4ddbd6aa25"
+    },
+    {
+      "group": "Godot materials",
+      "path": "materials/meridian_nexus/mn_limestone.tres",
+      "bytes": 194,
+      "sha256": "5e0d8996a9d73f6fb4ab1763da849cf62be10b6d7aba622f410fbb3c24bd2c05"
+    },
+    {
+      "group": "Godot materials",
+      "path": "materials/meridian_nexus/mn_meridian_teal.tres",
+      "bytes": 266,
+      "sha256": "5f464553e5597aa782ac4a942a643a2168e5f411d474366d5bbd04282248989e"
+    },
+    {
+      "group": "Scenes and runtime scripts",
+      "path": "scenes/architecture/meridian_nexus_stage3.tscn",
+      "bytes": 416,
+      "sha256": "e6f7a6994feb51018ba94c6ecb0c719aa7883ffba66d416ceb2d687b874d2dda"
+    },
+    {
+      "group": "Scenes and runtime scripts",
+      "path": "scenes/previews/meridian_nexus_stage3_review.tscn",
+      "bytes": 4957,
+      "sha256": "0d7ed52cc6906a293f65e78e851c9c91d9c2e667379a6c084f5fba8dde37d458"
+    },
+    {
+      "group": "Scenes and runtime scripts",
+      "path": "scripts/meridian_nexus_stage3_materials.gd",
+      "bytes": 1653,
+      "sha256": "9411a4b4fcd188b6379a38906e5d8f4c92c4eb7648d8c6a3de06537c87e854d6"
+    },
+    {
+      "group": "Scenes and runtime scripts",
+      "path": "scripts/meridian_nexus_stage3_review.gd",
+      "bytes": 1777,
+      "sha256": "ea9bcb211120aecfeee6d25b0999437d8145caedd9e7454263d20d93effba9b4"
+    },
+    {
+      "group": "Export and validation tools",
+      "path": "tools/blender/export_meridian_nexus_stage3.py",
+      "bytes": 15102,
+      "sha256": "bfe52d811476ddf7228aa64af2db00562846669ac1448ceac33f5b95882c05c8"
+    },
+    {
+      "group": "Export and validation tools",
+      "path": "tools/check_meridian_nexus_stage3.gd",
+      "bytes": 28181,
+      "sha256": "cc247c63cd899a30c66d3ec9cce1ac01e542ec91bf3efd350f74562bbef48484"
+    },
+    {
+      "group": "Export and validation tools",
+      "path": "tools/capture_meridian_nexus_stage3.gd",
+      "bytes": 5533,
+      "sha256": "61c98a4b3ce6dd49909b68a774579b18740d978a9f94af57e78302a0699c5cd8"
+    },
+    {
+      "group": "Export and validation tools",
+      "path": "tools/benchmark_meridian_nexus_stage3.gd",
+      "bytes": 5673,
+      "sha256": "badc2a5e51ce25c6ff6650e1bbd58120ced3dc3ad20bb91ab180c2e0043b3c45"
+    },
+    {
+      "group": "Review package",
+      "path": "review/stage3/README.md",
+      "bytes": 3158,
+      "sha256": "cbdb40f14e6cd7249b0efb0dae3d27943b30cd12039dc9ce10ecd3fc0e00cf70"
+    },
+    {
+      "group": "Review package",
+      "path": "review/stage3/TECHNICAL_REPORT.md",
+      "bytes": 17062,
+      "sha256": "985c1bff4a0321eac53bd7aa44a7277f40e511b32f9daf5919a0fd47e205ab34"
+    },
+    {
+      "group": "Review package",
+      "path": "review/stage3/export_manifest.json",
+      "bytes": 41772,
+      "sha256": "0fafb636025c23198243e7da89e78a93cc670d5e2b5c088d410b5f46340c5d1a"
+    },
+    {
+      "group": "Review package",
+      "path": "review/stage3/performance.json",
+      "bytes": 3059,
+      "sha256": "4d3065c6609528f87eabd60615b729082a82401d3ace34d40502c5b248509f0d"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/01_stage3_5m.png",
+      "bytes": 863132,
+      "sha256": "1145396b18ea58d7931af87881711352f86d134e393b03b665d6a8b2a7d6a687"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/02_stage3_10m.png",
+      "bytes": 1323641,
+      "sha256": "998be9ea1071f811c8adae07365f634a60054ef2586089749171b44b3abaa55d"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/03_stage3_15m.png",
+      "bytes": 1194502,
+      "sha256": "a9fdc24e91f30a8d25c81b6b010207f35962a1d8d380aed51ad4ea7ea3ab5810"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/04_stage3_oblique_5m.png",
+      "bytes": 1060858,
+      "sha256": "e54a57981833d6ee227077b1915783e759a348bff4174282d6871060930e4108"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/05_stage3_globe_10m.png",
+      "bytes": 1217477,
+      "sha256": "e5abaf670fe648aad7f655fa6480cba35b0ce6062115238a68b11a040f95c15c"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/06_stage3_10m_no_armillary.png",
+      "bytes": 1311629,
+      "sha256": "4a2432eb5ac8ee7a6bd7698f0c46a2ff883db5e3fb84fa1646cd6517a48e160f"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/07_stage3_plan.png",
+      "bytes": 1076091,
+      "sha256": "02a1b81b86d8111aca76c3369c77f50004017a6cba0bad06951315f93eee7662"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/08_stage3_pedestal_3m.png",
+      "bytes": 860705,
+      "sha256": "0b2e7399bca0e7337af1ce02be08f58e3509ced279a6cd4701316a2bdfc5bd76"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/09_stage3_foundation_3m.png",
+      "bytes": 554265,
+      "sha256": "4aaa6725892f5b7e86330df8e7964da37234fc8c5d353fc50a10d15f0b21d09c"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/10_stage3_hud_10m.png",
+      "bytes": 1392904,
+      "sha256": "13a5cadc8246e942f3f2959688c1e74969e899abda5c430a848f53037666a276"
+    },
+    {
+      "group": "Review renders",
+      "path": "review/stage3/renders/11_stage3_10m_clean.png",
+      "bytes": 1316872,
+      "sha256": "3fcb70fe93355671ae20255674f151edfc234b5767a097102e823811a991fdbd"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/capture.log",
+      "bytes": 2214,
+      "sha256": "af3c6f25d7f245f4bd8d4bf9fc0e13d9cbf0794b86323593426d0e3cbca56377"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/check_stage3.log",
+      "bytes": 7003,
+      "sha256": "d7d201b3d449e623b0c32e4e206bce3d8bea10bf2a98fa79f59a5393bdee3b96"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/export.log",
+      "bytes": 5244,
+      "sha256": "5aa458879129873530c5809f2db5a886ec6a08758b6edd72149460caccff50e7"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/import.log",
+      "bytes": 1823,
+      "sha256": "76232dd1a6f6f09c95c2e21aee8540c577669ed3c795c3916bf65872d9ff6abf"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/meridian_review.log",
+      "bytes": 4320,
+      "sha256": "ab10f3e12b0d11ac33c1f26c01d8e62f11d2c36a3c3df348cab4e61aa30bb006"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/performance.log",
+      "bytes": 995,
+      "sha256": "2d80fa533a351fca2b2b2f1e94441a118db4a1d12595833a6a8621ef5655f17c"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/preview_existing_review.log",
+      "bytes": 184,
+      "sha256": "120bf1c1bb98122cab7cc3a8753ff705b59319e25247673ff8856e75d234abd9"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/preview_stage3_review.log",
+      "bytes": 221,
+      "sha256": "5bc815b033ea58205e59613cd264db2c14942ff3408d5b3ac36ad9c0a14e1163"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/sandbox_gameplay.log",
+      "bytes": 263,
+      "sha256": "6826eeaddb5e7b1bff680829c589a9a7b4bbd29c65d65f94107941f5cf3139a6"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/sandbox_routes.log",
+      "bytes": 2598,
+      "sha256": "3edf3135db368d0fb22d6705ee3dab3b7aab19d8e9318f597483b93f49f8d7c6"
+    },
+    {
+      "group": "Review logs",
+      "path": "review/stage3/logs/smoke.log",
+      "bytes": 3210,
+      "sha256": "2130bf461c5a7c9fb422c895dd13a33840c9ec1604825b5a10e16532e6393a5a"
+    }
+  ]
+}

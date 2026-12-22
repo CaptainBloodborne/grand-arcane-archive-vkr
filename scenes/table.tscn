@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cdqepa0smiluk"]
+
+[ext_resource type="PackedScene" uid="uid://dkf2ut2oekb0a" path="res://assets/production/props/furniture/table.glb" id="1_h1p5u"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_we06s"]
+size = Vector3(0.8677368, 0.32540894, 0.64727783)
+
+[node name="book_table" type="Node3D" unique_id=2105427858]
+
+[node name="table2" parent="." unique_id=168837694 instance=ExtResource("1_h1p5u")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+
+[node name="Collision" type="StaticBody3D" parent="table2" unique_id=1534657497]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="table2/Collision" unique_id=1995294745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004058838, 0.16325378, 0.001739502)
+shape = SubResource("BoxShape3D_we06s")

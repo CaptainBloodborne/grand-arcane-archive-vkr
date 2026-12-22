@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/production/shared/materials/carpet_gold_trim.tres" id="Brass"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/timber_beam.tres" id="Timber"]
+
+[sub_resource type="StandardMaterial3D" id="Cloth"]
+resource_name = "Archive teal linen"
+albedo_color = Color(0.13, 0.29, 0.27, 1)
+roughness = 0.96
+
+[sub_resource type="CylinderMesh" id="Rod"]
+material = ExtResource("Timber")
+top_radius = 0.055
+bottom_radius = 0.055
+height = 1.96
+radial_segments = 12
+rings = 0
+
+[sub_resource type="BoxMesh" id="Hem"]
+material = ExtResource("Brass")
+size = Vector3(1.49, 0.047, 0.009)
+
+[sub_resource type="BoxMesh" id="Leaf"]
+material = ExtResource("Brass")
+size = Vector3(0.33, 0.43, 0.012)
+
+[node name="Banner" type="Node3D"]
+
+[node name="HangingRod" type="MeshInstance3D" parent="."]
+position = Vector3(0, 5.04, 0.118)
+rotation = Vector3(0, 0, 1.5707963)
+mesh = SubResource("Rod")
+
+[node name="Pennon" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 5.02, 0.126)
+polygon = PackedVector2Array(-0.76, 0, -0.76, -2.53, 0, -3.15, 0.76, -2.53, 0.76, 0)
+depth = 0.017
+material = SubResource("Cloth")
+
+[node name="TopBinding" type="MeshInstance3D" parent="."]
+position = Vector3(0, 4.80, 0.13)
+mesh = SubResource("Hem")
+
+[node name="LowerBinding" type="MeshInstance3D" parent="."]
+position = Vector3(0, 2.56, 0.13)
+mesh = SubResource("Hem")
+
+[node name="BookLeftLeaf" type="MeshInstance3D" parent="."]
+position = Vector3(-0.205, 3.80, 0.14)
+rotation = Vector3(0, 0, 0.17)
+mesh = SubResource("Leaf")
+
+[node name="BookRightLeaf" type="MeshInstance3D" parent="."]
+position = Vector3(0.205, 3.80, 0.14)
+rotation = Vector3(0, 0, -0.17)
+mesh = SubResource("Leaf")

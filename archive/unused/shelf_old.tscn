@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cwvplqu86l0h4"]
+
+[ext_resource type="PackedScene" uid="uid://drxxy5w28lhak" path="res://scenes/slot.tscn" id="1_0edba"]
+[ext_resource type="Script" uid="uid://c21580chrmtgs" path="res://scripts/shelf.gd" id="1_aw007"]
+
+[node name="Shelf" type="Node3D" unique_id=1214841465]
+script = ExtResource("1_aw007")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=531736319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+use_collision = true
+size = Vector3(1, 0.05, 0.3)
+
+[node name="Slots" type="Node3D" parent="." unique_id=1139577168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.025, 0)
+
+[node name="Slot" parent="Slots" unique_id=183931454 instance=ExtResource("1_0edba")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0, 0)
+
+[node name="Slot2" parent="Slots" unique_id=1295140279 instance=ExtResource("1_0edba")]
+
+[node name="Slot3" parent="Slots" unique_id=920949606 instance=ExtResource("1_0edba")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0, 0)
+
+[node name="Sign" type="Label3D" parent="." unique_id=703187379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0.05)

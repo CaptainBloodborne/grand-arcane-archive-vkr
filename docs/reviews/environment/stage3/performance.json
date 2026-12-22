@@ -1,0 +1,124 @@
+{
+  "adapter": "AMD Radeon RX 9070 XT (RADV GFX1201)",
+  "adapter_vendor": "AMD",
+  "api": "1.4.363",
+  "camera_fov": 75.0,
+  "engine": "4.7.2-stable (arch_linux)",
+  "generated": "2026-12-13T10:53:36",
+  "note": "Measured on the current desktop GPU in a windowed run. Values are evidence, not a pass threshold.",
+  "renderer": "forward_plus",
+  "results": [
+    {
+      "armillary_context": true,
+      "avg_draw_calls": 122.0,
+      "avg_fps": 3907.50925591255,
+      "avg_frame_ms": 0.2559175,
+      "avg_primitives": 71252.0,
+      "camera_position": [
+        0.0,
+        1.70000004768372,
+        5.0
+      ],
+      "camera_target": [
+        0.0,
+        2.70000004768372,
+        0.0
+      ],
+      "case": "5m",
+      "display_proxies": true,
+      "frames": 1200,
+      "max_frame_ms": 1.894,
+      "median_frame_ms": 0.226,
+      "min_frame_ms": 0.204,
+      "p95_frame_ms": 0.368,
+      "p99_frame_ms": 0.507,
+      "video_mem_mb": 369.49165725708
+    },
+    {
+      "armillary_context": true,
+      "avg_draw_calls": 141.183333333333,
+      "avg_fps": 3886.42568668284,
+      "avg_frame_ms": 0.257305833333333,
+      "avg_primitives": 82600.9833333333,
+      "camera_position": [
+        0.0,
+        1.70000004768372,
+        10.0
+      ],
+      "camera_target": [
+        0.0,
+        2.70000004768372,
+        0.0
+      ],
+      "case": "10m",
+      "display_proxies": true,
+      "frames": 1200,
+      "max_frame_ms": 1.23,
+      "median_frame_ms": 0.227,
+      "min_frame_ms": 0.206,
+      "p95_frame_ms": 0.37,
+      "p99_frame_ms": 0.5,
+      "video_mem_mb": 371.01509475708
+    },
+    {
+      "armillary_context": true,
+      "avg_draw_calls": 174.0275,
+      "avg_fps": 3818.53069303149,
+      "avg_frame_ms": 0.261880833333334,
+      "avg_primitives": 106580.68,
+      "camera_position": [
+        0.0,
+        1.70000004768372,
+        15.0
+      ],
+      "camera_target": [
+        0.0,
+        2.70000004768372,
+        0.0
+      ],
+      "case": "15m",
+      "display_proxies": true,
+      "frames": 1200,
+      "max_frame_ms": 1.876,
+      "median_frame_ms": 0.232,
+      "min_frame_ms": 0.207,
+      "p95_frame_ms": 0.378,
+      "p99_frame_ms": 0.446,
+      "video_mem_mb": 371.01509475708
+    },
+    {
+      "armillary_context": false,
+      "avg_draw_calls": 134.05,
+      "avg_fps": 3955.77444174133,
+      "avg_frame_ms": 0.252795,
+      "avg_primitives": 76761.46,
+      "camera_position": [
+        0.0,
+        1.70000004768372,
+        10.0
+      ],
+      "camera_target": [
+        0.0,
+        2.70000004768372,
+        0.0
+      ],
+      "case": "10m_no_temp_context",
+      "display_proxies": false,
+      "frames": 1200,
+      "max_frame_ms": 0.699,
+      "median_frame_ms": 0.226,
+      "min_frame_ms": 0.207,
+      "p95_frame_ms": 0.362,
+      "p99_frame_ms": 0.459,
+      "video_mem_mb": 371.01509475708
+    }
+  ],
+  "sample_frames": 1200,
+  "scene": "res://scenes/previews/meridian_nexus_stage3_review.tscn",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "vsync": "disabled for capture only",
+  "warmup_frames": 45
+}

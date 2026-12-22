@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Quarry | mist blue"
+albedo_color = Color(0.35, 0.55, 0.64, 0.42)
+transparency = 1
+cull_mode = 0
+roughness = 0.14
+metallic = 0.0

@@ -1,0 +1,1030 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_package_validation_v1",
+  "generated_utc": "2026-12-12T20:49:09.193481+00:00",
+  "checks": [
+    {
+      "check": "render manifest records the intended full-resolution pass",
+      "pass": true,
+      "detail": {
+        "engine": "CYCLES",
+        "resolution": [
+          1600,
+          1600
+        ],
+        "samples": 48,
+        "device": "CPU",
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast"
+      }
+    },
+    {
+      "check": "render manifest defines all ten required views",
+      "pass": true,
+      "detail": [
+        "01_full_monument_three_quarter",
+        "02_full_monument_front_orthographic",
+        "03_globe_isolated_front",
+        "04_globe_isolated_three_quarter",
+        "05_globe_isolated_rear",
+        "06_constellation_closeup",
+        "07_full_monument_5m",
+        "08_full_monument_10m",
+        "09_full_monument_15m",
+        "10_surface_detail"
+      ]
+    },
+    {
+      "check": "thirty 1600 x 1600 PNG renders exist with non-empty image statistics",
+      "pass": true,
+      "detail": "30 renders checked"
+    },
+    {
+      "check": "all fifteen candidate texture maps exist at the authored resolutions",
+      "pass": true,
+      "detail": "15 maps checked"
+    },
+    {
+      "check": "texture summary hashes and seam thresholds match the authored files",
+      "pass": true,
+      "detail": "3 candidates / 15 files / seam pass"
+    },
+    {
+      "check": "C1 keeps the approved Stage 2 constellation/graticule mask",
+      "pass": true,
+      "detail": {
+        "mean_abs_8bit": 0.00577,
+        "max_abs_8bit": 2,
+        "correlation": 0.99997937,
+        "stage2_nonzero_fraction": 0.02125,
+        "c1_nonzero_fraction": 0.021273
+      }
+    },
+    {
+      "check": "candidate, per-view comparison and atlas contact sheets are complete",
+      "pass": true,
+      "detail": "18 sheets checked"
+    },
+    {
+      "check": "approved Stage 2 source is unchanged",
+      "pass": true,
+      "detail": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d"
+    },
+    {
+      "check": "final renders postdate the working blend and all candidate atlases",
+      "pass": true,
+      "detail": {
+        "oldest_render": "2026-12-12T20:30:33.659373+00:00",
+        "newest_source": "2026-12-12T20:29:40.859822+00:00"
+      }
+    },
+    {
+      "check": "all four Blender QA reports pass",
+      "pass": true,
+      "detail": [
+        {
+          "file": "meridian_nexus_stage2_refinement_c1_smooth_qa.json",
+          "assigned_candidate": "candidate_01_smooth",
+          "passed": true,
+          "checks": 34,
+          "failures": []
+        },
+        {
+          "file": "meridian_nexus_stage2_refinement_c2_balanced_qa.json",
+          "assigned_candidate": "candidate_02_balanced",
+          "passed": true,
+          "checks": 34,
+          "failures": []
+        },
+        {
+          "file": "meridian_nexus_stage2_refinement_c3_rich_qa.json",
+          "assigned_candidate": "candidate_03_rich",
+          "passed": true,
+          "checks": 34,
+          "failures": []
+        },
+        {
+          "file": "meridian_nexus_stage2_refinement_qa.json",
+          "assigned_candidate": "candidate_01_smooth",
+          "passed": true,
+          "checks": 34,
+          "failures": []
+        }
+      ]
+    }
+  ],
+  "passed": true,
+  "failures": [],
+  "render_manifest": {
+    "settings": {
+      "engine": "CYCLES",
+      "resolution": [
+        1600,
+        1600
+      ],
+      "samples": 48,
+      "device": "CPU",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast"
+    },
+    "views": [
+      "01_full_monument_three_quarter",
+      "02_full_monument_front_orthographic",
+      "03_globe_isolated_front",
+      "04_globe_isolated_three_quarter",
+      "05_globe_isolated_rear",
+      "06_constellation_closeup",
+      "07_full_monument_5m",
+      "08_full_monument_10m",
+      "09_full_monument_15m",
+      "10_surface_detail"
+    ],
+    "render_times_seconds": {
+      "candidate_01_smooth": {
+        "01_full_monument_three_quarter": 28.55,
+        "02_full_monument_front_orthographic": 25.27,
+        "03_globe_isolated_front": 27.27,
+        "04_globe_isolated_three_quarter": 27.15,
+        "05_globe_isolated_rear": 26.83,
+        "06_constellation_closeup": 29.3,
+        "07_full_monument_5m": 26.89,
+        "08_full_monument_10m": 27.43,
+        "09_full_monument_15m": 27.0,
+        "10_surface_detail": 27.82
+      },
+      "candidate_02_balanced": {
+        "01_full_monument_three_quarter": 28.16,
+        "02_full_monument_front_orthographic": 25.57,
+        "03_globe_isolated_front": 27.11,
+        "04_globe_isolated_three_quarter": 26.77,
+        "05_globe_isolated_rear": 26.27,
+        "06_constellation_closeup": 28.46,
+        "07_full_monument_5m": 26.75,
+        "08_full_monument_10m": 26.34,
+        "09_full_monument_15m": 26.43,
+        "10_surface_detail": 27.26
+      },
+      "candidate_03_rich": {
+        "01_full_monument_three_quarter": 28.3,
+        "02_full_monument_front_orthographic": 25.09,
+        "03_globe_isolated_front": 26.85,
+        "04_globe_isolated_three_quarter": 26.79,
+        "05_globe_isolated_rear": 26.22,
+        "06_constellation_closeup": 28.81,
+        "07_full_monument_5m": 26.76,
+        "08_full_monument_10m": 26.38,
+        "09_full_monument_15m": 26.42,
+        "10_surface_detail": 27.11
+      }
+    },
+    "image_rows": [
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "01_full_monument_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.291,
+          45.235,
+          42.539
+        ],
+        "stdev_rgb": [
+          51.241,
+          47.419,
+          43.297
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "02_full_monument_front_orthographic",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.222,
+          27.872,
+          25.436
+        ],
+        "stdev_rgb": [
+          52.143,
+          47.727,
+          42.284
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "03_globe_isolated_front",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          22.266,
+          41.077,
+          51.199
+        ],
+        "stdev_rgb": [
+          27.612,
+          32.46,
+          38.529
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "04_globe_isolated_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          30.306,
+          46.375,
+          54.56
+        ],
+        "stdev_rgb": [
+          30.884,
+          33.925,
+          38.992
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "05_globe_isolated_rear",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          27.767,
+          43.082,
+          49.551
+        ],
+        "stdev_rgb": [
+          32.689,
+          36.729,
+          40.537
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "06_constellation_closeup",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          34.165,
+          69.827,
+          88.489
+        ],
+        "stdev_rgb": [
+          27.521,
+          16.529,
+          17.045
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "07_full_monument_5m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.024,
+          44.648,
+          40.823
+        ],
+        "stdev_rgb": [
+          59.504,
+          54.948,
+          49.128
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "08_full_monument_10m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.458,
+          32.449,
+          29.445
+        ],
+        "stdev_rgb": [
+          54.97,
+          50.533,
+          44.91
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "09_full_monument_15m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          32.756,
+          31.945,
+          29.246
+        ],
+        "stdev_rgb": [
+          53.619,
+          49.422,
+          44.083
+        ]
+      },
+      {
+        "candidate": "candidate_01_smooth",
+        "view": "10_surface_detail",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          40.639,
+          76.187,
+          96.62
+        ],
+        "stdev_rgb": [
+          8.742,
+          4.3,
+          3.45
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "01_full_monument_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.286,
+          45.232,
+          42.538
+        ],
+        "stdev_rgb": [
+          51.259,
+          47.431,
+          43.304
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "02_full_monument_front_orthographic",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.243,
+          27.882,
+          25.439
+        ],
+        "stdev_rgb": [
+          52.171,
+          47.751,
+          42.295
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "03_globe_isolated_front",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          22.546,
+          41.251,
+          51.285
+        ],
+        "stdev_rgb": [
+          28.505,
+          32.96,
+          38.73
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "04_globe_isolated_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          30.602,
+          46.565,
+          54.663
+        ],
+        "stdev_rgb": [
+          31.71,
+          34.436,
+          39.213
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "05_globe_isolated_rear",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          27.738,
+          43.053,
+          49.519
+        ],
+        "stdev_rgb": [
+          32.661,
+          36.67,
+          40.485
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "06_constellation_closeup",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          35.269,
+          70.583,
+          88.91
+        ],
+        "stdev_rgb": [
+          30.598,
+          19.055,
+          18.025
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "07_full_monument_5m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.034,
+          44.652,
+          40.823
+        ],
+        "stdev_rgb": [
+          59.516,
+          54.958,
+          49.132
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "08_full_monument_10m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.473,
+          32.456,
+          29.447
+        ],
+        "stdev_rgb": [
+          54.994,
+          50.553,
+          44.92
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "09_full_monument_15m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          32.771,
+          31.952,
+          29.249
+        ],
+        "stdev_rgb": [
+          53.644,
+          49.442,
+          44.093
+        ]
+      },
+      {
+        "candidate": "candidate_02_balanced",
+        "view": "10_surface_detail",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          40.591,
+          76.13,
+          96.562
+        ],
+        "stdev_rgb": [
+          8.686,
+          4.148,
+          3.255
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "01_full_monument_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.285,
+          45.231,
+          42.537
+        ],
+        "stdev_rgb": [
+          51.255,
+          47.427,
+          43.302
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "02_full_monument_front_orthographic",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          28.237,
+          27.877,
+          25.436
+        ],
+        "stdev_rgb": [
+          52.161,
+          47.742,
+          42.29
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "03_globe_isolated_front",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          22.462,
+          41.191,
+          51.25
+        ],
+        "stdev_rgb": [
+          28.296,
+          32.849,
+          38.686
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "04_globe_isolated_three_quarter",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          30.519,
+          46.507,
+          54.629
+        ],
+        "stdev_rgb": [
+          31.531,
+          34.332,
+          39.172
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "05_globe_isolated_rear",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          27.732,
+          43.046,
+          49.512
+        ],
+        "stdev_rgb": [
+          32.637,
+          36.652,
+          40.475
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "06_constellation_closeup",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          35.128,
+          70.48,
+          88.848
+        ],
+        "stdev_rgb": [
+          30.286,
+          18.814,
+          17.933
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "07_full_monument_5m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          46.03,
+          44.648,
+          40.821
+        ],
+        "stdev_rgb": [
+          59.511,
+          54.954,
+          49.13
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "08_full_monument_10m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          33.468,
+          32.452,
+          29.445
+        ],
+        "stdev_rgb": [
+          54.985,
+          50.546,
+          44.915
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "09_full_monument_15m",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          32.766,
+          31.948,
+          29.246
+        ],
+        "stdev_rgb": [
+          53.636,
+          49.435,
+          44.089
+        ]
+      },
+      {
+        "candidate": "candidate_03_rich",
+        "view": "10_surface_detail",
+        "size": [
+          1600,
+          1600
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "mean_rgb": [
+          40.587,
+          76.116,
+          96.547
+        ],
+        "stdev_rgb": [
+          8.681,
+          4.114,
+          3.212
+        ]
+      }
+    ]
+  },
+  "texture_hashes": {
+    "textures/stage2_refinement/candidate_01_smooth/globe_basecolor.png": "faec49c76ac4c1248503306143d982f8e5b6aa75c537d46788c13d7c2d25049c",
+    "textures/stage2_refinement/candidate_01_smooth/globe_emission_mask.png": "f9db464e94bbc033446f09fa3a61072b386d3c4af797fc2dd5fe963794f8d95c",
+    "textures/stage2_refinement/candidate_01_smooth/globe_roughness.png": "eaf2d4a9f66ccd18554e5d5992ea53c9565371eefc3e50a51aae83b1f6d2fdc4",
+    "textures/stage2_refinement/candidate_01_smooth/globe_metallic.png": "2ebbd4bb34584e3942b4cbd3c4b0fba08456da2997ef40588a3c03c5372de313",
+    "textures/stage2_refinement/candidate_01_smooth/globe_normal.png": "dc825f41d917c620c72236b189258ad4658c4235906b4ff8f04cbf14bf58c797",
+    "textures/stage2_refinement/candidate_02_balanced/globe_basecolor.png": "f7a699f72129fdb63a1255f2521b93e414f3da551d4a9ae75c43c29324a40ab0",
+    "textures/stage2_refinement/candidate_02_balanced/globe_emission_mask.png": "1d7768cfc0067a5265ee543fee73a0408072d371f026478a5ee6bc5efdff7ab1",
+    "textures/stage2_refinement/candidate_02_balanced/globe_roughness.png": "dc45b13da6256782c0ac63415a844e5cc8be427e4bc4f95e4190c8d6c6f9d6d2",
+    "textures/stage2_refinement/candidate_02_balanced/globe_metallic.png": "9cea53c31aba694d18a6adfa815283d8623792fb7e64cfa9f7aa1fc5156ba722",
+    "textures/stage2_refinement/candidate_02_balanced/globe_normal.png": "3c628a0656cd9e161945be8c165c23fd88b22d131c4983eff7a6f6961f6f3cbc",
+    "textures/stage2_refinement/candidate_03_rich/globe_basecolor.png": "909d077ec43290019f5a5f00102683a34edb58862412f062beac8883ab57f018",
+    "textures/stage2_refinement/candidate_03_rich/globe_emission_mask.png": "1b888dedab351d5748eaa2af63839ef7a3d2f200393177ef7cec83a811d0c98d",
+    "textures/stage2_refinement/candidate_03_rich/globe_roughness.png": "ae75b15f5c517bb48be2035b0cbf42f336fd0a4b18627bce981ead76397362fe",
+    "textures/stage2_refinement/candidate_03_rich/globe_metallic.png": "d4699e3484c7375d4ed87c360a7c0ff6baba4962b85bb4bc18bd839416ad4d63",
+    "textures/stage2_refinement/candidate_03_rich/globe_normal.png": "1a3f7ae292dae7841f0327a7d72a2d5fc873c4a2a9544be12c7e56ab474776fe"
+  },
+  "contact_sheets": {
+    "contact_sheet_candidate_01_smooth.png": {
+      "size": [
+        3600,
+        1440
+      ],
+      "mean_rgb": [
+        31.13,
+        40.694,
+        44.637
+      ]
+    },
+    "contact_sheet_candidate_01_smooth_large.png": {
+      "size": [
+        3180,
+        1272
+      ],
+      "mean_rgb": [
+        31.21,
+        40.829,
+        44.797
+      ]
+    },
+    "contact_sheet_candidate_02_balanced.png": {
+      "size": [
+        3600,
+        1440
+      ],
+      "mean_rgb": [
+        31.355,
+        40.867,
+        44.759
+      ]
+    },
+    "contact_sheet_candidate_02_balanced_large.png": {
+      "size": [
+        3180,
+        1272
+      ],
+      "mean_rgb": [
+        31.437,
+        41.004,
+        44.92
+      ]
+    },
+    "contact_sheet_candidate_03_rich.png": {
+      "size": [
+        3600,
+        1440
+      ],
+      "mean_rgb": [
+        31.265,
+        40.786,
+        44.691
+      ]
+    },
+    "contact_sheet_candidate_03_rich_large.png": {
+      "size": [
+        3180,
+        1272
+      ],
+      "mean_rgb": [
+        31.346,
+        40.922,
+        44.851
+      ]
+    },
+    "contact_sheet_candidate_comparison.png": {
+      "size": [
+        1596,
+        5320
+      ],
+      "mean_rgb": [
+        31.17,
+        40.812,
+        44.794
+      ]
+    },
+    "contact_sheet_atlas_comparison.png": {
+      "size": [
+        1432,
+        2294
+      ],
+      "mean_rgb": [
+        31.539,
+        57.259,
+        75.981
+      ]
+    },
+    "comparison_01_full_monument_three_quarter.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        41.261,
+        40.392,
+        38.108
+      ]
+    },
+    "comparison_02_full_monument_front_orthographic.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        26.417,
+        26.306,
+        24.074
+      ]
+    },
+    "comparison_03_globe_isolated_front.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        21.571,
+        36.978,
+        45.182
+      ]
+    },
+    "comparison_04_globe_isolated_three_quarter.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        28.297,
+        41.432,
+        48.042
+      ]
+    },
+    "comparison_05_globe_isolated_rear.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        25.942,
+        38.496,
+        43.752
+      ]
+    },
+    "comparison_06_constellation_closeup.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        31.801,
+        60.895,
+        75.975
+      ]
+    },
+    "comparison_07_full_monument_5m.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        40.898,
+        39.781,
+        36.592
+      ]
+    },
+    "comparison_08_full_monument_10m.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        30.59,
+        29.776,
+        27.25
+      ]
+    },
+    "comparison_09_full_monument_15m.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        30.017,
+        29.377,
+        27.074
+      ]
+    },
+    "comparison_10_surface_detail.png": {
+      "size": [
+        2340,
+        780
+      ],
+      "mean_rgb": [
+        36.474,
+        65.614,
+        82.32
+      ]
+    }
+  },
+  "qa": [
+    {
+      "file": "meridian_nexus_stage2_refinement_c1_smooth_qa.json",
+      "assigned_candidate": "candidate_01_smooth",
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_c2_balanced_qa.json",
+      "assigned_candidate": "candidate_02_balanced",
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_c3_rich_qa.json",
+      "assigned_candidate": "candidate_03_rich",
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    },
+    {
+      "file": "meridian_nexus_stage2_refinement_qa.json",
+      "assigned_candidate": "candidate_01_smooth",
+      "passed": true,
+      "checks": 34,
+      "failures": []
+    }
+  ],
+  "git_status": ["Historical checkout details omitted."]
+}

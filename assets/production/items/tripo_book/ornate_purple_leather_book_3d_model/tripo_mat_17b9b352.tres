@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b0mr4ytu7xnbw"]
+
+[ext_resource type="Texture2D" uid="uid://cmj2ovd0fdqhg" path="res://assets/production/items/tripo_book/ornate_purple_leather_book_3d_model/tripo_convert_17b9b352-b24f-40ea-bfb5-9509aa1e729c.fbm/ornate_purple_leather_book_3d_model_basecolor.JPEG" id="1_668xc"]
+[ext_resource type="Texture2D" uid="uid://db7u75sh4wqcu" path="res://assets/production/items/tripo_book/ornate_purple_leather_book_3d_model/tripo_convert_17b9b352-b24f-40ea-bfb5-9509aa1e729c.fbm/ornate_purple_leather_book_3d_model_normal.PNG" id="2_dhlet"]
+[ext_resource type="Texture2D" path="res://assets/production/items/tripo_book/ornate_purple_leather_book_3d_model/tripo_convert_17b9b352-b24f-40ea-bfb5-9509aa1e729c.fbm/ornate_purple_leather_book_3d_model_metallic.JPEG" id="3_met"]
+[ext_resource type="Texture2D" path="res://assets/production/items/tripo_book/ornate_purple_leather_book_3d_model/tripo_convert_17b9b352-b24f-40ea-bfb5-9509aa1e729c.fbm/ornate_purple_leather_book_3d_model_roughness.JPEG" id="4_rgh"]
+
+[resource]
+resource_name = "tripo_mat_17b9b352"
+albedo_texture = ExtResource("1_668xc")
+metallic = 1.0
+metallic_texture = ExtResource("3_met")
+roughness = 1.0
+roughness_texture = ExtResource("4_rgh")
+normal_enabled = true
+normal_scale = 1.0
+normal_texture = ExtResource("2_dhlet")

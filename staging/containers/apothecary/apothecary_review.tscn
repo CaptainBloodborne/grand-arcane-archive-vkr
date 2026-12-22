@@ -1,0 +1,698 @@
+[gd_scene format=3 uid="uid://c8db5wa7m9h2y"]
+
+[ext_resource type="Script" uid="uid://c4m4y1ii7gkhr" path="res://scripts/main.gd" id="1_qkh8j"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/floor_stone_tiles.tres" id="2_floor"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wall_warm_plaster.tres" id="3_plaster"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wall_stone_blocks.tres" id="4_stone"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/timber_beam.tres" id="5_beam"]
+[ext_resource type="PackedScene" uid="uid://dj6flsub4hsuq" path="res://scenes/player.tscn" id="6_etf88"]
+[ext_resource type="Script" uid="uid://du6xdqginyajn" path="res://scripts/item_spawner.gd" id="9_2ch04"]
+[ext_resource type="PackedScene" uid="uid://1quxo5ncmiqj" path="res://scenes/item.tscn" id="10_4ugfp"]
+[ext_resource type="Script" uid="uid://deg3ciynrv185" path="res://scripts/item_data.gd" id="item_data_script"]
+[ext_resource type="Resource" path="res://data/items/armor_frost.tres" id="it_armor_frost"]
+[ext_resource type="Resource" path="res://data/items/artifact_arcane.tres" id="it_artifact_arcane"]
+[ext_resource type="Resource" path="res://data/items/potion_fire.tres" id="it_potion_fire"]
+[ext_resource type="Resource" path="res://data/items/potion_frost.tres" id="it_potion_frost"]
+[ext_resource type="Resource" path="res://data/items/potion_nature.tres" id="it_potion_nature"]
+[ext_resource type="Resource" path="res://data/items/tome_fire.tres" id="it_tome_fire"]
+[ext_resource type="Resource" path="res://data/items/tome_frost.tres" id="it_tome_frost"]
+[ext_resource type="Resource" path="res://data/items/tome_nature.tres" id="it_tome_nature"]
+[ext_resource type="Resource" path="res://data/items/weapon_fire.tres" id="it_weapon_fire"]
+[ext_resource type="Resource" path="res://data/items/weapon_frost.tres" id="it_weapon_frost"]
+[ext_resource type="Resource" path="res://data/items/weapon_nature.tres" id="it_weapon_nature"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/carpet_arcane.tres" id="mat_carpet"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/carpet_gold_trim.tres" id="mat_carpet_trim"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/dungeon_floor_slate.tres" id="mat_dungeon_floor"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/dungeon_wall_stone.tres" id="mat_dungeon_wall"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wood_furniture.tres" id="mat_wood"]
+[ext_resource type="Resource" path="res://data/rules/rule_armor.tres" id="rule_armor"]
+[ext_resource type="Resource" path="res://data/rules/rule_potion.tres" id="rule_p"]
+[ext_resource type="Resource" path="res://data/rules/rule_tome.tres" id="rule_t"]
+[ext_resource type="Resource" path="res://data/rules/rule_legendary_vault.tres" id="rule_vault"]
+[ext_resource type="Resource" path="res://data/rules/rule_weapon.tres" id="rule_w"]
+[ext_resource type="PackedScene" path="res://scenes/props/barrel.tscn" id="scene_barrel"]
+[ext_resource type="PackedScene" uid="uid://bjy1hhbc68upr" path="res://assets/production/props/chandelier/chandelier.glb" id="scene_chandelier"]
+[ext_resource type="PackedScene" path="res://scenes/shop_counter.tscn" id="scene_counter"]
+[ext_resource type="PackedScene" path="res://scenes/props/crate.tscn" id="scene_crate"]
+[ext_resource type="PackedScene" path="res://scenes/pedestal_vault.tscn" id="scene_pedestal_vault"]
+[ext_resource type="PackedScene" path="res://scenes/wall_sconce.tscn" id="scene_sconce"]
+[ext_resource type="PackedScene" path="res://scenes/shelf_armor.tscn" id="scene_shelf_armor"]
+[ext_resource type="PackedScene" path="res://scenes/apothecary_190.tscn" id="scene_shelf_potion"]
+[ext_resource type="PackedScene" path="res://scenes/shelf_tome.tscn" id="scene_shelf_tome"]
+[ext_resource type="PackedScene" path="res://scenes/shelf_weapon.tscn" id="scene_shelf_weapon"]
+[ext_resource type="PackedScene" path="res://scenes/staircase_stone.tscn" id="scene_stair_stone"]
+[ext_resource type="PackedScene" uid="uid://ofa6ggu0g8fl" path="res://assets/production/props/wooden_stool/wooden_stool.glb" id="scene_stool"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0xm2m"]
+sky_top_color = Color(0.08, 0.12, 0.28, 1)
+sky_horizon_color = Color(0.18, 0.22, 0.42, 1)
+ground_bottom_color = Color(0.05, 0.05, 0.08, 1)
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_0xm2m")
+
+[sub_resource type="Environment" id="Environment_7dm0k"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+ambient_light_source = 2
+ambient_light_color = Color(0.35, 0.32, 0.42, 1)
+ambient_light_energy = 0.7
+tonemap_mode = 4
+ssao_enabled = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_rug_trim"]
+material = ExtResource("mat_carpet_trim")
+size = Vector3(4.6, 0.012, 3.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rug_main"]
+material = ExtResource("mat_carpet")
+size = Vector3(4.4, 0.015, 3.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_runner_trim"]
+material = ExtResource("mat_carpet_trim")
+size = Vector3(1.8, 0.012, 5.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_runner_main"]
+material = ExtResource("mat_carpet")
+size = Vector3(1.6, 0.015, 5.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vc5cj"]
+material = ExtResource("mat_wood")
+size = Vector3(35.2, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nvyfr"]
+material = ExtResource("mat_wood")
+size = Vector3(14.4, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ty1g6"]
+material = ExtResource("mat_wood")
+size = Vector3(14.4, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_j2jfr"]
+material = ExtResource("mat_wood")
+size = Vector3(28.8, 0.08, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_anvil_base"]
+material = ExtResource("4_stone")
+size = Vector3(0.8, 0.7, 0.8)
+
+[node name="Main" type="Node3D" unique_id=1801487125]
+script = ExtResource("1_qkh8j")
+end_scene = "uid://dkv8ydo7b46hw"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2071862565]
+environment = SubResource("Environment_7dm0k")
+
+[node name="Architecture" type="Node3D" parent="." unique_id=227060953]
+
+[node name="FloorCombiner" type="CSGCombiner3D" parent="Architecture" unique_id=584289543]
+use_collision = true
+collision_mask = 0
+
+[node name="FloorMainSlab" type="CSGBox3D" parent="Architecture/FloorCombiner" unique_id=558771784]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+size = Vector3(36, 0.5, 36)
+material = ExtResource("2_floor")
+
+[node name="CryptStairCutout" type="CSGBox3D" parent="Architecture/FloorCombiner" unique_id=1008247038]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.25, 6.4)
+operation = 2
+size = Vector3(1.25, 1.2, 3.2)
+material = ExtResource("4_stone")
+
+[node name="CeilingHigh" type="CSGBox3D" parent="Architecture" unique_id=934408687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.2, 0)
+use_collision = true
+size = Vector3(36, 0.4, 36)
+material = ExtResource("3_plaster")
+
+[node name="PillarNW" type="CSGBox3D" parent="Architecture" unique_id=1762554855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.2, 3.5, -9.2)
+use_collision = true
+size = Vector3(1.4, 7, 1.4)
+material = ExtResource("4_stone")
+
+[node name="PillarNE" type="CSGBox3D" parent="Architecture" unique_id=2030133534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2, 3.5, -9.2)
+use_collision = true
+size = Vector3(1.4, 7, 1.4)
+material = ExtResource("4_stone")
+
+[node name="PillarSW" type="CSGBox3D" parent="Architecture" unique_id=1537878484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.2, 3.5, 9.2)
+use_collision = true
+size = Vector3(1.4, 7, 1.4)
+material = ExtResource("4_stone")
+
+[node name="PillarSE" type="CSGBox3D" parent="Architecture" unique_id=237033257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2, 3.5, 9.2)
+use_collision = true
+size = Vector3(1.4, 7, 1.4)
+material = ExtResource("4_stone")
+
+[node name="WallSouth" type="CSGBox3D" parent="Architecture" unique_id=829500313]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, 17.8)
+use_collision = true
+size = Vector3(12, 7, 0.4)
+material = ExtResource("3_plaster")
+
+[node name="WallSouthSideL" type="CSGBox3D" parent="Architecture" unique_id=493034671]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 3.5, 17.8)
+use_collision = true
+size = Vector3(12, 7, 0.4)
+material = ExtResource("4_stone")
+
+[node name="DoorwayFrame" type="CSGBox3D" parent="Architecture" unique_id=2029816866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 17.55)
+use_collision = true
+size = Vector3(2.4, 2.6, 0.5)
+material = ExtResource("5_beam")
+
+[node name="DoorInner" type="CSGBox3D" parent="Architecture" unique_id=874400332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 17.25)
+use_collision = true
+size = Vector3(2, 2.4, 0.3)
+material = ExtResource("4_stone")
+
+[node name="WallSouthSideR" type="CSGBox3D" parent="Architecture" unique_id=1612975106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.5, 17.8)
+use_collision = true
+size = Vector3(12, 7, 0.4)
+material = ExtResource("4_stone")
+
+[node name="WallArmoryBack" type="CSGBox3D" parent="Architecture" unique_id=1305008983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.5, -17.8)
+use_collision = true
+size = Vector3(12, 7, 0.4)
+material = ExtResource("4_stone")
+
+[node name="WallArmoryLeft" type="CSGBox3D" parent="Architecture" unique_id=1080117683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 3.5, -17.8)
+use_collision = true
+size = Vector3(12, 7, 0.4)
+material = ExtResource("4_stone")
+
+[node name="WallArmoryRight" type="CSGBox3D" parent="Architecture" unique_id=1343240406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 3.5, -17.8)
+use_collision = true
+size = Vector3(12, 7, 0.4)
+material = ExtResource("4_stone")
+
+[node name="ArchArmoryBeam" type="CSGBox3D" parent="Architecture" unique_id=1343468878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.2, -9.2)
+use_collision = true
+size = Vector3(18.4, 0.6, 0.5)
+material = ExtResource("5_beam")
+
+[node name="WallTomeBack" type="CSGBox3D" parent="Architecture" unique_id=1081788685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.8, 3.5, 0)
+use_collision = true
+size = Vector3(0.4, 7, 12)
+material = ExtResource("4_stone")
+
+[node name="WallTomeNorth" type="CSGBox3D" parent="Architecture" unique_id=1422098344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.8, 3.5, -12)
+use_collision = true
+size = Vector3(0.4, 7, 12)
+material = ExtResource("4_stone")
+
+[node name="WallTomeSouth" type="CSGBox3D" parent="Architecture" unique_id=1845709008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.8, 3.5, 12)
+use_collision = true
+size = Vector3(0.4, 7, 12)
+material = ExtResource("4_stone")
+
+[node name="ArchTomeBeam" type="CSGBox3D" parent="Architecture" unique_id=1955206834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.2, 6.2, 0)
+use_collision = true
+size = Vector3(0.5, 0.6, 18.4)
+material = ExtResource("5_beam")
+
+[node name="WallApothecaryBack" type="CSGBox3D" parent="Architecture" unique_id=747013295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8, 3.5, 0)
+use_collision = true
+size = Vector3(0.4, 7, 12)
+material = ExtResource("3_plaster")
+
+[node name="WallApothecaryNorth" type="CSGBox3D" parent="Architecture" unique_id=2144374461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8, 3.5, -12)
+use_collision = true
+size = Vector3(0.4, 7, 12)
+material = ExtResource("4_stone")
+
+[node name="WallApothecarySouth" type="CSGBox3D" parent="Architecture" unique_id=428806741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.8, 3.5, 12)
+use_collision = true
+size = Vector3(0.4, 7, 12)
+material = ExtResource("4_stone")
+
+[node name="ArchApothecaryBeam" type="CSGBox3D" parent="Architecture" unique_id=2135978912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2, 6.2, 0)
+use_collision = true
+size = Vector3(0.5, 0.6, 18.4)
+material = ExtResource("5_beam")
+
+[node name="FloorRugs" type="Node3D" parent="Architecture" unique_id=219946062]
+
+[node name="CenterRugTrim" type="MeshInstance3D" parent="Architecture/FloorRugs" unique_id=452394442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+mesh = SubResource("BoxMesh_rug_trim")
+
+[node name="CenterRugMain" type="MeshInstance3D" parent="Architecture/FloorRugs" unique_id=1714006501]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008, 0)
+mesh = SubResource("BoxMesh_rug_main")
+
+[node name="RunnerTrim" type="MeshInstance3D" parent="Architecture/FloorRugs" unique_id=1121617053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 4.6)
+mesh = SubResource("BoxMesh_runner_trim")
+
+[node name="RunnerMain" type="MeshInstance3D" parent="Architecture/FloorRugs" unique_id=294287400]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008, 4.6)
+mesh = SubResource("BoxMesh_runner_main")
+
+[node name="Mezzanine" type="Node3D" parent="Architecture" unique_id=1080180757]
+
+[node name="WalkwayNorth" type="CSGBox3D" parent="Architecture/Mezzanine" unique_id=5815378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -16)
+use_collision = true
+size = Vector3(35.2, 0.25, 3.2)
+material = ExtResource("5_beam")
+
+[node name="WalkwayWest" type="CSGBox3D" parent="Architecture/Mezzanine" unique_id=1711460896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 3, 0)
+use_collision = true
+size = Vector3(3.2, 0.25, 28.8)
+material = ExtResource("5_beam")
+
+[node name="WalkwayEast" type="CSGBox3D" parent="Architecture/Mezzanine" unique_id=1880343947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 3, 0)
+use_collision = true
+size = Vector3(3.2, 0.25, 28.8)
+material = ExtResource("5_beam")
+
+[node name="RailingNorth" type="MeshInstance3D" parent="Architecture/Mezzanine" unique_id=1287100226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.65, -14.4)
+mesh = SubResource("BoxMesh_vc5cj")
+
+[node name="RailingWestNorth" type="MeshInstance3D" parent="Architecture/Mezzanine" unique_id=1900870177]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -14.4, 3.65, -7.2)
+mesh = SubResource("BoxMesh_nvyfr")
+
+[node name="RailingWestSouth" type="MeshInstance3D" parent="Architecture/Mezzanine" unique_id=1995812640]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -14.4, 3.65, 7.2)
+mesh = SubResource("BoxMesh_ty1g6")
+
+[node name="RailingEast" type="MeshInstance3D" parent="Architecture/Mezzanine" unique_id=1838918191]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 14.4, 3.65, 0)
+mesh = SubResource("BoxMesh_j2jfr")
+
+[node name="BasementDungeon" type="Node3D" parent="Architecture" unique_id=1442798225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, 4.8)
+
+[node name="DungeonFloor" type="CSGBox3D" parent="Architecture/BasementDungeon" unique_id=879445511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -3.2, -3.3)
+use_collision = true
+size = Vector3(6.6, 0.4, 7.4)
+material = ExtResource("mat_dungeon_floor")
+
+[node name="DungeonCeiling" type="CSGBox3D" parent="Architecture/BasementDungeon" unique_id=274737831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -0.5, -3.575)
+use_collision = true
+size = Vector3(6.6, 0.3, 6.85)
+material = ExtResource("mat_dungeon_wall")
+
+[node name="DungeonWallEast" type="CSGBox3D" parent="Architecture/BasementDungeon" unique_id=84175496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1, -1.8, -3.3)
+use_collision = true
+size = Vector3(0.4, 2.8, 7.4)
+material = ExtResource("mat_dungeon_wall")
+
+[node name="DungeonWallWest" type="CSGBox3D" parent="Architecture/BasementDungeon" unique_id=1254858316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, -1.8, -3.3)
+use_collision = true
+size = Vector3(0.4, 2.8, 7.4)
+material = ExtResource("mat_dungeon_wall")
+
+[node name="DungeonWallNorth" type="CSGBox3D" parent="Architecture/BasementDungeon" unique_id=1702086747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -1.8, -7)
+use_collision = true
+size = Vector3(6.6, 2.8, 0.4)
+material = ExtResource("mat_dungeon_wall")
+
+[node name="DungeonWallSouthL" type="CSGBox3D" parent="Architecture/BasementDungeon" unique_id=535684710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, -1.8, 0.2)
+use_collision = true
+size = Vector3(2.6, 2.8, 0.4)
+material = ExtResource("mat_dungeon_wall")
+
+[node name="DungeonWallSouthR" type="CSGBox3D" parent="Architecture/BasementDungeon" unique_id=1351215224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8, -1.8, 0.2)
+use_collision = true
+size = Vector3(2.6, 2.8, 0.4)
+material = ExtResource("mat_dungeon_wall")
+
+[node name="StairsToDungeon" parent="Architecture/BasementDungeon" unique_id=82604567 instance=ExtResource("scene_stair_stone")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 0, 3.2)
+
+[node name="SkirtingZ-17_55" type="CSGBox3D" parent="Architecture" unique_id=1127553449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -17.55)
+use_collision = true
+size = Vector3(35.2, 0.24, 0.12)
+material = ExtResource("5_beam")
+
+[node name="SkirtingZ17_55" type="CSGBox3D" parent="Architecture" unique_id=1506888348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 17.55)
+use_collision = true
+size = Vector3(35.2, 0.24, 0.12)
+material = ExtResource("5_beam")
+
+[node name="SkirtingX-17_55" type="CSGBox3D" parent="Architecture" unique_id=1242535854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.55, 0.12, 0)
+use_collision = true
+size = Vector3(0.12, 0.24, 35.2)
+material = ExtResource("5_beam")
+
+[node name="SkirtingX17_55" type="CSGBox3D" parent="Architecture" unique_id=1887858859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0.12, 0)
+use_collision = true
+size = Vector3(0.12, 0.24, 35.2)
+material = ExtResource("5_beam")
+
+[node name="Player" parent="." unique_id=1441987830 instance=ExtResource("6_etf88")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 12)
+
+[node name="FoyerZone" type="Node3D" parent="." unique_id=395793355]
+
+[node name="ShopCounter" parent="FoyerZone" unique_id=1600629867 instance=ExtResource("scene_counter")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5, 0, 13.5)
+
+[node name="Stool" parent="FoyerZone" unique_id=1199258402 instance=ExtResource("scene_stool")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.3, 0, 13.5)
+
+[node name="DeliveryCrate1" parent="FoyerZone" unique_id=485067562 instance=ExtResource("scene_crate")]
+transform = Transform3D(0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, 0.965926, -5, 0, 14)
+
+[node name="DeliveryCrate2" parent="FoyerZone" unique_id=1814528017 instance=ExtResource("scene_crate")]
+transform = Transform3D(0.866025, 0, -0.5, 0, 1, 0, 0.5, 0, 0.866025, -7, 0, 14)
+
+[node name="DeliveryBarrel1" parent="FoyerZone" unique_id=1972770207 instance=ExtResource("scene_barrel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 11)
+
+[node name="DeliveryBarrel2" parent="FoyerZone" unique_id=1628288483 instance=ExtResource("scene_barrel")]
+transform = Transform3D(0.939693, 0, 0.34202, 0, 1, 0, -0.34202, 0, 0.939693, -12, 0, 12)
+
+[node name="ArmoryZone" type="Node3D" parent="." unique_id=9001272]
+
+[node name="ShelfWeapon1" parent="ArmoryZone" unique_id=643412677 instance=ExtResource("scene_shelf_weapon")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -16.7)
+rule = ExtResource("rule_w")
+
+[node name="ShelfWeapon2" parent="ArmoryZone" unique_id=614598953 instance=ExtResource("scene_shelf_weapon")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -16.7)
+rule = ExtResource("rule_w")
+
+[node name="ShelfWeapon3" parent="ArmoryZone" unique_id=446291845 instance=ExtResource("scene_shelf_weapon")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -16.7)
+rule = ExtResource("rule_w")
+
+[node name="ArmorStand1" parent="ArmoryZone" unique_id=1642440008 instance=ExtResource("scene_shelf_armor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -16)
+rule = ExtResource("rule_armor")
+
+[node name="ArmorStand2" parent="ArmoryZone" unique_id=223270061 instance=ExtResource("scene_shelf_armor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 0, -16)
+rule = ExtResource("rule_armor")
+
+[node name="ArmoryCrate1" parent="ArmoryZone" unique_id=130224456 instance=ExtResource("scene_crate")]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, -12, 0, -12)
+
+[node name="AnvilBase" type="MeshInstance3D" parent="ArmoryZone" unique_id=540461160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0.35, -12)
+mesh = SubResource("BoxMesh_anvil_base")
+
+[node name="ArmoryLight" type="OmniLight3D" parent="ArmoryZone" unique_id=331659394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, -12)
+light_color = Color(1, 0.65, 0.4, 1)
+light_energy = 2.8
+shadow_enabled = true
+omni_range = 15.0
+
+[node name="ApothecaryZone" type="Node3D" parent="." unique_id=2017149636]
+
+[node name="ShelfPotion1" parent="ApothecaryZone" unique_id=1214841465 instance=ExtResource("scene_shelf_potion")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.7, 0, -6)
+rule = ExtResource("rule_p")
+
+[node name="Sign" parent="ApothecaryZone/ShelfPotion1" index="6"]
+display_item = ExtResource("it_potion_fire")
+
+[node name="ShelfPotion2" parent="ApothecaryZone" unique_id=1743654391 instance=ExtResource("scene_shelf_potion")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.7, 0, 0)
+rule = ExtResource("rule_p")
+
+[node name="Sign" parent="ApothecaryZone/ShelfPotion2" index="6"]
+display_item = ExtResource("it_potion_nature")
+
+[node name="ShelfPotion3" parent="ApothecaryZone" unique_id=1094436576 instance=ExtResource("scene_shelf_potion")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 16.7, 0, 6)
+rule = ExtResource("rule_p")
+
+[node name="Sign" parent="ApothecaryZone/ShelfPotion3" index="6"]
+display_item = ExtResource("it_potion_frost")
+
+[node name="ApothecaryBarrel1" parent="ApothecaryZone" unique_id=1504277197 instance=ExtResource("scene_barrel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, 12)
+
+[node name="ApothecaryCrate" parent="ApothecaryZone" unique_id=1096660270 instance=ExtResource("scene_crate")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 16, 0, -11)
+
+[node name="ApothecaryLight" type="OmniLight3D" parent="ApothecaryZone" unique_id=722030685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 5, 0)
+light_color = Color(0.65, 1, 0.75, 1)
+light_energy = 2.2
+shadow_enabled = true
+omni_range = 15.0
+
+[node name="UpperArchiveZone" type="Node3D" parent="." unique_id=1403400750]
+
+[node name="ShelfTome1" parent="UpperArchiveZone" unique_id=1387375539 instance=ExtResource("scene_shelf_tome")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16.7, 0, -6)
+rule = ExtResource("rule_t")
+
+[node name="ShelfTome2" parent="UpperArchiveZone" unique_id=1480327501 instance=ExtResource("scene_shelf_tome")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16.7, 0, 0)
+rule = ExtResource("rule_t")
+
+[node name="ShelfTome3" parent="UpperArchiveZone" unique_id=975984790 instance=ExtResource("scene_shelf_tome")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -16.7, 0, 6)
+rule = ExtResource("rule_t")
+
+[node name="ArchiveLight" type="OmniLight3D" parent="UpperArchiveZone" unique_id=242719647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 2.5, 0)
+light_color = Color(0.65, 0.75, 1, 1)
+light_energy = 2.8
+shadow_enabled = true
+omni_range = 15.0
+
+[node name="BasementVaultZone" type="Node3D" parent="." unique_id=1524823114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0, 4.8)
+
+[node name="ArmorStandVault" parent="BasementVaultZone" unique_id=2037125357 instance=ExtResource("scene_shelf_armor")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1.1, -3, -3.3)
+rule = ExtResource("rule_armor")
+
+[node name="VaultPedestal1" parent="BasementVaultZone" unique_id=657649315 instance=ExtResource("scene_pedestal_vault")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2, -3, -6.4)
+rule = ExtResource("rule_vault")
+
+[node name="VaultPedestal2" parent="BasementVaultZone" unique_id=336760912 instance=ExtResource("scene_pedestal_vault")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -3, -6.4)
+rule = ExtResource("rule_vault")
+
+[node name="VaultPedestal3" parent="BasementVaultZone" unique_id=1936570146 instance=ExtResource("scene_pedestal_vault")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, -3, -6.4)
+rule = ExtResource("rule_vault")
+
+[node name="VaultLight" type="OmniLight3D" parent="BasementVaultZone" unique_id=1235938028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, -1.2, -3.3)
+light_color = Color(0.25, 0.85, 1, 1)
+light_energy = 3.5
+shadow_enabled = true
+omni_range = 10.0
+
+[node name="Chandelier" parent="." unique_id=1060738183 instance=ExtResource("scene_chandelier")]
+transform = Transform3D(1.4, 0, 0, 0, 1.4, 0, 0, 0, 1.4, 1.0667821, 7.311325, 0)
+
+[node name="CentralLight" type="OmniLight3D" parent="Chandelier" unique_id=1186363193]
+transform = Transform3D(0.71428573, 0, 0, 0, 0.71428573, 0, 0, 0, 0.71428573, 0, -1.0749893, 0)
+light_color = Color(1, 0.92, 0.82, 1)
+light_energy = 4.8
+shadow_enabled = true
+omni_range = 16.0
+
+[node name="SconcePillarNW" parent="." unique_id=567939778 instance=ExtResource("scene_sconce")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -9.2, 2.1, -8.4)
+
+[node name="SconcePillarNE" parent="." unique_id=1853271627 instance=ExtResource("scene_sconce")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 9.2, 2.1, -8.4)
+
+[node name="SconcePillarSW" parent="." unique_id=709460043 instance=ExtResource("scene_sconce")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -9.2, 2.1, 8.4)
+
+[node name="SconcePillarSE" parent="." unique_id=747776423 instance=ExtResource("scene_sconce")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 9.2, 2.1, 8.4)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=128965164]
+
+[node name="Crosshair" type="CenterContainer" parent="HUD" unique_id=1788694513]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="HUD/Crosshair" unique_id=1497470724]
+custom_minimum_size = Vector2(4, 4)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.44074616, 0.7719269, 0.2597238, 1)
+
+[node name="Progress" type="VBoxContainer" parent="HUD"]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 336.0
+offset_bottom = 76.0
+mouse_filter = 2
+
+[node name="ItemsLabel" type="Label" parent="HUD/Progress"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+
+[node name="ContainersLabel" type="Label" parent="HUD/Progress"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 20
+
+[node name="CompletionLabel" type="Label" parent="HUD"]
+visible = false
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -180.0
+offset_top = 20.0
+offset_right = 180.0
+offset_bottom = 56.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+text = "Container Restored!"
+horizontal_alignment = 1
+
+[node name="HintLabel" type="Label" parent="HUD" unique_id=1383003384]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_top = -110.0
+offset_right = 250.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="WinLabel" type="Label" parent="HUD" unique_id=331499958]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -67.5
+offset_top = -11.5
+offset_right = 67.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "Library is tidied up!"
+horizontal_alignment = 1
+
+[node name="Fill_-10_-12" type="OmniLight3D" parent="." unique_id=1645473217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 5.8, -12)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_-10_0" type="OmniLight3D" parent="." unique_id=940517337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 5.8, 0)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_-10_12" type="OmniLight3D" parent="." unique_id=819784349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 5.8, 12)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_0_-12" type="OmniLight3D" parent="." unique_id=1435353730]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, -12)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_0_0" type="OmniLight3D" parent="." unique_id=1550273953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 0)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_0_12" type="OmniLight3D" parent="." unique_id=536780422]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.8, 12)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_10_-12" type="OmniLight3D" parent="." unique_id=174139934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 5.8, -12)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_10_0" type="OmniLight3D" parent="." unique_id=59706161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 5.8, 0)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Fill_10_12" type="OmniLight3D" parent="." unique_id=46817183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 5.8, 12)
+light_color = Color(1, 0.87, 0.7, 1)
+light_energy = 1.2
+omni_range = 12.0
+
+[node name="Items" type="Node3D" parent="." unique_id=188525329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2919426, 0)
+script = ExtResource("9_2ch04")
+item_scene = ExtResource("10_4ugfp")
+items = Array[ExtResource("item_data_script")]([ExtResource("it_tome_fire"), ExtResource("it_tome_nature"), ExtResource("it_tome_frost"), ExtResource("it_potion_fire"), ExtResource("it_potion_nature"), ExtResource("it_potion_frost"), ExtResource("it_weapon_fire"), ExtResource("it_weapon_nature"), ExtResource("it_weapon_frost"), ExtResource("it_armor_frost"), ExtResource("it_artifact_arcane")])
+area = Vector3(2.2, 0, 1.5)
+
+[editable path="ApothecaryZone/ShelfPotion1"]
+
+[editable path="ApothecaryZone/ShelfPotion2"]
+
+[editable path="ApothecaryZone/ShelfPotion3"]

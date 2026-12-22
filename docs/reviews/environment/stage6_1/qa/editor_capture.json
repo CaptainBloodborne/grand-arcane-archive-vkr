@@ -1,0 +1,139 @@
+{
+	"before_scene": "res://scenes/previews/meridian_nexus_stage6_review.tscn",
+	"excluded": "HUD, review placard, loose items and station labels. No architecture hidden by capture.",
+	"records": [
+		{
+			"file": "renders/editor_hall.png",
+			"mode": "editor",
+			"orthographic_height_m": null,
+			"position_m": [
+				5.0,
+				5.5,
+				11.0
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.0,
+				2.40000009536743,
+				-1.0
+			],
+			"up": [
+				-0.0892145112156868,
+				0.972725868225098,
+				-0.214114800095558
+			],
+			"vertical_fov_deg": 62.0,
+			"view": "hall"
+		},
+		{
+			"file": "renders/editor_basement.png",
+			"mode": "editor",
+			"orthographic_height_m": null,
+			"position_m": [
+				0.0,
+				1.70000004768372,
+				-7.0
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.0,
+				1.35000002384186,
+				-10.0
+			],
+			"up": [
+				0.0,
+				0.993263185024261,
+				-0.115880712866783
+			],
+			"vertical_fov_deg": 67.0,
+			"view": "basement"
+		},
+		{
+			"file": "renders/editor_layout.png",
+			"mode": "editor",
+			"orthographic_height_m": 28.0,
+			"position_m": [
+				0.0,
+				9.30000019073486,
+				0.0
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"up": [
+				0.0,
+				-0.0000000437113882867379,
+				-1.0
+			],
+			"vertical_fov_deg": null,
+			"view": "layout"
+		},
+		{
+			"file": "renders/editor_support_arcane.png",
+			"mode": "editor",
+			"orthographic_height_m": null,
+			"position_m": [
+				1.93858957290649,
+				4.70989656448364,
+				0.384999990463257
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.64788830280304,
+				5.10192966461182,
+				0.384999990463257
+			],
+			"up": [
+				0.290626257658005,
+				0.956836700439453,
+				-0.0000000127036772212819
+			],
+			"vertical_fov_deg": 25.0,
+			"view": "support_arcane"
+		},
+		{
+			"file": "renders/editor_support_nature.png",
+			"mode": "editor",
+			"orthographic_height_m": null,
+			"position_m": [
+				-1.93858957290649,
+				3.45010304450989,
+				-0.384999990463257
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				-0.64788830280304,
+				3.05806994438171,
+				-0.384999990463257
+			],
+			"up": [
+				-0.290626257658005,
+				-0.956836700439453,
+				-0.000000100126456459293
+			],
+			"vertical_fov_deg": 25.0,
+			"view": "support_nature"
+		}
+	],
+	"renderer": "forward_plus",
+	"scene": "res://scenes/previews/meridian_nexus_stage6_1_review.tscn",
+	"source": "Editor edited scene World3D via SubViewport"
+}

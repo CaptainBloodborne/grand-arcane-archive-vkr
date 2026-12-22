@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c21580chrmtgs" path="res://scripts/shelf.gd" id="1_sh"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/timber_beam.tres" id="2_beam"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/lantern_iron.tres" id="3_iron"]
+[ext_resource type="PackedScene" uid="uid://drxxy5w28lhak" path="res://scenes/slot.tscn" id="4_sl"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_base"]
+material = ExtResource("2_beam")
+size = Vector3(1.1, 0.12, 0.6)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pole"]
+material = ExtResource("3_iron")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 1.4
+
+[sub_resource type="BoxMesh" id="BoxMesh_hanger"]
+material = ExtResource("3_iron")
+size = Vector3(0.6, 0.05, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_stand"]
+size = Vector3(1.1, 1.5, 0.6)
+
+[node name="ShelfArmor" type="Node3D"]
+script = ExtResource("1_sh")
+slot_size = 3
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="Base" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+mesh = SubResource("BoxMesh_base")
+
+[node name="Pole" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.76, 0)
+mesh = SubResource("CylinderMesh_pole")
+
+[node name="Crossbar" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+mesh = SubResource("BoxMesh_hanger")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+shape = SubResource("BoxShape3D_stand")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot" parent="Slots" instance=ExtResource("4_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+size_class = 3
+
+[node name="Sign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+billboard = 1
+font_size = 28
+outline_size = 8

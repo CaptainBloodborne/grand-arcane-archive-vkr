@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/item_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"artifact_arcane"
+display_name = "Orb of the Astral Void"
+category = 4
+element = 4
+rarity = 3
+color = Color(0.65, 0.35, 0.95, 1)
+shape = 2
+size_class = 0
+size = Vector3(0.16, 0.16, 0.16)

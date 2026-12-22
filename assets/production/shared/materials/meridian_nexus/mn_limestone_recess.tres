@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "MN | Limestone recess"
+albedo_color = Color(0.296138, 0.258183, 0.184475, 1)
+metallic = 0.0
+roughness = 0.9
+cull_mode = 2

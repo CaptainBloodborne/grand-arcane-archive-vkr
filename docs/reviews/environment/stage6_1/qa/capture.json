@@ -1,0 +1,295 @@
+{
+	"before_scene": "res://scenes/previews/meridian_nexus_stage6_review.tscn",
+	"excluded": "HUD, review placard, loose items and station labels. No architecture hidden by capture.",
+	"records": [
+		{
+			"file": "renders/before_support_arcane.png",
+			"mode": "before",
+			"orthographic_height_m": null,
+			"position_m": [
+				1.93858957290649,
+				4.70989656448364,
+				0.384999990463257
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.64788830280304,
+				5.10192966461182,
+				0.384999990463257
+			],
+			"up": [
+				0.290626257658005,
+				0.956836700439453,
+				-0.0000000127036772212819
+			],
+			"vertical_fov_deg": 25.0,
+			"view": "support_arcane"
+		},
+		{
+			"file": "renders/before_support_nature.png",
+			"mode": "before",
+			"orthographic_height_m": null,
+			"position_m": [
+				-1.93858957290649,
+				3.45010304450989,
+				-0.384999990463257
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				-0.64788830280304,
+				3.05806994438171,
+				-0.384999990463257
+			],
+			"up": [
+				-0.290626257658005,
+				-0.956836700439453,
+				-0.000000100126456459293
+			],
+			"vertical_fov_deg": 25.0,
+			"view": "support_nature"
+		},
+		{
+			"file": "renders/runtime_hall.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				5.0,
+				5.5,
+				11.0
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.0,
+				2.40000009536743,
+				-1.0
+			],
+			"up": [
+				-0.0892145112156868,
+				0.972725868225098,
+				-0.214114800095558
+			],
+			"vertical_fov_deg": 62.0,
+			"view": "hall"
+		},
+		{
+			"file": "renders/runtime_basement.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				0.0,
+				1.70000004768372,
+				-7.0
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.0,
+				1.35000002384186,
+				-10.0
+			],
+			"up": [
+				0.0,
+				0.993263185024261,
+				-0.115880712866783
+			],
+			"vertical_fov_deg": 67.0,
+			"view": "basement"
+		},
+		{
+			"file": "renders/runtime_layout.png",
+			"mode": "runtime",
+			"orthographic_height_m": 28.0,
+			"position_m": [
+				0.0,
+				9.30000019073486,
+				0.0
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"up": [
+				0.0,
+				-0.0000000437113882867379,
+				-1.0
+			],
+			"vertical_fov_deg": null,
+			"view": "layout"
+		},
+		{
+			"file": "renders/runtime_support_arcane.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				1.93858957290649,
+				4.70989656448364,
+				0.384999990463257
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.64788830280304,
+				5.10192966461182,
+				0.384999990463257
+			],
+			"up": [
+				0.290626257658005,
+				0.956836700439453,
+				-0.0000000127036772212819
+			],
+			"vertical_fov_deg": 25.0,
+			"view": "support_arcane"
+		},
+		{
+			"file": "renders/runtime_element_arcane.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				0.0253270864486694,
+				5.70826864242554,
+				2.03965282440186
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				0.651754975318909,
+				5.10802888870239,
+				0.629050016403198
+			],
+			"up": [
+				0.147106647491455,
+				0.932002127170563,
+				-0.331257700920105
+			],
+			"vertical_fov_deg": 21.0,
+			"view": "element_arcane"
+		},
+		{
+			"file": "renders/runtime_support_nature.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				-1.93858957290649,
+				3.45010304450989,
+				-0.384999990463257
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				-0.64788830280304,
+				3.05806994438171,
+				-0.384999990463257
+			],
+			"up": [
+				-0.290626257658005,
+				-0.956836700439453,
+				-0.000000100126456459293
+			],
+			"vertical_fov_deg": 25.0,
+			"view": "support_nature"
+		},
+		{
+			"file": "renders/runtime_element_nature.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				-0.0253270864486694,
+				2.45173120498657,
+				-2.03965282440186
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				-0.651754975318909,
+				3.05197095870972,
+				-0.629050016403198
+			],
+			"up": [
+				0.147106647491455,
+				0.932002127170563,
+				-0.331257700920105
+			],
+			"vertical_fov_deg": 21.0,
+			"view": "element_nature"
+		},
+		{
+			"file": "renders/runtime_element_fire.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				-2.21139645576477,
+				5.03511142730713,
+				-1.00477385520935
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				-1.20245802402496,
+				4.68302202224731,
+				0.260365009307861
+			],
+			"up": [
+				0.132560849189758,
+				0.977137565612793,
+				0.166222140192986
+			],
+			"vertical_fov_deg": 21.0,
+			"view": "element_fire"
+		},
+		{
+			"file": "renders/runtime_element_frost.png",
+			"mode": "runtime",
+			"orthographic_height_m": null,
+			"position_m": [
+				2.21139621734619,
+				3.12488746643066,
+				1.00477397441864
+			],
+			"resolution": [
+				1920,
+				1080
+			],
+			"target_m": [
+				1.20245802402496,
+				3.47697710990906,
+				-0.260365009307861
+			],
+			"up": [
+				0.132560908794403,
+				0.977137565612793,
+				0.166222244501114
+			],
+			"vertical_fov_deg": 21.0,
+			"view": "element_frost"
+		}
+	],
+	"renderer": "forward_plus",
+	"scene": "res://scenes/previews/meridian_nexus_stage6_1_review.tscn",
+	"source": "Runtime review scenes"
+}

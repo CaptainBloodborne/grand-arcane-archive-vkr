@@ -1,0 +1,585 @@
+{
+  "stage": 5,
+  "before": false,
+  "test": false,
+  "blend": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+  "scene": "Meridian Nexus | Review",
+  "view_count": 25,
+  "records": [
+    {
+      "id": "01",
+      "file": "review/stage5/renders/01_full_monument_front.png",
+      "label": "FULL MONUMENT | FRONT ELEVATION",
+      "camera": "CAM | Front orthographic",
+      "camera_location": [
+        0.0,
+        -20.0,
+        2.75
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 55.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "636bf5b287c80c59c7dbabe7b74e01460ef2e4d13656d460011b3ac12adce06a"
+    },
+    {
+      "id": "02",
+      "file": "review/stage5/renders/02_full_monument_three_quarter.png",
+      "label": "FULL MONUMENT | THREE-QUARTER",
+      "camera": "CAM | Three-quarter",
+      "camera_location": [
+        -8.0,
+        -10.5,
+        4.8
+      ],
+      "camera_rotation_euler": [
+        1.405652,
+        -0.0,
+        -0.651077
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "bd4ff97e3cea503289a6905218af043240026c4da33bc33b53c04cd0f57cb9e9"
+    },
+    {
+      "id": "03",
+      "file": "review/stage5/renders/03_full_monument_rear_three_quarter.png",
+      "label": "FULL MONUMENT | REAR THREE-QUARTER",
+      "camera": "TMP | Stage 5 | 03_full_monument_rear_three_quarter",
+      "camera_location": [
+        6.4,
+        8.4,
+        4.9
+      ],
+      "camera_rotation_euler": [
+        1.383625,
+        -0.0,
+        2.490516
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "9060865ec33c53a01579eb1d017d6ecae0497ee0fb139f31e6f3fd2e82632a83"
+    },
+    {
+      "id": "04",
+      "file": "review/stage5/renders/04_full_monument_west_lateral.png",
+      "label": "FULL MONUMENT | WEST LATERAL",
+      "camera": "TMP | Stage 5 | 04_full_monument_west_lateral",
+      "camera_location": [
+        -10.2,
+        0.0,
+        3.6
+      ],
+      "camera_rotation_euler": [
+        1.502276,
+        -0.0,
+        -1.570797
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "18391963d1fb6dd1eb1c99b365cd83758a094a541dd9cda4bd54b3a64f0d7433"
+    },
+    {
+      "id": "05",
+      "file": "review/stage5/renders/05_full_monument_east_lateral.png",
+      "label": "FULL MONUMENT | EAST LATERAL",
+      "camera": "TMP | Stage 5 | 05_full_monument_east_lateral",
+      "camera_location": [
+        10.2,
+        0.0,
+        3.6
+      ],
+      "camera_rotation_euler": [
+        1.502276,
+        0.0,
+        1.570797
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "6e11abc81b94154fd01d0fb78b53a80a7e3237c0b7cfd7b9b4aa4f73a73fbcd0"
+    },
+    {
+      "id": "06",
+      "file": "review/stage5/renders/06_armillary_three_quarter.png",
+      "label": "ARMILLARY | THREE-QUARTER",
+      "camera": "TMP | Stage 5 | 06_armillary_three_quarter",
+      "camera_location": [
+        4.7,
+        -5.8,
+        5.7
+      ],
+      "camera_rotation_euler": [
+        1.366076,
+        0.0,
+        0.681017
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "8746032462d8135f498c8c1d5cf2d26e8243a12bbf5e8eb8a2f346dd024203dd"
+    },
+    {
+      "id": "07",
+      "file": "review/stage5/renders/07_armillary_front.png",
+      "label": "ARMILLARY | FRONT",
+      "camera": "TMP | Stage 5 | 07_armillary_front",
+      "camera_location": [
+        0.0,
+        -7.6,
+        4.35
+      ],
+      "camera_rotation_euler": [
+        1.551062,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 65.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "570ee9774dd6cad1092728f77d633503d7eda876888a8f30df26acc124f66759"
+    },
+    {
+      "id": "08",
+      "file": "review/stage5/renders/08_armillary_rear.png",
+      "label": "ARMILLARY | REAR",
+      "camera": "TMP | Stage 5 | 08_armillary_rear",
+      "camera_location": [
+        0.0,
+        7.6,
+        4.35
+      ],
+      "camera_rotation_euler": [
+        1.551062,
+        0.0,
+        3.141593
+      ],
+      "lens_mm": 65.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "896948f33eb7f6814a65d1d252429b4f1b2880146b4dc5c08306c86abd4fa6ad"
+    },
+    {
+      "id": "09",
+      "file": "review/stage5/renders/09_armillary_top.png",
+      "label": "ARMILLARY | TOP THREE-QUARTER",
+      "camera": "TMP | Stage 5 | 09_armillary_top",
+      "camera_location": [
+        2.8,
+        -4.6,
+        7.4
+      ],
+      "camera_rotation_euler": [
+        1.021022,
+        -0.0,
+        0.546789
+      ],
+      "lens_mm": 55.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "aef13e3e44fc50cadbb93503b3994c7ebf57068eab92a9a6c10e745e3aa55ed4"
+    },
+    {
+      "id": "10",
+      "file": "review/stage5/renders/10_armillary_bearing_detail.png",
+      "label": "ARMILLARY | SOUTH BEARING AND COLUMN",
+      "camera": "TMP | Stage 5 | 10_armillary_bearing_detail",
+      "camera_location": [
+        1.5,
+        -3.3,
+        3.05
+      ],
+      "camera_rotation_euler": [
+        1.543216,
+        -0.0,
+        0.426627
+      ],
+      "lens_mm": 75.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "4eb8eaddfcce2fecaa99d7d4caf8933331ac154b7602b0fa4dfbf4731d37d920"
+    },
+    {
+      "id": "11",
+      "file": "review/stage5/renders/11_armillary_crown_detail.png",
+      "label": "ARMILLARY | NORTH BEARING AND CROWN HANGER",
+      "camera": "TMP | Stage 5 | 11_armillary_crown_detail",
+      "camera_location": [
+        0.8,
+        -2.6,
+        5.7
+      ],
+      "camera_rotation_euler": [
+        1.446455,
+        -0.0,
+        0.298499
+      ],
+      "lens_mm": 90.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "cd2699b8ac626617d8a805f3bd1d646267e59888560e9e1e015c569fc1678e66"
+    },
+    {
+      "id": "12",
+      "file": "review/stage5/renders/12_armillary_guide_detail.png",
+      "label": "ARMILLARY | ECLIPTIC GUIDE ROLLER",
+      "camera": "TMP | Stage 5 | 12_armillary_guide_detail",
+      "camera_location": [
+        1.62,
+        -1.3,
+        4.58
+      ],
+      "camera_rotation_euler": [
+        1.117766,
+        -0.0,
+        0.255088
+      ],
+      "lens_mm": 115.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "c2b856fa02237129bc2c7c0dc8ce30d71ecf3c0dfb9d56838aedfb5543253692"
+    },
+    {
+      "id": "13",
+      "file": "review/stage5/renders/13_element_fire.png",
+      "label": "ELEMENT | FIRE CARNELIAN",
+      "camera": "TMP | Stage 5 | 13_element_fire",
+      "camera_location": [
+        -4.15,
+        -2.55,
+        5.15
+      ],
+      "camera_rotation_euler": [
+        1.446327,
+        0.0,
+        -0.910366
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "d711bc456aa9dccf547ba5b46d98da4ea575d02afd98793b295413d1651c3daf"
+    },
+    {
+      "id": "14",
+      "file": "review/stage5/renders/14_element_frost.png",
+      "label": "ELEMENT | FROST QUARTZ",
+      "camera": "TMP | Stage 5 | 14_element_frost",
+      "camera_location": [
+        3.0,
+        2.1,
+        4.0
+      ],
+      "camera_rotation_euler": [
+        1.370183,
+        0.0,
+        2.367767
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "5c8d178aff5e681efd7aebf824b4ea2c865192b5a8c065993f0645fcd6d53324"
+    },
+    {
+      "id": "15",
+      "file": "review/stage5/renders/15_element_nature.png",
+      "label": "ELEMENT | NATURE JADE",
+      "camera": "TMP | Stage 5 | 15_element_nature",
+      "camera_location": [
+        -3.6,
+        1.4,
+        3.3
+      ],
+      "camera_rotation_euler": [
+        1.521613,
+        -0.0,
+        -1.826564
+      ],
+      "lens_mm": 70.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "38d318f52a8e2c2c83ceabddad672c4c60d2f454c41051ce793d78ca48b05718"
+    },
+    {
+      "id": "16",
+      "file": "review/stage5/renders/16_element_arcane.png",
+      "label": "ELEMENT | ARCANE FLUORITE",
+      "camera": "TMP | Stage 5 | 16_element_arcane",
+      "camera_location": [
+        2.2,
+        -2.5,
+        6.1
+      ],
+      "camera_rotation_euler": [
+        1.183006,
+        0.0,
+        0.691297
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "9c4be5a6243c5ec55045df296684611260369023199521ab0f4666720fa9b753"
+    },
+    {
+      "id": "17",
+      "file": "review/stage5/renders/17_elements_group_south.png",
+      "label": "ELEMENTS | SOUTH-EAST GROUP",
+      "camera": "TMP | Stage 5 | 17_elements_group_south",
+      "camera_location": [
+        4.8,
+        -4.8,
+        5.4
+      ],
+      "camera_rotation_euler": [
+        1.395827,
+        -0.0,
+        0.785398
+      ],
+      "lens_mm": 50.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "ba868d354f910f17f75b677326a76c5948bcc1cec6734f5518c5bef9e6aaf657"
+    },
+    {
+      "id": "18",
+      "file": "review/stage5/renders/18_elements_group_north.png",
+      "label": "ELEMENTS | NORTH-WEST GROUP",
+      "camera": "TMP | Stage 5 | 18_elements_group_north",
+      "camera_location": [
+        -4.8,
+        4.8,
+        4.8
+      ],
+      "camera_rotation_euler": [
+        1.482637,
+        0.0,
+        -2.356194
+      ],
+      "lens_mm": 50.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "aa60157f9ac2362dc970c9518701c9d14e5683ee01e090bfeb56deebf0b68ad2"
+    },
+    {
+      "id": "19",
+      "file": "review/stage5/renders/19_context_5m_eye_level.png",
+      "label": "SPATIAL | 5 m EYE-LEVEL APPROACH",
+      "camera": "TMP | Stage 5 | 19_context_5m_eye_level",
+      "camera_location": [
+        0.0,
+        -5.0,
+        1.65
+      ],
+      "camera_rotation_euler": [
+        1.834508,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 24.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "af4b7ada1b11162f9035a14fcae762d0482305b804c1eb2bba49307ed1d10b9f"
+    },
+    {
+      "id": "20",
+      "file": "review/stage5/renders/20_context_hall_wide.png",
+      "label": "SPATIAL | HALL CONTEXT",
+      "camera": "TMP | Stage 5 | 20_context_hall_wide",
+      "camera_location": [
+        -4.8,
+        -6.4,
+        2.9
+      ],
+      "camera_rotation_euler": [
+        1.533314,
+        -0.0,
+        -0.643501
+      ],
+      "lens_mm": 30.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "15970981aaa0b16a4ddb1cf47cc1fb5fdfaddd2aa3c12aaaeaa38b709ffdc930"
+    },
+    {
+      "id": "21",
+      "file": "review/stage5/renders/21_context_high_three_quarter.png",
+      "label": "SPATIAL | HIGH THREE-QUARTER WITH MOSAIC",
+      "camera": "TMP | Stage 5 | 21_context_high_three_quarter",
+      "camera_location": [
+        5.0,
+        -6.6,
+        5.6
+      ],
+      "camera_rotation_euler": [
+        1.212559,
+        -0.0,
+        0.648332
+      ],
+      "lens_mm": 32.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "5db4b7dcfb5b53707bafd1930a80a4d0b7f2320d0acca370515b071a945f72a1"
+    },
+    {
+      "id": "22",
+      "file": "review/stage5/renders/22_context_east_5m.png",
+      "label": "SPATIAL | 5 m EAST EYE-LEVEL",
+      "camera": "TMP | Stage 5 | 22_context_east_5m",
+      "camera_location": [
+        5.2,
+        0.0,
+        1.7
+      ],
+      "camera_rotation_euler": [
+        1.815775,
+        -0.0,
+        1.570796
+      ],
+      "lens_mm": 24.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "e7da53f1947eca40c6eebf7ab57c6de6d5e38ee11b3261d53750698ee77320c8"
+    },
+    {
+      "id": "23",
+      "file": "review/stage5/renders/23_compare_full_front.png",
+      "label": "BEFORE / AFTER | FRONT ELEVATION",
+      "camera": "CAM | Front orthographic",
+      "camera_location": [
+        0.0,
+        -20.0,
+        2.75
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 55.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "5ace32900f827aec31c9e787f658d0cf4d216dd268f70d2a49f16a7eebc6f822"
+    },
+    {
+      "id": "24",
+      "file": "review/stage5/renders/24_compare_three_quarter.png",
+      "label": "BEFORE / AFTER | THREE-QUARTER",
+      "camera": "CAM | Three-quarter",
+      "camera_location": [
+        -8.0,
+        -10.5,
+        4.8
+      ],
+      "camera_rotation_euler": [
+        1.405652,
+        -0.0,
+        -0.651077
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "fa43cdddf19c145f3c73f1cc4f85418968fa1bea1918de2b7746421ed38958aa"
+    },
+    {
+      "id": "25",
+      "file": "review/stage5/renders/25_compare_bearing_detail.png",
+      "label": "BEFORE / AFTER | SOUTH BEARING",
+      "camera": "CAM | Bearing close",
+      "camera_location": [
+        1.35,
+        -2.45,
+        3.75
+      ],
+      "camera_rotation_euler": [
+        1.199237,
+        -0.0,
+        0.503626
+      ],
+      "lens_mm": 75.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "8e2f18cde5a48a9ae0c993b076f29e08b572d47bb1c8d92b7a15dd4571802362"
+    }
+  ]
+}

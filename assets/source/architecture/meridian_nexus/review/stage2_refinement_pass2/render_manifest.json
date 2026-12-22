@@ -1,0 +1,107 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_pass2_render_manifest_v1",
+  "source_blend": "meridian_nexus_stage2_refinement_pass2.blend",
+  "render_settings": {
+    "engine": "CYCLES",
+    "resolution": [
+      1600,
+      1600
+    ],
+    "samples": 48,
+    "device": "CPU",
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "views": [
+    {
+      "file": "01_full_monument_three_quarter",
+      "label": "FULL MONUMENT | THREE-QUARTER"
+    },
+    {
+      "file": "02_full_monument_front_orthographic",
+      "label": "FULL MONUMENT | FRONT ORTHOGRAPHIC"
+    },
+    {
+      "file": "03_globe_isolated_front",
+      "label": "ISOLATED GLOBE | FRONT"
+    },
+    {
+      "file": "04_globe_isolated_three_quarter",
+      "label": "ISOLATED GLOBE | THREE-QUARTER"
+    },
+    {
+      "file": "05_globe_isolated_rear",
+      "label": "ISOLATED GLOBE | REAR"
+    },
+    {
+      "file": "06_atlas_detail_closeup",
+      "label": "ATLAS DETAIL | CLOSE-UP"
+    },
+    {
+      "file": "07_full_monument_5m",
+      "label": "FULL MONUMENT | 5 m"
+    },
+    {
+      "file": "08_globe_isolated_left_three_quarter",
+      "label": "ISOLATED GLOBE | LEFT THREE-QUARTER"
+    },
+    {
+      "file": "09_flattened_atlas",
+      "label": "FLATTENED ATLAS"
+    }
+  ],
+  "variants": {
+    "variant_a_moderate": {
+      "label": "A MODERATE ENRICHMENT",
+      "material": "MAT | Globe | Meridian Celestial Atlas | P2 A Moderate",
+      "emission_strength": 0.0,
+      "render_seconds": {
+        "01_full_monument_three_quarter": 27.66,
+        "02_full_monument_front_orthographic": 24.36,
+        "03_globe_isolated_front": 26.96,
+        "04_globe_isolated_three_quarter": 27.18,
+        "05_globe_isolated_rear": 25.95,
+        "06_atlas_detail_closeup": 27.75,
+        "07_full_monument_5m": 26.39,
+        "08_globe_isolated_left_three_quarter": 26.62
+      },
+      "directory": "renders/variant_a_moderate",
+      "flattened_atlas": "renders/variant_a_moderate/09_flattened_atlas.png"
+    },
+    "variant_b_balanced": {
+      "label": "B RECOMMENDED BALANCE",
+      "material": "MAT | Globe | Meridian Celestial Atlas | P2 B Balanced",
+      "emission_strength": 0.0,
+      "render_seconds": {
+        "01_full_monument_three_quarter": 27.4,
+        "02_full_monument_front_orthographic": 24.52,
+        "03_globe_isolated_front": 26.31,
+        "04_globe_isolated_three_quarter": 26.16,
+        "05_globe_isolated_rear": 25.35,
+        "06_atlas_detail_closeup": 27.49,
+        "07_full_monument_5m": 25.87,
+        "08_globe_isolated_left_three_quarter": 25.9
+      },
+      "directory": "renders/variant_b_balanced",
+      "flattened_atlas": "renders/variant_b_balanced/09_flattened_atlas.png"
+    },
+    "variant_c_maximum": {
+      "label": "C MAXIMUM ACCEPTABLE DENSITY",
+      "material": "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum",
+      "emission_strength": 0.0,
+      "render_seconds": {
+        "01_full_monument_three_quarter": 26.89,
+        "02_full_monument_front_orthographic": 24.18,
+        "03_globe_isolated_front": 25.96,
+        "04_globe_isolated_three_quarter": 25.71,
+        "05_globe_isolated_rear": 25.48,
+        "06_atlas_detail_closeup": 27.32,
+        "07_full_monument_5m": 25.82,
+        "08_globe_isolated_left_three_quarter": 25.88
+      },
+      "directory": "renders/variant_c_maximum",
+      "flattened_atlas": "renders/variant_c_maximum/09_flattened_atlas.png"
+    }
+  },
+  "test_mode": false
+}

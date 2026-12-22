@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b6th6pouwuwgc"]
+
+[ext_resource type="PackedScene" uid="uid://dkv8ydo7b46hw" path="res://scenes/end.tscn" id="End"]
+
+[node name="ApothecarySortingEnd" instance=ExtResource("End")]
+game_scene = "res://staging/gameplay/sorting/apothecary_sorting.tscn"

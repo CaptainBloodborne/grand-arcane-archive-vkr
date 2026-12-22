@@ -1,0 +1,79 @@
+{
+  "stage": 5,
+  "before": true,
+  "test": false,
+  "blend": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+  "scene": "Meridian Nexus | Review",
+  "view_count": 3,
+  "records": [
+    {
+      "id": "23",
+      "file": "review/stage5/qa/before/23_compare_full_front.png",
+      "label": "BEFORE / AFTER | FRONT ELEVATION",
+      "camera": "CAM | Front orthographic",
+      "camera_location": [
+        0.0,
+        -20.0,
+        2.75
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 55.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "7196a3d7ae0eb310009e98480b90338093aa37b82e76082d175e11887aad23d4"
+    },
+    {
+      "id": "24",
+      "file": "review/stage5/qa/before/24_compare_three_quarter.png",
+      "label": "BEFORE / AFTER | THREE-QUARTER",
+      "camera": "CAM | Three-quarter",
+      "camera_location": [
+        -8.0,
+        -10.5,
+        4.8
+      ],
+      "camera_rotation_euler": [
+        1.405652,
+        -0.0,
+        -0.651077
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "be86183d487bb931318fa1d753cba64d33114e7914a84cc0091035a4166cc75a"
+    },
+    {
+      "id": "25",
+      "file": "review/stage5/qa/before/25_compare_bearing_detail.png",
+      "label": "BEFORE / AFTER | SOUTH BEARING",
+      "camera": "CAM | Bearing close",
+      "camera_location": [
+        1.35,
+        -2.45,
+        3.75
+      ],
+      "camera_rotation_euler": [
+        1.199237,
+        -0.0,
+        0.503626
+      ],
+      "lens_mm": 75.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "b6867d6a89e29970751a928685669759f074d2b3bd888790c3c13337a5c9ad43"
+    }
+  ]
+}

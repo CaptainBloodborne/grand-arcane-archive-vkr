@@ -1,0 +1,2414 @@
+{
+ "schema": "meridian_nexus_stage2_accounting_v1",
+ "generated_by": "capture_meridian_nexus_stage2_accounting.py",
+ "source": "meridian_nexus_stage2.blend",
+ "source_sha256": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d",
+ "source_size_bytes": 1785660,
+ "blender_version": "5.3.1",
+ "scene": {
+  "name": "Meridian Nexus | Review",
+  "objects": 109,
+  "type_counts": {
+   "MESH": 79,
+   "EMPTY": 7,
+   "FONT": 10,
+   "CAMERA": 8,
+   "LIGHT": 5
+  },
+  "meshes": 79,
+  "materials": 18,
+  "images": 7,
+  "texts": 2,
+  "triangles_all_meshes": 109014
+ },
+ "asset_scene": {
+  "objects": 39,
+  "meshes": 37,
+  "triangles": 59104,
+  "vertices": 30368
+ },
+ "counts": {
+  "lower_assembly_meshes": 37,
+  "lower_assembly_triangles": 59104,
+  "lower_assembly_vertices": 30368,
+  "armillary_meshes": 14,
+  "armillary_triangles": 8532,
+  "globe_objects": 5,
+  "globe_meshes": 4,
+  "globe_triangles": 31712,
+  "globe_vertices": 16098,
+  "delivered_meshes": 41,
+  "delivered_triangles": 90816,
+  "delivered_vertices": 46466
+ },
+ "materials": [
+  {
+   "name": "CTX | Arcane (temporary)",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "CTX | Basalt",
+   "users": 2,
+   "use_nodes": true
+  },
+  {
+   "name": "CTX | Fire (temporary)",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "CTX | Frost (temporary)",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "CTX | Lapis",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "CTX | Nature (temporary)",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "MAT | Globe | Meridian Celestial Atlas",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "MN | Aged bronze",
+   "users": 27,
+   "use_nodes": true
+  },
+  {
+   "name": "MN | Antique brass",
+   "users": 26,
+   "use_nodes": true
+  },
+  {
+   "name": "MN | Bearing race",
+   "users": 2,
+   "use_nodes": true
+  },
+  {
+   "name": "MN | Limestone",
+   "users": 11,
+   "use_nodes": true
+  },
+  {
+   "name": "MN | Limestone recess",
+   "users": 2,
+   "use_nodes": true
+  },
+  {
+   "name": "MN | Meridian teal",
+   "users": 2,
+   "use_nodes": true
+  },
+  {
+   "name": "REF | Matte clay",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "REVIEW | Backdrop",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "REVIEW | Board",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "REVIEW | Floor",
+   "users": 1,
+   "use_nodes": true
+  },
+  {
+   "name": "REVIEW | Text",
+   "users": 10,
+   "use_nodes": true
+  }
+ ],
+ "textures": {
+  "schema": "meridian_nexus_stage2_texture_accounting_v1",
+  "source": "review/stage2/constellations.json",
+  "source_sha256": "e770488f8738b4d39f1a10e09fb5aa87894e09ad66707944ea26e9f770f0e705",
+  "seed": 271828,
+  "constellation_group_count": 8,
+  "constellation_star_count": 56,
+  "connection_count": 59,
+  "isolated_star_count": 42,
+  "textures": [
+   {
+    "path": "textures/stage2/globe_basecolor.png",
+    "width": 4096,
+    "height": 2048,
+    "channels": "RGB",
+    "colorspace": "sRGB",
+    "png_bytes": 4293337,
+    "sha256": "abb19244a798d57cf3860f5080ba320566f3c31773f08b1319e1aec18dfde5ea",
+    "estimated_rgba8_bytes": 33554432
+   },
+   {
+    "path": "textures/stage2/globe_roughness.png",
+    "width": 2048,
+    "height": 1024,
+    "channels": "R",
+    "colorspace": "Non-Color",
+    "png_bytes": 373816,
+    "sha256": "9db6f98f7d54aa582c727553f69c140d5daf6d5cb7f8c28f414f3762ecc76d07",
+    "estimated_rgba8_bytes": 8388608
+   },
+   {
+    "path": "textures/stage2/globe_metallic.png",
+    "width": 2048,
+    "height": 1024,
+    "channels": "R",
+    "colorspace": "Non-Color",
+    "png_bytes": 30941,
+    "sha256": "f19fd31518fce0048a759425315889a1b69473867f4d8ffb0031777816b854a2",
+    "estimated_rgba8_bytes": 8388608
+   },
+   {
+    "path": "textures/stage2/globe_normal.png",
+    "width": 2048,
+    "height": 1024,
+    "channels": "RGB",
+    "colorspace": "Non-Color",
+    "png_bytes": 440355,
+    "sha256": "69c66ef38e0137bd3a4d96f8073c9ad466e81715ba54fa86063d6a0ed948fcb5",
+    "estimated_rgba8_bytes": 8388608
+   },
+   {
+    "path": "textures/stage2/globe_emission_mask.png",
+    "width": 4096,
+    "height": 2048,
+    "channels": "RGB",
+    "colorspace": "sRGB",
+    "png_bytes": 256823,
+    "sha256": "c4169270cd69f2b780a5592ee92138fe2233955dc50d26553d17383f296392c1",
+    "estimated_rgba8_bytes": 33554432
+   }
+  ],
+  "estimated_texture_memory_bytes_rgba8": 92274688,
+  "estimated_texture_memory_mib_rgba8": 88.0,
+  "texel_density": {
+   "equirectangular_width": 4096,
+   "equirectangular_height": 2048,
+   "circumference_m": 5.906194,
+   "vertical_arc_m": 2.953097,
+   "px_per_m_equator": 693.509,
+   "mm_per_px_equator": 1.4419,
+   "mm_per_px_vertical": 1.4419,
+   "horizontal_stretch_at_lat_60": 2.0,
+   "cap_edge_latitude_deg": 84.812,
+   "horizontal_stretch_at_cap_edge": 11.059,
+   "supporting_map_resolution": [
+    2048,
+    1024
+   ],
+   "decision": "4096 x 2048 base/emission; 2048 x 1024 roughness/metallic/normal",
+   "rationale": "1.44 mm/px at the equator and 2.89 mm/px at 60 deg latitude; 4096 keeps the constellation linework readable at 5 m and close inspection without the 4x memory of 8192. The polar caps cover the top/bottom 5.2 deg where equirectangular stretch exceeds 10.9x."
+  },
+  "coverage": {
+   "coordinate_mask_fraction": 0.017745,
+   "constellation_line_fraction": 0.005719,
+   "constellation_star_fraction": 0.002652,
+   "ring_fraction": 0.000402,
+   "emission_fraction": 0.012573,
+   "scratch_fraction": 0.00109
+  },
+  "seam_rms_255": {
+   "base_color": 1.1896,
+   "emission": 0.1557,
+   "roughness": 2.1808,
+   "metallic": 0.1332,
+   "normal": 10.6108
+  },
+  "star_positions": [
+   [
+    "group_01",
+    "g01s0",
+    -48.0,
+    28.0,
+    15.5
+   ],
+   [
+    "group_01",
+    "g01s1",
+    -39.0,
+    38.0,
+    11.5
+   ],
+   [
+    "group_01",
+    "g01s2",
+    -31.0,
+    44.0,
+    19.5
+   ],
+   [
+    "group_01",
+    "g01s3",
+    -24.0,
+    36.0,
+    13.0
+   ],
+   [
+    "group_01",
+    "g01s4",
+    -30.0,
+    26.0,
+    10.5
+   ],
+   [
+    "group_01",
+    "g01s5",
+    -37.0,
+    22.0,
+    11.5
+   ],
+   [
+    "group_01",
+    "g01s6",
+    -35.0,
+    52.0,
+    8.0
+   ],
+   [
+    "group_02",
+    "g02s0",
+    38.0,
+    58.0,
+    13.0
+   ],
+   [
+    "group_02",
+    "g02s1",
+    44.0,
+    66.0,
+    10.5
+   ],
+   [
+    "group_02",
+    "g02s2",
+    56.0,
+    68.0,
+    18.0
+   ],
+   [
+    "group_02",
+    "g02s3",
+    63.0,
+    58.0,
+    11.5
+   ],
+   [
+    "group_02",
+    "g02s4",
+    58.0,
+    47.0,
+    15.5
+   ],
+   [
+    "group_02",
+    "g02s5",
+    46.0,
+    48.0,
+    10.5
+   ],
+   [
+    "group_02",
+    "g02s6",
+    50.0,
+    58.0,
+    8.0
+   ],
+   [
+    "group_03",
+    "g03s0",
+    2.0,
+    -14.0,
+    15.5
+   ],
+   [
+    "group_03",
+    "g03s1",
+    9.0,
+    -8.0,
+    10.5
+   ],
+   [
+    "group_03",
+    "g03s2",
+    20.0,
+    -8.0,
+    11.5
+   ],
+   [
+    "group_03",
+    "g03s3",
+    28.0,
+    -15.0,
+    19.5
+   ],
+   [
+    "group_03",
+    "g03s4",
+    24.0,
+    -27.0,
+    13.0
+   ],
+   [
+    "group_03",
+    "g03s5",
+    15.0,
+    -32.0,
+    10.5
+   ],
+   [
+    "group_03",
+    "g03s6",
+    7.0,
+    -28.0,
+    11.5
+   ],
+   [
+    "group_03",
+    "g03s7",
+    33.0,
+    -24.0,
+    8.0
+   ],
+   [
+    "group_04",
+    "g04s0",
+    -88.0,
+    -56.0,
+    11.5
+   ],
+   [
+    "group_04",
+    "g04s1",
+    -82.0,
+    -48.0,
+    15.5
+   ],
+   [
+    "group_04",
+    "g04s2",
+    -75.0,
+    -40.0,
+    10.5
+   ],
+   [
+    "group_04",
+    "g04s3",
+    -68.0,
+    -32.0,
+    17.0
+   ],
+   [
+    "group_04",
+    "g04s4",
+    -72.0,
+    -46.0,
+    11.5
+   ],
+   [
+    "group_04",
+    "g04s5",
+    -79.0,
+    -54.0,
+    9.0
+   ],
+   [
+    "group_04",
+    "g04s6",
+    -84.0,
+    -62.0,
+    8.0
+   ],
+   [
+    "group_05",
+    "g05s0",
+    108.0,
+    -30.0,
+    10.5
+   ],
+   [
+    "group_05",
+    "g05s1",
+    114.0,
+    -25.0,
+    9.0
+   ],
+   [
+    "group_05",
+    "g05s2",
+    122.0,
+    -27.0,
+    13.0
+   ],
+   [
+    "group_05",
+    "g05s3",
+    128.0,
+    -34.0,
+    10.5
+   ],
+   [
+    "group_05",
+    "g05s4",
+    126.0,
+    -43.0,
+    17.0
+   ],
+   [
+    "group_05",
+    "g05s5",
+    118.0,
+    -48.0,
+    9.0
+   ],
+   [
+    "group_05",
+    "g05s6",
+    110.0,
+    -44.0,
+    11.5
+   ],
+   [
+    "group_06",
+    "g06s0",
+    140.0,
+    22.0,
+    10.5
+   ],
+   [
+    "group_06",
+    "g06s1",
+    146.0,
+    28.0,
+    13.0
+   ],
+   [
+    "group_06",
+    "g06s2",
+    153.0,
+    30.0,
+    18.0
+   ],
+   [
+    "group_06",
+    "g06s3",
+    160.0,
+    26.0,
+    11.5
+   ],
+   [
+    "group_06",
+    "g06s4",
+    166.0,
+    19.0,
+    9.0
+   ],
+   [
+    "group_06",
+    "g06s5",
+    158.0,
+    13.0,
+    13.0
+   ],
+   [
+    "group_06",
+    "g06s6",
+    149.0,
+    12.0,
+    10.5
+   ],
+   [
+    "group_07",
+    "g07s0",
+    -140.0,
+    68.0,
+    9.0
+   ],
+   [
+    "group_07",
+    "g07s1",
+    -133.0,
+    72.0,
+    11.5
+   ],
+   [
+    "group_07",
+    "g07s2",
+    -124.0,
+    70.0,
+    17.0
+   ],
+   [
+    "group_07",
+    "g07s3",
+    -118.0,
+    62.0,
+    10.5
+   ],
+   [
+    "group_07",
+    "g07s4",
+    -122.0,
+    54.0,
+    13.0
+   ],
+   [
+    "group_07",
+    "g07s5",
+    -132.0,
+    55.0,
+    9.0
+   ],
+   [
+    "group_07",
+    "g07s6",
+    -128.0,
+    64.0,
+    8.0
+   ],
+   [
+    "group_08",
+    "g08s0",
+    -123.2,
+    -6.5,
+    10.5
+   ],
+   [
+    "group_08",
+    "g08s1",
+    -117.2,
+    -9.5,
+    13.0
+   ],
+   [
+    "group_08",
+    "g08s2",
+    -109.2,
+    -10.5,
+    18.0
+   ],
+   [
+    "group_08",
+    "g08s3",
+    -102.2,
+    -7.5,
+    9.0
+   ],
+   [
+    "group_08",
+    "g08s4",
+    -105.2,
+    -18.5,
+    10.5
+   ],
+   [
+    "group_08",
+    "g08s5",
+    -115.2,
+    -19.5,
+    8.0
+   ]
+  ],
+  "palette_srgb_hex": {
+   "meridian_blue": "#365B70",
+   "deep_slate": "#233E50",
+   "muted_azure": "#648594",
+   "antique_brass": "#B69A5D",
+   "pale_gold": "#D4BC85",
+   "starlight_ivory": "#E8DFC7"
+  },
+  "notes": [
+   "No names, text, runes or real-world zodiac figures are baked into the asset textures.",
+   "The emission mask is an editable constellation-only RGB mask; the static Blender material keeps Emission Strength at 0.0.",
+   "The base colour includes only mineral variation and authored cartography; no studio lighting is baked."
+  ]
+ },
+ "delivered_meshes": [
+  {
+   "vertices": 1096,
+   "edges": 2180,
+   "polygons": 1086,
+   "triangles": 2188,
+   "materials": [
+    "MN | Limestone"
+   ],
+   "mesh_datablock": "Foundation | Octagonal plinth",
+   "mesh_users": 1,
+   "parent": "Foundation | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "name": "Foundation | Octagonal plinth",
+   "collections": [
+    "01 | Foundation"
+   ],
+   "bbox": {
+    "min": [
+     -1.750015378,
+     -1.750015378,
+     0.0
+    ],
+    "max": [
+     1.750015378,
+     1.750015378,
+     0.720000029
+    ],
+    "size": [
+     3.500030756,
+     3.500030756,
+     0.720000029
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.360000014
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 448,
+   "polygons": 224,
+   "triangles": 448,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Foundation | Brass lower band",
+   "mesh_users": 1,
+   "parent": "Foundation | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "name": "Foundation | Brass lower band",
+   "collections": [
+    "01 | Foundation"
+   ],
+   "bbox": {
+    "min": [
+     -1.723663688,
+     -1.723663688,
+     0.172000006
+    ],
+    "max": [
+     1.723663688,
+     1.723663688,
+     0.184
+    ],
+    "size": [
+     3.447327375,
+     3.447327375,
+     0.011999995
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.178000003
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 448,
+   "polygons": 224,
+   "triangles": 448,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Foundation | Brass cornice band",
+   "mesh_users": 1,
+   "parent": "Foundation | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "name": "Foundation | Brass cornice band",
+   "collections": [
+    "01 | Foundation"
+   ],
+   "bbox": {
+    "min": [
+     -1.715663671,
+     -1.715663671,
+     0.660000026
+    ],
+    "max": [
+     1.715663671,
+     1.715663671,
+     0.671999991
+    ],
+    "size": [
+     3.431327343,
+     3.431327343,
+     0.011999965
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.666000009
+    ]
+   }
+  },
+  {
+   "vertices": 448,
+   "edges": 864,
+   "polygons": 432,
+   "triangles": 864,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Foundation | Top key",
+   "mesh_users": 1,
+   "parent": "Foundation | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "name": "Foundation | Top bronze keys",
+   "collections": [
+    "01 | Foundation"
+   ],
+   "bbox": {
+    "min": [
+     -1.57099998,
+     -1.57099998,
+     0.712499976
+    ],
+    "max": [
+     1.57099998,
+     1.57099998,
+     0.718500018
+    ],
+    "size": [
+     3.14199996,
+     3.14199996,
+     0.006000042
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.715499997
+    ]
+   }
+  },
+  {
+   "vertices": 440,
+   "edges": 872,
+   "polygons": 434,
+   "triangles": 876,
+   "materials": [
+    "MN | Limestone"
+   ],
+   "mesh_datablock": "Pedestal | Splayed foot",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Splayed foot",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.449815392,
+     -1.449815392,
+     0.720000029
+    ],
+    "max": [
+     1.450045228,
+     1.449815392,
+     1.105000019
+    ],
+    "size": [
+     2.89986062,
+     2.899630785,
+     0.38499999
+    ],
+    "center": [
+     0.000114918,
+     0.0,
+     0.912500024
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 448,
+   "polygons": 224,
+   "triangles": 448,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Foot brass band lower",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Foot brass band lower",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.459663749,
+     -1.459663749,
+     0.728000045
+    ],
+    "max": [
+     1.459663749,
+     1.459663749,
+     0.74000001
+    ],
+    "size": [
+     2.919327497,
+     2.919327497,
+     0.011999965
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.734000027
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 448,
+   "polygons": 224,
+   "triangles": 448,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Foot brass band upper",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Foot brass band upper",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.011663675,
+     -1.011663675,
+     0.965000033
+    ],
+    "max": [
+     1.011663675,
+     1.011663675,
+     0.978000045
+    ],
+    "size": [
+     2.023327351,
+     2.023327351,
+     0.013000011
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.971500039
+    ]
+   }
+  },
+  {
+   "vertices": 1280,
+   "edges": 2480,
+   "polygons": 1202,
+   "triangles": 2556,
+   "materials": [
+    "MN | Limestone"
+   ],
+   "mesh_datablock": "Pedestal | Faceted stone core",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Faceted stone core",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.878311276,
+     -0.878311276,
+     1.105000019
+    ],
+    "max": [
+     0.878311276,
+     0.878311276,
+     2.220000029
+    ],
+    "size": [
+     1.756622553,
+     1.756622553,
+     1.11500001
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.662500024
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 432,
+   "polygons": 216,
+   "triangles": 432,
+   "materials": [
+    "MN | Limestone recess"
+   ],
+   "mesh_datablock": "Pedestal | Panel field",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Stone recessed panels",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.768633723,
+     -0.768633723,
+     1.245000005
+    ],
+    "max": [
+     0.768633723,
+     0.768633723,
+     2.095000029
+    ],
+    "size": [
+     1.537267447,
+     1.537267447,
+     0.850000024
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 432,
+   "polygons": 216,
+   "triangles": 432,
+   "materials": [
+    "MN | Limestone"
+   ],
+   "mesh_datablock": "Pedestal | Raised panel tablet",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Raised stone tablets",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.768365502,
+     -0.768365502,
+     1.320000052
+    ],
+    "max": [
+     0.768365502,
+     0.768365502,
+     2.019999981
+    ],
+    "size": [
+     1.536731005,
+     1.536731005,
+     0.699999928
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 1792,
+   "edges": 3456,
+   "polygons": 1728,
+   "triangles": 3456,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Brass panel frame",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Brass panel borders",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.81882441,
+     -0.81882441,
+     1.208999991
+    ],
+    "max": [
+     0.81882441,
+     0.81882441,
+     2.131000042
+    ],
+    "size": [
+     1.637648821,
+     1.637648821,
+     0.922000051
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 432,
+   "polygons": 216,
+   "triangles": 432,
+   "materials": [
+    "MN | Meridian teal"
+   ],
+   "mesh_datablock": "Pedestal | Panel field.001",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Teal enamel panels",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.768633723,
+     -0.768633723,
+     1.245000005
+    ],
+    "max": [
+     0.768633723,
+     0.768633723,
+     2.095000029
+    ],
+    "size": [
+     1.537267447,
+     1.537267447,
+     0.850000024
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Emblem bezel",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Emblem bezel",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     0.515209258,
+     0.11473918,
+     1.490999937
+    ],
+    "max": [
+     0.85208106,
+     0.451611012,
+     1.848999977
+    ],
+    "size": [
+     0.336871803,
+     0.336871833,
+     0.35800004
+    ],
+    "center": [
+     0.683645159,
+     0.283175096,
+     1.669999957
+    ]
+   }
+  },
+  {
+   "vertices": 1632,
+   "edges": 3264,
+   "polygons": 1762,
+   "triangles": 3004,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Compass rose.005",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.686416864,
+    0.284323156,
+    1.670000076
+   ],
+   "name": "Pedestal | Meridian emblem",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     0.531840861,
+     0.1323805,
+     1.510083437
+    ],
+    "max": [
+     0.832002044,
+     0.432541698,
+     1.829916596
+    ],
+    "size": [
+     0.300161183,
+     0.300161198,
+     0.319833159
+    ],
+    "center": [
+     0.681921452,
+     0.282461099,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Emblem bezel.001",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Emblem bezel.001",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.448549569,
+     0.610815287,
+     1.490999937
+    ],
+    "max": [
+     -0.117800668,
+     0.756475091,
+     1.848999977
+    ],
+    "size": [
+     0.330748901,
+     0.145659804,
+     0.35800004
+    ],
+    "center": [
+     -0.283175118,
+     0.683645189,
+     1.669999957
+    ]
+   }
+  },
+  {
+   "vertices": 1632,
+   "edges": 3264,
+   "polygons": 1762,
+   "triangles": 3004,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Compass rose.006",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    -0.284323156,
+    0.686416864,
+    1.670000076
+   ],
+   "name": "Pedestal | Meridian emblem.001",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.430934161,
+     0.618148506,
+     1.510083437
+    ],
+    "max": [
+     -0.133988038,
+     0.745694399,
+     1.829916596
+    ],
+    "size": [
+     0.296946123,
+     0.127545893,
+     0.319833159
+    ],
+    "center": [
+     -0.282461099,
+     0.681921452,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Emblem bezel.002",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Emblem bezel.002",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.85208106,
+     -0.451611012,
+     1.490999937
+    ],
+    "max": [
+     -0.515209258,
+     -0.11473918,
+     1.848999977
+    ],
+    "size": [
+     0.336871803,
+     0.336871833,
+     0.35800004
+    ],
+    "center": [
+     -0.683645159,
+     -0.283175096,
+     1.669999957
+    ]
+   }
+  },
+  {
+   "vertices": 1632,
+   "edges": 3264,
+   "polygons": 1762,
+   "triangles": 3004,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Compass rose.007",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    -0.686416864,
+    -0.284323156,
+    1.670000076
+   ],
+   "name": "Pedestal | Meridian emblem.002",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.832002044,
+     -0.432541668,
+     1.510083437
+    ],
+    "max": [
+     -0.531840861,
+     -0.132380515,
+     1.829916596
+    ],
+    "size": [
+     0.300161183,
+     0.300161153,
+     0.319833159
+    ],
+    "center": [
+     -0.681921452,
+     -0.282461092,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Emblem bezel.003",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Emblem bezel.003",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     0.117800668,
+     -0.756475091,
+     1.490999937
+    ],
+    "max": [
+     0.448549569,
+     -0.610815287,
+     1.848999977
+    ],
+    "size": [
+     0.330748901,
+     0.145659804,
+     0.35800004
+    ],
+    "center": [
+     0.283175118,
+     -0.683645189,
+     1.669999957
+    ]
+   }
+  },
+  {
+   "vertices": 1632,
+   "edges": 3264,
+   "polygons": 1762,
+   "triangles": 3004,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Compass rose.008",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.284323156,
+    -0.686416864,
+    1.670000076
+   ],
+   "name": "Pedestal | Meridian emblem.003",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     0.133988038,
+     -0.745694399,
+     1.510083437
+    ],
+    "max": [
+     0.430934161,
+     -0.618148565,
+     1.829916596
+    ],
+    "size": [
+     0.296946123,
+     0.127545834,
+     0.319833159
+    ],
+    "center": [
+     0.282461099,
+     -0.681921482,
+     1.670000017
+    ]
+   }
+  },
+  {
+   "vertices": 5000,
+   "edges": 9920,
+   "polygons": 4952,
+   "triangles": 9936,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Foot strap",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bronze reinforcing ribs",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.479973316,
+     -1.479973316,
+     0.720000029
+    ],
+    "max": [
+     1.479973316,
+     1.479973316,
+     2.220000029
+    ],
+    "size": [
+     2.959946632,
+     2.959946632,
+     1.5
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.470000029
+    ]
+   }
+  },
+  {
+   "vertices": 416,
+   "edges": 816,
+   "polygons": 404,
+   "triangles": 824,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Lower bronze collar",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bronze collars",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.917551637,
+     -0.917551637,
+     1.105000019
+    ],
+    "max": [
+     0.917551637,
+     0.917551637,
+     2.220000029
+    ],
+    "size": [
+     1.835103273,
+     1.835103273,
+     1.11500001
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.662500024
+    ]
+   }
+  },
+  {
+   "vertices": 1344,
+   "edges": 2592,
+   "polygons": 1280,
+   "triangles": 2624,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Collar bolt",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Collar bolts",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.860121369,
+     -0.860121369,
+     1.114947438
+    ],
+    "max": [
+     0.860121369,
+     0.860121369,
+     2.209052563
+    ],
+    "size": [
+     1.720242739,
+     1.720242739,
+     1.094105124
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.662
+    ]
+   }
+  },
+  {
+   "vertices": 320,
+   "edges": 632,
+   "polygons": 314,
+   "triangles": 636,
+   "materials": [
+    "MN | Limestone"
+   ],
+   "mesh_datablock": "Pedestal | Capital bell",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Capital bell",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.177874207,
+     -1.177874207,
+     2.220000029
+    ],
+    "max": [
+     1.177874207,
+     1.177874207,
+     2.452000141
+    ],
+    "size": [
+     2.355748415,
+     2.355748415,
+     0.232000113
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.336000085
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 440,
+   "polygons": 218,
+   "triangles": 444,
+   "materials": [
+    "MN | Limestone"
+   ],
+   "mesh_datablock": "Pedestal | Abacus",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Abacus",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.22932744,
+     -1.22932744,
+     2.452000141
+    ],
+    "max": [
+     1.22932744,
+     1.22932744,
+     2.553999901
+    ],
+    "size": [
+     2.458654881,
+     2.458654881,
+     0.10199976
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.503000021
+    ]
+   }
+  },
+  {
+   "vertices": 224,
+   "edges": 448,
+   "polygons": 224,
+   "triangles": 448,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Abacus brass fillet",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Abacus brass fillet",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.234663725,
+     -1.234663725,
+     2.516000032
+    ],
+    "max": [
+     1.234663725,
+     1.234663725,
+     2.527999878
+    ],
+    "size": [
+     2.46932745,
+     2.46932745,
+     0.011999846
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.521999955
+    ]
+   }
+  },
+  {
+   "vertices": 1480,
+   "edges": 2920,
+   "polygons": 1456,
+   "triangles": 2928,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Capital bracket",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Capital bronze brackets",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.248292923,
+     -1.248292923,
+     2.255000114
+    ],
+    "max": [
+     1.248292923,
+     1.248292923,
+     2.472000122
+    ],
+    "size": [
+     2.496585846,
+     2.496585846,
+     0.217000008
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.363500118
+    ]
+   }
+  },
+  {
+   "vertices": 912,
+   "edges": 1920,
+   "polygons": 1024,
+   "triangles": 1792,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Abacus knop",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Abacus bronze knops",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.247000098,
+     -1.247000098,
+     2.470499992
+    ],
+    "max": [
+     1.247000098,
+     1.247000098,
+     2.533499956
+    ],
+    "size": [
+     2.494000196,
+     2.494000196,
+     0.062999964
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.501999974
+    ]
+   }
+  },
+  {
+   "vertices": 448,
+   "edges": 864,
+   "polygons": 418,
+   "triangles": 892,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Bearing dais",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing dais",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -1.059999943,
+     -1.059999943,
+     2.549000025
+    ],
+    "max": [
+     1.059999943,
+     1.059999943,
+     2.585999966
+    ],
+    "size": [
+     2.119999886,
+     2.119999886,
+     0.036999941
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.567499995
+    ]
+   }
+  },
+  {
+   "vertices": 768,
+   "edges": 1536,
+   "polygons": 768,
+   "triangles": 1536,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Bearing outer ring",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing outer ring",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.469999999,
+     -0.469999999,
+     2.585000038
+    ],
+    "max": [
+     0.469999999,
+     0.469999999,
+     2.670000076
+    ],
+    "size": [
+     0.939999998,
+     0.939999998,
+     0.085000038
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.627500057
+    ]
+   }
+  },
+  {
+   "vertices": 768,
+   "edges": 1536,
+   "polygons": 768,
+   "triangles": 1536,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Bearing outer lip",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing outer lip",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.472000003,
+     -0.472000003,
+     2.669000149
+    ],
+    "max": [
+     0.472000003,
+     0.472000003,
+     2.677999973
+    ],
+    "size": [
+     0.944000006,
+     0.944000006,
+     0.008999825
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.673500061
+    ]
+   }
+  },
+  {
+   "vertices": 768,
+   "edges": 1536,
+   "polygons": 768,
+   "triangles": 1536,
+   "materials": [
+    "MN | Bearing race"
+   ],
+   "mesh_datablock": "Pedestal | Bearing race",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing race",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.344999999,
+     -0.344999999,
+     2.585000038
+    ],
+    "max": [
+     0.344999999,
+     0.344999999,
+     2.636000156
+    ],
+    "size": [
+     0.689999998,
+     0.689999998,
+     0.051000118
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.610500097
+    ]
+   }
+  },
+  {
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Bearing hub",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing hub",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.180000007,
+     -0.180000007,
+     2.585000038
+    ],
+    "max": [
+     0.180000007,
+     0.180000007,
+     2.705999851
+    ],
+    "size": [
+     0.360000014,
+     0.360000014,
+     0.120999813
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.645499945
+    ]
+   }
+  },
+  {
+   "vertices": 384,
+   "edges": 768,
+   "polygons": 384,
+   "triangles": 768,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Bearing hub cap",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing hub cap",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.189999998,
+     -0.189999998,
+     2.705999851
+    ],
+    "max": [
+     0.189999998,
+     0.189999998,
+     2.710000038
+    ],
+    "size": [
+     0.379999995,
+     0.379999995,
+     0.004000187
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.707999945
+    ]
+   }
+  },
+  {
+   "vertices": 448,
+   "edges": 864,
+   "polygons": 432,
+   "triangles": 864,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Pedestal | Bearing spoke",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing spokes",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.354999989,
+     -0.354999989,
+     2.636000156
+    ],
+    "max": [
+     0.354999989,
+     0.354999989,
+     2.660000086
+    ],
+    "size": [
+     0.709999979,
+     0.709999979,
+     0.023999929
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.648000121
+    ]
+   }
+  },
+  {
+   "vertices": 448,
+   "edges": 864,
+   "polygons": 432,
+   "triangles": 864,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Bearing bolt",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing bolts",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.463999987,
+     -0.463999987,
+     2.677999973
+    ],
+    "max": [
+     0.463999987,
+     0.463999987,
+     2.690000057
+    ],
+    "size": [
+     0.927999973,
+     0.927999973,
+     0.012000084
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.684000015
+    ]
+   }
+  },
+  {
+   "vertices": 1344,
+   "edges": 2592,
+   "polygons": 1296,
+   "triangles": 2592,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "mesh_datablock": "Pedestal | Bearing tick",
+   "mesh_users": 1,
+   "parent": "Pedestal | origin",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    0.720000029
+   ],
+   "name": "Pedestal | Bearing degree ticks",
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "bbox": {
+    "min": [
+     -0.399000019,
+     -0.399000019,
+     2.677999973
+    ],
+    "max": [
+     0.399000019,
+     0.399000019,
+     2.680999994
+    ],
+    "size": [
+     0.798000038,
+     0.798000038,
+     0.003000021
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.679499984
+    ]
+   }
+  },
+  {
+   "vertices": 12642,
+   "edges": 25440,
+   "polygons": 12800,
+   "triangles": 25280,
+   "materials": [
+    "MAT | Globe | Meridian Celestial Atlas"
+   ],
+   "mesh_datablock": "Globe | Celestial atlas body",
+   "mesh_users": 1,
+   "parent": "GlobePivot",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    4.079999924
+   ],
+   "name": "Globe | Celestial atlas body",
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "bbox": {
+    "min": [
+     -0.939999998,
+     -0.939999998,
+     3.139999866
+    ],
+    "max": [
+     0.939999998,
+     0.939999998,
+     5.019999981
+    ],
+    "size": [
+     1.879999995,
+     1.879999995,
+     1.880000114
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.079999924
+    ]
+   }
+  },
+  {
+   "vertices": 1536,
+   "edges": 2784,
+   "polygons": 1392,
+   "triangles": 2784,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Globe | Equatorial band",
+   "mesh_users": 1,
+   "parent": "GlobePivot",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    4.079999924
+   ],
+   "name": "Globe | Equatorial band",
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "bbox": {
+    "min": [
+     -0.959999502,
+     -0.959999502,
+     4.054999828
+    ],
+    "max": [
+     0.959999502,
+     0.959999502,
+     4.105000019
+    ],
+    "size": [
+     1.919999003,
+     1.919999003,
+     0.050000191
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.079999924
+    ]
+   }
+  },
+  {
+   "vertices": 960,
+   "edges": 1824,
+   "polygons": 912,
+   "triangles": 1824,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Globe | North polar fitting",
+   "mesh_users": 1,
+   "parent": "GlobePivot",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    5.019999981
+   ],
+   "name": "Globe | North polar fitting",
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "bbox": {
+    "min": [
+     -0.085000001,
+     -0.085000001,
+     5.0
+    ],
+    "max": [
+     0.085000001,
+     0.085000001,
+     5.039999962
+    ],
+    "size": [
+     0.170000002,
+     0.170000002,
+     0.039999962
+    ],
+    "center": [
+     0.0,
+     0.0,
+     5.019999981
+    ]
+   }
+  },
+  {
+   "vertices": 960,
+   "edges": 1824,
+   "polygons": 912,
+   "triangles": 1824,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "mesh_datablock": "Globe | South polar fitting",
+   "mesh_users": 1,
+   "parent": "GlobePivot",
+   "matrix_world_translation": [
+    0.0,
+    0.0,
+    3.139999866
+   ],
+   "name": "Globe | South polar fitting",
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "bbox": {
+    "min": [
+     -0.085000001,
+     -0.085000001,
+     3.119999886
+    ],
+    "max": [
+     0.085000001,
+     0.085000001,
+     3.159999847
+    ],
+    "size": [
+     0.170000002,
+     0.170000002,
+     0.039999962
+    ],
+    "center": [
+     0.0,
+     0.0,
+     3.139999866
+    ]
+   }
+  }
+ ],
+ "notes": [
+  "Read-only capture; the .blend is not saved or modified.",
+  "The asset scene is the preserved Stage 1.2 lower assembly. The Stage 2 globe is a separate collection in the review scene.",
+  "Triangle counts are evaluated loop triangles from the saved meshes.",
+  "Texture memory is the estimated uncompressed RGBA8 footprint, not the PNG payload."
+ ]
+}

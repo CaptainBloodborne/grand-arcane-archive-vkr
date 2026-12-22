@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://c10jvs73in46j" path="res://staging/items/ember_blade/ember_blade.glb" id="1_glb"]
+
+[node name="EmberBlade" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1_glb")]

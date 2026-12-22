@@ -1,0 +1,86 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/production/shared/materials/timber_beam.tres" id="1_beam"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wood_furniture.tres" id="2_wood"]
+
+[sub_resource type="ConvexPolygonShape3D" id="Ramp"]
+points = PackedVector3Array(-0.7, -0.2, 0, 0.7, -0.2, 0, -0.7, 0, 0, 0.7, 0, 0, -0.7, -0.2, -4, 0.7, -0.2, -4, -0.7, 3.125, -4, 0.7, 3.125, -4)
+
+[sub_resource type="BoxMesh" id="Step"]
+material = ExtResource("2_wood")
+size = Vector3(1.4, 0.08, 0.4)
+
+[sub_resource type="BoxMesh" id="Stringer"]
+material = ExtResource("1_beam")
+size = Vector3(0.09, 0.24, 5.076)
+
+[sub_resource type="BoxMesh" id="Handrail"]
+material = ExtResource("1_beam")
+size = Vector3(0.07, 0.09, 5.076)
+
+[node name="StaircaseWooden" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("Ramp")
+
+[node name="StringerL" type="MeshInstance3D" parent="."]
+position = Vector3(-0.7, 1.4425, -2)
+rotation = Vector3(-0.663203, 0, 0)
+mesh = SubResource("Stringer")
+
+[node name="StringerR" type="MeshInstance3D" parent="."]
+position = Vector3(0.7, 1.4425, -2)
+rotation = Vector3(-0.663203, 0, 0)
+mesh = SubResource("Stringer")
+
+[node name="HandrailL" type="MeshInstance3D" parent="."]
+position = Vector3(-0.7, 2.4625, -2)
+rotation = Vector3(-0.663203, 0, 0)
+mesh = SubResource("Handrail")
+
+[node name="HandrailR" type="MeshInstance3D" parent="."]
+position = Vector3(0.7, 2.4625, -2)
+rotation = Vector3(-0.663203, 0, 0)
+mesh = SubResource("Handrail")
+
+[node name="Steps" type="Node3D" parent="."]
+
+[node name="Step1" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 0.2725, -0.2)
+mesh = SubResource("Step")
+
+[node name="Step2" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 0.585, -0.6)
+mesh = SubResource("Step")
+
+[node name="Step3" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 0.8975, -1)
+mesh = SubResource("Step")
+
+[node name="Step4" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 1.21, -1.4)
+mesh = SubResource("Step")
+
+[node name="Step5" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 1.5225, -1.8)
+mesh = SubResource("Step")
+
+[node name="Step6" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 1.835, -2.2)
+mesh = SubResource("Step")
+
+[node name="Step7" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 2.1475, -2.6)
+mesh = SubResource("Step")
+
+[node name="Step8" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 2.46, -3)
+mesh = SubResource("Step")
+
+[node name="Step9" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 2.7725, -3.4)
+mesh = SubResource("Step")
+
+[node name="Step10" type="MeshInstance3D" parent="Steps"]
+position = Vector3(0, 3.085, -3.8)
+mesh = SubResource("Step")

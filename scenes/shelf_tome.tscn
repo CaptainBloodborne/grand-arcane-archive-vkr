@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c21580chrmtgs" path="res://scripts/shelf.gd" id="1_sh"]
+[ext_resource type="PackedScene" uid="uid://drxxy5w28lhak" path="res://scenes/slot.tscn" id="2_sl"]
+[ext_resource type="PackedScene" uid="uid://bmde1ksb5unt0" path="res://assets/production/props/furniture/bookcaseClosedWide.glb" id="3_bc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bc"]
+size = Vector3(1.28, 1.42, 0.40)
+
+[node name="ShelfTome" type="Node3D"]
+script = ExtResource("1_sh")
+slot_size = 1
+
+[node name="bookcaseClosedWide" parent="." instance=ExtResource("3_bc")]
+transform = Transform3D(1.6, 0, 0, 0, 1.8, 0, 0, 0, 1.6, -0.64, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="bookcaseClosedWide"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="bookcaseClosedWide/StaticBody3D"]
+transform = Transform3D(0.625, 0, 0, 0, 0.555, 0, 0, 0, 0.625, 0.4, 0.395, -0.125)
+shape = SubResource("BoxShape3D_bc")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot1" parent="Slots" instance=ExtResource("2_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.19)
+size_class = 1
+
+[node name="Slot2" parent="Slots" instance=ExtResource("2_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, -0.19)
+size_class = 1
+
+[node name="Slot3" parent="Slots" instance=ExtResource("2_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.99, -0.19)
+size_class = 1
+
+[node name="Sign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0.05)
+billboard = 1
+font_size = 32
+outline_size = 10

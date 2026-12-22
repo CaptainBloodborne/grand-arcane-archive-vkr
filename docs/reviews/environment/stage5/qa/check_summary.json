@@ -1,0 +1,686 @@
+{
+ "stage": 5,
+ "generated": "2026-12-13T16:46:48.973601+00:00",
+ "mode": "full",
+ "blend": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+  "sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98",
+  "bytes": 2338806
+ },
+ "source": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+  "sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343"
+ },
+ "counts": {
+  "objects": 49,
+  "meshes": 41,
+  "empties": 8
+ },
+ "checks": [
+  {
+   "check": "collection.counts",
+   "pass": true,
+   "detail": {
+    "objects": 49,
+    "meshes": 41,
+    "empties": 8
+   }
+  },
+  {
+   "check": "collection.only_meshes_and_pivots",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "temporary.removed",
+   "pass": true,
+   "detail": {
+    "old_collection_present": false,
+    "remaining_temp_objects": []
+   }
+  },
+  {
+   "check": "preservation.fingerprints",
+   "pass": true,
+   "detail": {
+    "objects_compared": 94,
+    "objects_passed": 94,
+    "object_errors": [],
+    "material_errors": [],
+    "image_errors": [],
+    "unused_images_not_saved": "['Globe | Atlas | Base colour', 'Globe | Atlas | Emission mask', 'Globe | Atlas | Metallic', 'Globe | Atlas | Normal', 'Globe | Atlas | Roughness']",
+    "migrated_socket_values": [],
+    "pass": true
+   }
+  },
+  {
+   "check": "rings.bands",
+   "pass": true,
+   "detail": {
+    "count": 3,
+    "radii": {
+     "prime": [
+      1.325,
+      1.415,
+      0.0428
+     ],
+     "oblique": [
+      1.086,
+      1.154,
+      0.031
+     ],
+     "ecliptic": [
+      1.206,
+      1.284,
+      0.035
+     ]
+    }
+   }
+  },
+  {
+   "check": "rings.pivots",
+   "pass": true,
+   "detail": {
+    "count": 3,
+    "centers": [
+     0.0,
+     0.0,
+     4.08
+    ]
+   }
+  },
+  {
+   "check": "rings.clearance",
+   "pass": true,
+   "detail": {
+    "prime_to_oblique": 0.170414,
+    "prime_to_ecliptic": 0.040369,
+    "oblique_to_ecliptic": 0.051434
+   }
+  },
+  {
+   "check": "elements.identity_and_mounts",
+   "pass": true,
+   "detail": {
+    "count": 4,
+    "centres": {
+     "Fire": [
+      -1.20245802,
+      -0.26036501,
+      4.68302202
+     ],
+     "Frost": [
+      1.20245802,
+      0.26036501,
+      3.47697711
+     ],
+     "Nature": [
+      -0.65175498,
+      0.62905002,
+      3.05197096
+     ],
+     "Arcane": [
+      0.65175498,
+      -0.62905002,
+      5.10802889
+     ]
+    }
+   }
+  },
+  {
+   "check": "elements.motion_clearance",
+   "pass": true,
+   "detail": {
+    "gems": {
+     "Fire": {
+      "prime_m": 0.033516,
+      "oblique_m": 0.378843,
+      "ecliptic_m": 0.30621
+     },
+     "Frost": {
+      "prime_m": 0.035538,
+      "oblique_m": 0.37939,
+      "ecliptic_m": 0.307169
+     },
+     "Nature": {
+      "prime_m": 0.410907,
+      "oblique_m": 0.036666,
+      "ecliptic_m": 1.225053
+     },
+     "Arcane": {
+      "prime_m": 0.411239,
+      "oblique_m": 0.031117,
+      "ecliptic_m": 1.224366
+     }
+    },
+    "mounts": {
+     "Fire": {
+      "claw setting": {
+       "oblique_m": 0.329482,
+       "ecliptic_m": 0.288992
+      },
+      "mount arm": {
+       "oblique_m": 0.127518,
+       "ecliptic_m": 0.196532
+      },
+      "mount shoe": {
+       "oblique_m": 0.332956,
+       "ecliptic_m": 0.313069
+      }
+     },
+     "Frost": {
+      "claw setting": {
+       "oblique_m": 0.329482,
+       "ecliptic_m": 0.288993
+      },
+      "mount arm": {
+       "oblique_m": 0.127518,
+       "ecliptic_m": 0.196532
+      },
+      "mount shoe": {
+       "oblique_m": 0.332956,
+       "ecliptic_m": 0.313069
+      }
+     },
+     "Nature": {
+      "claw setting": {
+       "oblique_m": 0.012012,
+       "ecliptic_m": 1.208376
+      },
+      "mount arm": {
+       "oblique_m": 0.458204,
+       "ecliptic_m": 0.801902
+      },
+      "mount shoe": {
+       "oblique_m": 0.454981,
+       "ecliptic_m": 1.04811
+      }
+     },
+     "Arcane": {
+      "claw setting": {
+       "oblique_m": 0.012012,
+       "ecliptic_m": 1.208375
+      },
+      "mount arm": {
+       "oblique_m": 0.458204,
+       "ecliptic_m": 0.801902
+      },
+      "mount shoe": {
+       "oblique_m": 0.454981,
+       "ecliptic_m": 1.04811
+      }
+     }
+    }
+   }
+  },
+  {
+   "check": "guides.clearance",
+   "pass": true,
+   "detail": {
+    "oblique": {
+     "bracket_object": "MN5 | Guide | Oblique roller brackets",
+     "bracket_bbox": {
+      "min": [
+       -0.67441171,
+       -0.05616479,
+       2.92523122
+      ],
+      "max": [
+       0.67441171,
+       0.05616479,
+       5.23476839
+      ],
+      "size": [
+       1.34882343,
+       0.11232959,
+       2.30953717
+      ],
+      "center": [
+       0.0,
+       0.0,
+       4.07999992
+      ]
+     },
+     "wheel_objects": "['MN5 | Guide | Oblique roller wheel A', 'MN5 | Guide | Oblique roller wheel B']",
+     "wheel_radius_m": 0.014,
+     "wheel_width_m": 0.03,
+     "wheel_radial_center_m": {
+      "A": 1.16950018,
+      "B": 1.16950018
+     },
+     "wheel_to_band_clearance_m": 0.001622,
+     "fork_to_band_clearance_m": 0.002,
+     "bracket_to_prime_m": 0.0
+    },
+    "ecliptic": {
+     "bracket_object": "MN5 | Guide | Ecliptic roller brackets",
+     "bracket_bbox": {
+      "min": [
+       -1.32809234,
+       -0.04976747,
+       3.87187934
+      ],
+      "max": [
+       1.32809234,
+       0.04976743,
+       4.28812027
+      ],
+      "size": [
+       2.65618467,
+       0.0995349,
+       0.41624093
+      ],
+      "center": [
+       0.0,
+       -2e-08,
+       4.07999992
+      ]
+     },
+     "wheel_objects": "['MN5 | Guide | Ecliptic roller wheel A', 'MN5 | Guide | Ecliptic roller wheel B']",
+     "wheel_radius_m": 0.014,
+     "wheel_width_m": 0.03,
+     "wheel_radial_center_m": {
+      "A": 1.29949997,
+      "B": 1.29949997
+     },
+     "wheel_to_band_clearance_m": 0.001771,
+     "fork_to_band_clearance_m": 0.002,
+     "bracket_to_prime_m": 0.000192
+    }
+   }
+  },
+  {
+   "check": "support.no_globe_intersection",
+   "pass": true,
+   "detail": {
+    "pairs_checked": 38
+   }
+  },
+  {
+   "check": "support.stack",
+   "pass": true,
+   "detail": {
+    "adapter": {
+     "min": [
+      -0.185,
+      -0.185,
+      2.71000004
+     ],
+     "max": [
+      0.185,
+      0.185,
+      2.72799993
+     ],
+     "size": [
+      0.37,
+      0.37,
+      0.01799989
+     ],
+     "center": [
+      0.0,
+      0.0,
+      2.71899986
+     ]
+    },
+    "column": {
+     "min": [
+      -0.186,
+      -0.186,
+      2.72799993
+     ],
+     "max": [
+      0.186,
+      0.186,
+      3.0
+     ],
+     "size": [
+      0.37200001,
+      0.37200001,
+      0.27200007
+     ],
+     "center": [
+      0.0,
+      0.0,
+      2.86399984
+     ]
+    },
+    "yoke": {
+     "min": [
+      -0.58500004,
+      -0.192,
+      2.72033119
+     ],
+     "max": [
+      0.58500004,
+      0.192,
+      2.8599999
+     ],
+     "size": [
+      1.17000008,
+      0.384,
+      0.1396687
+     ],
+     "center": [
+      0.0,
+      0.0,
+      2.79016542
+     ]
+    },
+    "lower": {
+     "min": [
+      -0.12800001,
+      -0.12800001,
+      2.96000004
+     ],
+     "max": [
+      0.12800001,
+      0.12800001,
+      3.04200006
+     ],
+     "size": [
+      0.25600001,
+      0.25600001,
+      0.08200002
+     ],
+     "center": [
+      0.0,
+      0.0,
+      3.00099993
+     ]
+    },
+    "south_seat": {
+     "min": [
+      -0.10455538,
+      -0.10455538,
+      3.05999994
+     ],
+     "max": [
+      0.10455538,
+      0.10455538,
+      3.11800003
+     ],
+     "size": [
+      0.20911075,
+      0.20911075,
+      0.05800009
+     ],
+     "center": [
+      0.0,
+      0.0,
+      3.08899999
+     ]
+    },
+    "north_seat": {
+     "min": [
+      -0.10455538,
+      -0.10455538,
+      5.04199982
+     ],
+     "max": [
+      0.10455538,
+      0.10455538,
+      5.0999999
+     ],
+     "size": [
+      0.20911075,
+      0.20911075,
+      0.05800009
+     ],
+     "center": [
+      0.0,
+      0.0,
+      5.0710001
+     ]
+    },
+    "bridge": {
+     "min": [
+      -0.14,
+      -0.122,
+      5.31400013
+     ],
+     "max": [
+      0.14,
+      0.122,
+      5.48900032
+     ],
+     "size": [
+      0.28,
+      0.244,
+      0.17500019
+     ],
+     "center": [
+      0.0,
+      0.0,
+      5.40150023
+     ]
+    }
+   }
+  },
+  {
+   "check": "assembly.envelope",
+   "pass": true,
+   "detail": {
+    "min": [
+     -1.41500008,
+     -1.13147688,
+     2.71000004
+    ],
+    "max": [
+     1.41500008,
+     1.13147688,
+     5.49499989
+    ],
+    "size": [
+     2.83000016,
+     2.26295376,
+     2.78499985
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.10249996
+    ]
+   }
+  },
+  {
+   "check": "mesh.topology",
+   "pass": true,
+   "detail": {
+    "meshes": 41
+   }
+  },
+  {
+   "check": "mesh.normals_outward",
+   "pass": true,
+   "detail": {
+    "meshes": 41
+   }
+  },
+  {
+   "check": "mesh.uvs",
+   "pass": true,
+   "detail": {
+    "meshes": 41
+   }
+  },
+  {
+   "check": "materials.allowed",
+   "pass": true,
+   "detail": {
+    "allowed": "['MN | Aged bronze', 'MN | Antique brass', 'MN5 | Arcane fluorite', 'MN5 | Fire carnelian', 'MN5 | Frost quartz', 'MN5 | Nature jade']"
+   }
+  },
+  {
+   "check": "materials.pbr",
+   "pass": true,
+   "detail": {
+    "mineral_materials": 4,
+    "maps": 12
+   }
+  },
+  {
+   "check": "globe.five_maps",
+   "pass": true,
+   "detail": {
+    "material": "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum",
+    "roles": "['Base colour', 'Roughness', 'Metallic', 'Normal', 'Emission mask']"
+   }
+  },
+  {
+   "check": "motion.metadata",
+   "pass": true,
+   "detail": {
+    "globe": {
+     "pivot": "GlobePivot",
+     "axis": "LOCAL_Z",
+     "allowed_rotation_deg": 360.0,
+     "documented_clearance_m": 0.126
+    },
+    "prime_ring": {
+     "fixed": true,
+     "allowed_rotation_deg": 0.0
+    },
+    "oblique_ring": {
+     "allowed_rotation_deg": 360.0,
+     "axis": "LOCAL_Z"
+    },
+    "ecliptic_ring": {
+     "allowed_rotation_deg": 360.0,
+     "axis": "LOCAL_Z"
+    },
+    "guide_wheels": {
+     "allowed_rotation_deg": 360.0,
+     "axis": "LOCAL_Z",
+     "axle_clearance_m": 0.0005
+    }
+   }
+  },
+  {
+   "check": "motion.clearances",
+   "pass": true,
+   "detail": {
+    "minimum_mount_to_moving_band_m": 0.01,
+    "minimum_gem_to_band_m": 0.03,
+    "measured": {
+     "Fire": {
+      "claw setting": {
+       "oblique_m": 0.329482,
+       "ecliptic_m": 0.288992
+      },
+      "mount arm": {
+       "oblique_m": 0.127518,
+       "ecliptic_m": 0.196532
+      },
+      "mount shoe": {
+       "oblique_m": 0.332956,
+       "ecliptic_m": 0.313069
+      }
+     },
+     "Frost": {
+      "claw setting": {
+       "oblique_m": 0.329482,
+       "ecliptic_m": 0.288993
+      },
+      "mount arm": {
+       "oblique_m": 0.127518,
+       "ecliptic_m": 0.196532
+      },
+      "mount shoe": {
+       "oblique_m": 0.332956,
+       "ecliptic_m": 0.313069
+      }
+     },
+     "Nature": {
+      "claw setting": {
+       "oblique_m": 0.012012,
+       "ecliptic_m": 1.208376
+      },
+      "mount arm": {
+       "oblique_m": 0.458204,
+       "ecliptic_m": 0.801902
+      },
+      "mount shoe": {
+       "oblique_m": 0.454981,
+       "ecliptic_m": 1.04811
+      }
+     },
+     "Arcane": {
+      "claw setting": {
+       "oblique_m": 0.012012,
+       "ecliptic_m": 1.208375
+      },
+      "mount arm": {
+       "oblique_m": 0.458204,
+       "ecliptic_m": 0.801902
+      },
+      "mount shoe": {
+       "oblique_m": 0.454981,
+       "ecliptic_m": 1.04811
+      }
+     }
+    }
+   }
+  },
+  {
+   "check": "manifest.fields",
+   "pass": true,
+   "detail": {
+    "components": 49,
+    "pivots": 3
+   }
+  },
+  {
+   "check": "measurements.fields",
+   "pass": true,
+   "detail": {
+    "sections": 10
+   }
+  },
+  {
+   "check": "package.files",
+   "pass": true,
+   "detail": {
+    "required": 9
+   }
+  },
+  {
+   "check": "package.renders",
+   "pass": true,
+   "detail": {
+    "renders": 25,
+    "comparison_plates": 3,
+    "before_renders": 3
+   }
+  },
+  {
+   "check": "package.motion_study",
+   "pass": true,
+   "detail": {
+    "pivots": 3,
+    "step_deg": 15,
+    "angles_per_pivot": 24,
+    "min_gem_clearance_m": 0.030922
+   }
+  },
+  {
+   "check": "package.contact_sheets",
+   "pass": true,
+   "detail": {
+    "sheets": 6
+   }
+  },
+  {
+   "check": "package.documents",
+   "pass": true,
+   "detail": {
+    "documents": 4
+   }
+  }
+ ],
+ "failed": [],
+ "pass": true,
+ "limits": [
+  "Headless geometry checks cannot establish visual quality or final lighting acceptance.",
+  "Human visual acceptance of the Stage 5 mechanism remains PENDING."
+ ]
+}

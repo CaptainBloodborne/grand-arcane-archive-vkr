@@ -1,0 +1,1045 @@
+{
+  "source": "assets/source/architecture/meridian_nexus/meridian_nexus_stage1_2.blend",
+  "source_sha256": "5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd",
+  "blender_version": "5.3.1",
+  "objects": [
+    {
+      "name": "Foundation | Brass cornice band",
+      "assembly": "foundation",
+      "parent": "Foundation | origin",
+      "mesh": "Foundation | Brass cornice band",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 224,
+      "polygons": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.715664,
+          -1.715664,
+          0.66
+        ],
+        "max": [
+          1.715664,
+          1.715664,
+          0.672
+        ]
+      }
+    },
+    {
+      "name": "Foundation | Brass lower band",
+      "assembly": "foundation",
+      "parent": "Foundation | origin",
+      "mesh": "Foundation | Brass lower band",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 224,
+      "polygons": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.723664,
+          -1.723664,
+          0.172
+        ],
+        "max": [
+          1.723664,
+          1.723664,
+          0.184
+        ]
+      }
+    },
+    {
+      "name": "Foundation | Octagonal plinth",
+      "assembly": "foundation",
+      "parent": "Foundation | origin",
+      "mesh": "Foundation | Octagonal plinth",
+      "materials": [
+        "MN | Limestone"
+      ],
+      "vertices": 1096,
+      "polygons": 1086,
+      "triangles": 2188,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.750015,
+          -1.750015,
+          0.0
+        ],
+        "max": [
+          1.750015,
+          1.750015,
+          0.72
+        ]
+      }
+    },
+    {
+      "name": "Foundation | Top bronze keys",
+      "assembly": "foundation",
+      "parent": "Foundation | origin",
+      "mesh": "Foundation | Top key",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 448,
+      "polygons": 432,
+      "triangles": 864,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.571,
+          -1.571,
+          0.7125
+        ],
+        "max": [
+          1.571,
+          1.571,
+          0.7185
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Abacus",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Abacus",
+      "materials": [
+        "MN | Limestone"
+      ],
+      "vertices": 224,
+      "polygons": 218,
+      "triangles": 444,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.229327,
+          -1.229327,
+          2.452
+        ],
+        "max": [
+          1.229327,
+          1.229327,
+          2.554
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Abacus brass fillet",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Abacus brass fillet",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 224,
+      "polygons": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.234664,
+          -1.234664,
+          2.516
+        ],
+        "max": [
+          1.234664,
+          1.234664,
+          2.528
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Abacus bronze knops",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Abacus knop",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 912,
+      "polygons": 1024,
+      "triangles": 1792,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.247,
+          -1.247,
+          2.4705
+        ],
+        "max": [
+          1.247,
+          1.247,
+          2.5335
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing bolts",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing bolt",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 448,
+      "polygons": 432,
+      "triangles": 864,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.464,
+          -0.464,
+          2.678
+        ],
+        "max": [
+          0.464,
+          0.464,
+          2.69
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing dais",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing dais",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 448,
+      "polygons": 418,
+      "triangles": 892,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.06,
+          -1.06,
+          2.549
+        ],
+        "max": [
+          1.06,
+          1.06,
+          2.586
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing degree ticks",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing tick",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 1344,
+      "polygons": 1296,
+      "triangles": 2592,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.399,
+          -0.399,
+          2.678
+        ],
+        "max": [
+          0.399,
+          0.399,
+          2.681
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing hub",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing hub",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.18,
+          -0.18,
+          2.585
+        ],
+        "max": [
+          0.18,
+          0.18,
+          2.706
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing hub cap",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing hub cap",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.19,
+          -0.19,
+          2.706
+        ],
+        "max": [
+          0.19,
+          0.19,
+          2.71
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing outer lip",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing outer lip",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 768,
+      "polygons": 768,
+      "triangles": 1536,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.472,
+          -0.472,
+          2.669
+        ],
+        "max": [
+          0.472,
+          0.472,
+          2.678
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing outer ring",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing outer ring",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 768,
+      "polygons": 768,
+      "triangles": 1536,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.47,
+          -0.47,
+          2.585
+        ],
+        "max": [
+          0.47,
+          0.47,
+          2.67
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing race",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing race",
+      "materials": [
+        "MN | Bearing race"
+      ],
+      "vertices": 768,
+      "polygons": 768,
+      "triangles": 1536,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.345,
+          -0.345,
+          2.585
+        ],
+        "max": [
+          0.345,
+          0.345,
+          2.636
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bearing spokes",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Bearing spoke",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 448,
+      "polygons": 432,
+      "triangles": 864,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.355,
+          -0.355,
+          2.636
+        ],
+        "max": [
+          0.355,
+          0.355,
+          2.66
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Brass panel borders",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Brass panel frame",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 1792,
+      "polygons": 1728,
+      "triangles": 3456,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.818824,
+          -0.818824,
+          1.209
+        ],
+        "max": [
+          0.818824,
+          0.818824,
+          2.131
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bronze collars",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Lower bronze collar",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 416,
+      "polygons": 404,
+      "triangles": 824,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.917552,
+          -0.917552,
+          1.105
+        ],
+        "max": [
+          0.917552,
+          0.917552,
+          2.22
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Bronze reinforcing ribs",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Foot strap",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 5000,
+      "polygons": 4952,
+      "triangles": 9936,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.479973,
+          -1.479973,
+          0.72
+        ],
+        "max": [
+          1.479973,
+          1.479973,
+          2.22
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Capital bell",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Capital bell",
+      "materials": [
+        "MN | Limestone"
+      ],
+      "vertices": 320,
+      "polygons": 314,
+      "triangles": 636,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.177874,
+          -1.177874,
+          2.22
+        ],
+        "max": [
+          1.177874,
+          1.177874,
+          2.452
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Capital bronze brackets",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Capital bracket",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 1480,
+      "polygons": 1456,
+      "triangles": 2928,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.248293,
+          -1.248293,
+          2.255
+        ],
+        "max": [
+          1.248293,
+          1.248293,
+          2.472
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Collar bolts",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Collar bolt",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 1344,
+      "polygons": 1280,
+      "triangles": 2624,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.860121,
+          -0.860121,
+          1.114947
+        ],
+        "max": [
+          0.860121,
+          0.860121,
+          2.209053
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Emblem bezel",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Emblem bezel",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          0.515209,
+          0.114739,
+          1.491
+        ],
+        "max": [
+          0.852081,
+          0.451611,
+          1.849
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Emblem bezel.001",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Emblem bezel.001",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.44855,
+          0.610815,
+          1.491
+        ],
+        "max": [
+          -0.117801,
+          0.756475,
+          1.849
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Emblem bezel.002",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Emblem bezel.002",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.852081,
+          -0.451611,
+          1.491
+        ],
+        "max": [
+          -0.515209,
+          -0.114739,
+          1.849
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Emblem bezel.003",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Emblem bezel.003",
+      "materials": [
+        "MN | Aged bronze"
+      ],
+      "vertices": 384,
+      "polygons": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          0.117801,
+          -0.756475,
+          1.491
+        ],
+        "max": [
+          0.44855,
+          -0.610815,
+          1.849
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Faceted stone core",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Faceted stone core",
+      "materials": [
+        "MN | Limestone"
+      ],
+      "vertices": 1280,
+      "polygons": 1202,
+      "triangles": 2556,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.878311,
+          -0.878311,
+          1.105
+        ],
+        "max": [
+          0.878311,
+          0.878311,
+          2.22
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Foot brass band lower",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Foot brass band lower",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 224,
+      "polygons": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.459664,
+          -1.459664,
+          0.728
+        ],
+        "max": [
+          1.459664,
+          1.459664,
+          0.74
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Foot brass band upper",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Foot brass band upper",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 224,
+      "polygons": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.011664,
+          -1.011664,
+          0.965
+        ],
+        "max": [
+          1.011664,
+          1.011664,
+          0.978
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Meridian emblem",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Compass rose.005",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 1632,
+      "polygons": 1762,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "bounds": {
+        "min": [
+          0.531841,
+          0.132381,
+          1.510083
+        ],
+        "max": [
+          0.832002,
+          0.432542,
+          1.829917
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Meridian emblem.001",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Compass rose.006",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 1632,
+      "polygons": 1762,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "bounds": {
+        "min": [
+          -0.430934,
+          0.618149,
+          1.510083
+        ],
+        "max": [
+          -0.133988,
+          0.745694,
+          1.829917
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Meridian emblem.002",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Compass rose.007",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 1632,
+      "polygons": 1762,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "bounds": {
+        "min": [
+          -0.832002,
+          -0.432542,
+          1.510083
+        ],
+        "max": [
+          -0.531841,
+          -0.132381,
+          1.829917
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Meridian emblem.003",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Compass rose.008",
+      "materials": [
+        "MN | Antique brass"
+      ],
+      "vertices": 1632,
+      "polygons": 1762,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "bounds": {
+        "min": [
+          0.133988,
+          -0.745694,
+          1.510083
+        ],
+        "max": [
+          0.430934,
+          -0.618149,
+          1.829917
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Raised stone tablets",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Raised panel tablet",
+      "materials": [
+        "MN | Limestone"
+      ],
+      "vertices": 224,
+      "polygons": 216,
+      "triangles": 432,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.768366,
+          -0.768366,
+          1.32
+        ],
+        "max": [
+          0.768366,
+          0.768366,
+          2.02
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Splayed foot",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Splayed foot",
+      "materials": [
+        "MN | Limestone"
+      ],
+      "vertices": 440,
+      "polygons": 434,
+      "triangles": 876,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -1.449815,
+          -1.449815,
+          0.72
+        ],
+        "max": [
+          1.450045,
+          1.449815,
+          1.105
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Stone recessed panels",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Panel field",
+      "materials": [
+        "MN | Limestone recess"
+      ],
+      "vertices": 224,
+      "polygons": 216,
+      "triangles": 432,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.768634,
+          -0.768634,
+          1.245
+        ],
+        "max": [
+          0.768634,
+          0.768634,
+          2.095
+        ]
+      }
+    },
+    {
+      "name": "Pedestal | Teal enamel panels",
+      "assembly": "pedestal",
+      "parent": "Pedestal | origin",
+      "mesh": "Pedestal | Panel field.001",
+      "materials": [
+        "MN | Meridian teal"
+      ],
+      "vertices": 224,
+      "polygons": 216,
+      "triangles": 432,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "bounds": {
+        "min": [
+          -0.768634,
+          -0.768634,
+          1.245
+        ],
+        "max": [
+          0.768634,
+          0.768634,
+          2.095
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "vertices": 30368,
+    "polygons": 30532,
+    "triangles": 59104,
+    "foundation_objects": 4,
+    "foundation_vertices": 1992,
+    "foundation_triangles": 3948,
+    "objects": 37,
+    "pedestal_objects": 33,
+    "pedestal_vertices": 28376,
+    "pedestal_triangles": 55156
+  },
+  "material_object_users": {
+    "MN | Aged bronze": 13,
+    "MN | Antique brass": 15,
+    "MN | Bearing race": 1,
+    "MN | Limestone": 6,
+    "MN | Limestone recess": 1,
+    "MN | Meridian teal": 1
+  },
+  "material_datablock_users": {
+    "CTX | Arcane (temporary)": 1,
+    "CTX | Basalt": 2,
+    "CTX | Fire (temporary)": 1,
+    "CTX | Frost (temporary)": 1,
+    "CTX | Lapis": 2,
+    "CTX | Nature (temporary)": 1,
+    "MN | Aged bronze": 25,
+    "MN | Antique brass": 25,
+    "MN | Bearing race": 2,
+    "MN | Limestone": 11,
+    "MN | Limestone recess": 2,
+    "MN | Meridian teal": 2,
+    "REF | Matte clay": 1,
+    "REVIEW | Backdrop": 1,
+    "REVIEW | Board": 1,
+    "REVIEW | Floor": 1,
+    "REVIEW | Text": 10
+  }
+}

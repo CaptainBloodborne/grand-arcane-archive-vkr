@@ -1,0 +1,654 @@
+{
+	"adapter": "AMD Radeon RX 9070 XT (RADV GFX1201)",
+	"api": "1.4.363",
+	"driver": "vulkan",
+	"records": [
+		{
+			"avg_frame_ms": 0.297366666666667,
+			"draw_calls": 191,
+			"far_m": 4000.0,
+			"file": "renders/01_eye_3m.png",
+			"forward": [
+				0.0,
+				0.316227823495865,
+				-0.948683321475983
+			],
+			"horizontal_distance_m": 3.0,
+			"label": "Eye  |  3 m",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				0.0,
+				1.70000004768372,
+				3.0
+			],
+			"primitives": 128728,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				0.948683321475983,
+				0.316227823495865
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.469066666666667,
+			"draw_calls": 197,
+			"far_m": 4000.0,
+			"file": "renders/02_eye_5m.png",
+			"forward": [
+				0.0,
+				0.196116134524345,
+				-0.980580687522888
+			],
+			"horizontal_distance_m": 5.0,
+			"label": "Eye  |  5 m",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				0.0,
+				1.70000004768372,
+				5.0
+			],
+			"primitives": 117620,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				0.980580687522888,
+				0.196116134524345
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.406733333333333,
+			"draw_calls": 209,
+			"far_m": 4000.0,
+			"file": "renders/03_eye_10m.png",
+			"forward": [
+				0.0,
+				0.0995037257671356,
+				-0.995037198066711
+			],
+			"horizontal_distance_m": 10.0,
+			"label": "Eye  |  10 m",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				0.0,
+				1.70000004768372,
+				10.0
+			],
+			"primitives": 116488,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				0.995037198066711,
+				0.0995037257671356
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.470633333333333,
+			"draw_calls": 238,
+			"far_m": 4000.0,
+			"file": "renders/04_eye_15m.png",
+			"forward": [
+				-0.598671138286591,
+				0.0665190070867538,
+				-0.798228144645691
+			],
+			"horizontal_distance_m": 15.0,
+			"label": "Eye  |  15 m diagonal",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				9.0,
+				1.70000004768372,
+				12.0
+			],
+			"primitives": 162772,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0399114042520523,
+				0.997785151004791,
+				0.0532152056694031
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.4398,
+			"draw_calls": 199,
+			"far_m": 4000.0,
+			"file": "renders/05_front.png",
+			"forward": [
+				0.0,
+				0.0,
+				-1.0
+			],
+			"horizontal_distance_m": 7.0,
+			"label": "Front",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				0.0,
+				2.70000004768372,
+				7.0
+			],
+			"primitives": 100394,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.482133333333333,
+			"draw_calls": 187,
+			"far_m": 4000.0,
+			"file": "renders/06_rear.png",
+			"forward": [
+				0.0000000874227765734759,
+				0.0,
+				1.0
+			],
+			"horizontal_distance_m": 7.0,
+			"label": "Rear",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				0.0,
+				2.70000004768372,
+				-7.0
+			],
+			"primitives": 178518,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.438033333333333,
+			"draw_calls": 186,
+			"far_m": 4000.0,
+			"file": "renders/07_west.png",
+			"forward": [
+				1.0,
+				0.0,
+				0.0000000437113882867379
+			],
+			"horizontal_distance_m": 7.0,
+			"label": "West lateral",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				-7.0,
+				2.70000004768372,
+				0.0
+			],
+			"primitives": 99530,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.475033333333333,
+			"draw_calls": 210,
+			"far_m": 4000.0,
+			"file": "renders/08_east.png",
+			"forward": [
+				-1.0,
+				0.0,
+				0.0000000437113882867379
+			],
+			"horizontal_distance_m": 7.0,
+			"label": "East lateral",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				7.0,
+				2.70000004768372,
+				0.0
+			],
+			"primitives": 181178,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.439833333333333,
+			"draw_calls": 189,
+			"far_m": 4000.0,
+			"file": "renders/09_three_quarter.png",
+			"forward": [
+				0.707106828689575,
+				0.0,
+				-0.707106828689575
+			],
+			"horizontal_distance_m": 7.07106781005859,
+			"label": "Three-quarter",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				-5.0,
+				2.70000004768372,
+				5.0
+			],
+			"primitives": 100430,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0,
+				1.0,
+				0.0
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.516066666666667,
+			"draw_calls": 195,
+			"far_m": 4000.0,
+			"file": "renders/10_gallery.png",
+			"forward": [
+				0.0000000850325889700798,
+				-0.232236087322235,
+				0.972659468650818
+			],
+			"horizontal_distance_m": 8.89999961853027,
+			"label": "Scholars' Gallery",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				0.0,
+				4.82499980926514,
+				-8.89999961853027
+			],
+			"primitives": 173712,
+			"reference": "",
+			"resolution": [
+				1920,
+				1080
+			],
+			"texture_memory_bytes": 208603396,
+			"up": [
+				0.0000000203027230583075,
+				0.972659468650818,
+				0.232236087322235
+			],
+			"vertical_fov_deg": 75.0
+		},
+		{
+			"avg_frame_ms": 0.339166666666667,
+			"draw_calls": 64,
+			"far_m": 4000.0,
+			"file": "renders/matched_01_element_fire.png",
+			"forward": [
+				0.783618748188019,
+				-0.124148242175579,
+				-0.608710825443268
+			],
+			"horizontal_distance_m": 3.04153418540955,
+			"label": "ELEMENT CLOSE-UP | FIRE",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				-2.69133400917053,
+				4.91890382766724,
+				1.41691589355469
+			],
+			"primitives": 79368,
+			"reference": "review/stage5_revision1/renders/01_element_fire.png",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.0980433598160744,
+				0.992263674736023,
+				-0.0761596038937569
+			],
+			"vertical_fov_deg": 23.9131679534912
+		},
+		{
+			"avg_frame_ms": 0.363033333333333,
+			"draw_calls": 76,
+			"far_m": 4000.0,
+			"file": "renders/matched_02_element_frost.png",
+			"forward": [
+				-0.684860289096832,
+				-0.199270382523537,
+				0.700897812843323
+			],
+			"horizontal_distance_m": 2.96701288223267,
+			"label": "ELEMENT CLOSE-UP | FROST",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				2.50369310379028,
+				3.8555920124054,
+				-1.59206962585449
+			],
+			"primitives": 128760,
+			"reference": "review/stage5_revision1/renders/02_element_frost.png",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				-0.139265418052673,
+				0.979944586753845,
+				0.142526596784592
+			],
+			"vertical_fov_deg": 23.9131679534912
+		},
+		{
+			"avg_frame_ms": 0.3605,
+			"draw_calls": 74,
+			"far_m": 4000.0,
+			"file": "renders/matched_03_element_nature.png",
+			"forward": [
+				0.964280784130096,
+				-0.0811220407485962,
+				0.252154320478439
+			],
+			"horizontal_distance_m": 2.57248067855835,
+			"label": "ELEMENT CLOSE-UP | NATURE",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				-2.33924603462219,
+				3.19393610954285,
+				-1.07032012939453
+			],
+			"primitives": 115200,
+			"reference": "review/stage5_revision1/renders/03_element_nature.png",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.0784831047058105,
+				0.99670422077179,
+				0.0205228738486767
+			],
+			"vertical_fov_deg": 23.9131679534912
+		},
+		{
+			"avg_frame_ms": 0.331566666666667,
+			"draw_calls": 38,
+			"far_m": 4000.0,
+			"file": "renders/matched_04_element_arcane.png",
+			"forward": [
+				-0.357982933521271,
+				0.0407833009958267,
+				-0.932837069034576
+			],
+			"horizontal_distance_m": 2.74607563018799,
+			"label": "ELEMENT CLOSE-UP | ARCANE",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				1.33192300796509,
+				5.03054094314575,
+				2.40143966674805
+			],
+			"primitives": 63580,
+			"reference": "review/stage5_revision1/renders/04_element_arcane.png",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.0146118961274624,
+				0.999168038368225,
+				0.0380758456885815
+			],
+			"vertical_fov_deg": 23.9131679534912
+		},
+		{
+			"avg_frame_ms": 0.3618,
+			"draw_calls": 158,
+			"far_m": 4000.0,
+			"file": "renders/matched_07_armillary_three_quarter.png",
+			"forward": [
+				-0.61643648147583,
+				-0.20329338312149,
+				-0.760708868503571
+			],
+			"horizontal_distance_m": 7.46525239944458,
+			"label": "ARMILLARY | THREE-QUARTER",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				4.69999980926514,
+				5.70000076293945,
+				5.79999971389771
+			],
+			"primitives": 125240,
+			"reference": "review/stage5_revision1/renders/07_armillary_three_quarter.png",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				-0.127990126609802,
+				0.979117870330811,
+				-0.157945320010185
+			],
+			"vertical_fov_deg": 33.3984870910645
+		},
+		{
+			"avg_frame_ms": 0.389033333333333,
+			"draw_calls": 183,
+			"far_m": 4000.0,
+			"file": "renders/matched_12_monument_three_quarter.png",
+			"forward": [
+				0.597797989845276,
+				-0.164394676685333,
+				-0.784609436988831
+			],
+			"horizontal_distance_m": 13.2003784179688,
+			"label": "MONUMENT | THREE-QUARTER",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				-8.0,
+				4.80000066757202,
+				10.5
+			],
+			"primitives": 115452,
+			"reference": "review/stage5_revision1/renders/12_monument_three_quarter.png",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.0996302887797356,
+				0.986394643783569,
+				-0.130764737725258
+			],
+			"vertical_fov_deg": 33.3984870910645
+		},
+		{
+			"avg_frame_ms": 0.302033333333333,
+			"draw_calls": 38,
+			"far_m": 4000.0,
+			"file": "renders/glass_fire.png",
+			"forward": [
+				0.609244108200073,
+				-0.21260803937912,
+				0.763949990272522
+			],
+			"horizontal_distance_m": 2.428959608078,
+			"label": "Oblique glass  |  Fire",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				-2.21139645576477,
+				5.03511142730713,
+				-1.00477409362793
+			],
+			"primitives": 70264,
+			"reference": "",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.132560834288597,
+				0.977137625217438,
+				0.166222140192986
+			],
+			"vertical_fov_deg": 30.0
+		},
+		{
+			"avg_frame_ms": 0.3371,
+			"draw_calls": 45,
+			"far_m": 4000.0,
+			"file": "renders/glass_frost.png",
+			"forward": [
+				-0.609243929386139,
+				0.212608128786087,
+				-0.763949990272522
+			],
+			"horizontal_distance_m": 2.42895936965942,
+			"label": "Oblique glass  |  Frost",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				2.21139621734619,
+				3.12488746643066,
+				1.00477409362793
+			],
+			"primitives": 58848,
+			"reference": "",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.132560878992081,
+				0.977137565612793,
+				0.166222229599953
+			],
+			"vertical_fov_deg": 30.0
+		},
+		{
+			"avg_frame_ms": 0.294666666666667,
+			"draw_calls": 50,
+			"far_m": 4000.0,
+			"file": "renders/glass_nature.png",
+			"forward": [
+				-0.378266394138336,
+				0.362452805042267,
+				0.851787865161896
+			],
+			"horizontal_distance_m": 2.03980994224548,
+			"label": "Oblique glass  |  Nature",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				-0.0253270864486694,
+				2.45173120498657,
+				-2.03965282440186
+			],
+			"primitives": 79952,
+			"reference": "",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.147106647491455,
+				0.932002127170563,
+				-0.331257700920105
+			],
+			"vertical_fov_deg": 30.0
+		},
+		{
+			"avg_frame_ms": 0.408366666666667,
+			"draw_calls": 68,
+			"far_m": 4000.0,
+			"file": "renders/glass_arcane.png",
+			"forward": [
+				0.378266394138336,
+				-0.362453103065491,
+				-0.851787745952606
+			],
+			"horizontal_distance_m": 2.03980994224548,
+			"label": "Oblique glass  |  Arcane",
+			"near_m": 0.0500000007450581,
+			"position_m": [
+				0.0253270864486694,
+				5.7082691192627,
+				2.03965282440186
+			],
+			"primitives": 69060,
+			"reference": "",
+			"resolution": [
+				1200,
+				1200
+			],
+			"texture_memory_bytes": 198711556,
+			"up": [
+				0.147106781601906,
+				0.932002007961273,
+				-0.331257939338684
+			],
+			"vertical_fov_deg": 30.0
+		}
+	],
+	"reference_manifest": "res://review/stage5_revision1/qa/render_revision1.json",
+	"renderer": "forward_plus",
+	"sample_frames": 30,
+	"scene": "res://scenes/previews/meridian_nexus_stage6_review.tscn",
+	"scope": "Whole review scene. Mean wall frame interval before readback; counters from final rendered frame. Texture memory is renderer-wide.",
+	"sensor_width_mm": 36,
+	"vsync_mode": 0
+}

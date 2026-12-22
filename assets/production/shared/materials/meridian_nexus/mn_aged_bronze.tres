@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "MN | Aged bronze"
+albedo_color = Color(0.119716, 0.087618, 0.049586, 1)
+metallic = 0.807
+roughness = 0.461
+cull_mode = 2

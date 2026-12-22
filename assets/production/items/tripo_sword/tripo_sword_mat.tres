@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/production/items/tripo_sword/tripo_convert_e26c6819-e84f-4360-b4ba-2878b78e0274.fbm/fantasy_sword_3d_model_basecolor.JPEG" id="1_alb"]
+[ext_resource type="Texture2D" path="res://assets/production/items/tripo_sword/tripo_convert_e26c6819-e84f-4360-b4ba-2878b78e0274.fbm/fantasy_sword_3d_model_normal.PNG" id="2_nor"]
+[ext_resource type="Texture2D" path="res://assets/production/items/tripo_sword/tripo_convert_e26c6819-e84f-4360-b4ba-2878b78e0274.fbm/fantasy_sword_3d_model_metallic.JPEG" id="3_met"]
+[ext_resource type="Texture2D" path="res://assets/production/items/tripo_sword/tripo_convert_e26c6819-e84f-4360-b4ba-2878b78e0274.fbm/fantasy_sword_3d_model_roughness.JPEG" id="4_rgh"]
+
+[resource]
+resource_name = "tripo_sword_mat"
+albedo_texture = ExtResource("1_alb")
+metallic = 1.0
+metallic_texture = ExtResource("3_met")
+roughness = 1.0
+roughness_texture = ExtResource("4_rgh")
+normal_enabled = true
+normal_scale = 1.0
+normal_texture = ExtResource("2_nor")

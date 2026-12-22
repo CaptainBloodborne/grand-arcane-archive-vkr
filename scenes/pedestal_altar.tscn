@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c21580chrmtgs" path="res://scripts/shelf.gd" id="1_sh"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wall_stone_blocks.tres" id="2_stone"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/pedestal_gold.tres" id="3_gold"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/rune_glow_cyan.tres" id="4_rune"]
+[ext_resource type="PackedScene" uid="uid://drxxy5w28lhak" path="res://scenes/slot.tscn" id="5_sl"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_base"]
+material = ExtResource("2_stone")
+top_radius = 0.5
+bottom_radius = 0.6
+height = 0.2
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_column"]
+material = ExtResource("2_stone")
+top_radius = 0.35
+bottom_radius = 0.4
+height = 0.7
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_gold_rim"]
+material = ExtResource("3_gold")
+top_radius = 0.48
+bottom_radius = 0.4
+height = 0.1
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_altar"]
+height = 1.0
+radius = 0.55
+
+[node name="PedestalAltar" type="Node3D"]
+script = ExtResource("1_sh")
+slot_size = 1
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="Base" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+mesh = SubResource("CylinderMesh_base")
+
+[node name="Column" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+mesh = SubResource("CylinderMesh_column")
+
+[node name="GoldRim" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+mesh = SubResource("CylinderMesh_gold_rim")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CylinderShape3D_altar")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot" parent="Slots" instance=ExtResource("5_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+size_class = 1
+
+[node name="AltarLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
+light_color = Color(1.0, 0.6, 0.2, 1)
+light_energy = 1.8
+shadow_enabled = true
+omni_range = 4.0
+
+[node name="Sign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+billboard = 1
+font_size = 28
+outline_size = 8

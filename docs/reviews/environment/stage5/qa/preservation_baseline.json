@@ -1,0 +1,10477 @@
+{
+ "source_path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+ "source_sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343",
+ "blender": "5.3.1",
+ "objects": {
+  "Armillary | origin": {
+   "type": "EMPTY",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.6500001
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ]
+  },
+  "Board | Backing": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "9a41b970289159065409368ac604bb54de2fb8e0b3fe8b2a673e296b9217df1c",
+   "materials": [
+    "REVIEW | Board"
+   ]
+  },
+  "Board | Label": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -1.71000004
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     1.31500006
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Label.001": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.56999999
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     1.31500006
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Label.002": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.56999999
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     1.31500006
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Label.003": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.71000004
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     1.31500006
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Label.004": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -1.71000004
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     0.51499999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Label.005": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.56999999
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     0.51499999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Label.006": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.56999999
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     0.51499999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Label.007": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.71000004
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51700002
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     0.51499999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Subtitle": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51899999
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     1.90499997
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "Board | Swatch": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "206ce92badf77cd376f899bb4b734c97cccb4cdbc0f959b04410cab101c9e2a5",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Board | Swatch.001": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "6621b4b0d5f22059bcd6cb2e53dea683da279220eeb6d998412563d466f8c21b",
+   "materials": [
+    "MN | Limestone recess"
+   ]
+  },
+  "Board | Swatch.002": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "69772aed44837668f83356e3f04c7ff6a55aa0d675cc03a809cb717651c44342",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Board | Swatch.003": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "36cfba58cf358d237d5a3b2b815a6fc056d794761a3fc5f242191592c5602b1e",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Board | Swatch.004": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "6fdfcfb2637ca91041ba5f48da1ba6b50be021942293276b7636a9652bcd6a35",
+   "materials": [
+    "MN | Meridian teal"
+   ]
+  },
+  "Board | Swatch.005": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "13df2753f61566aa5668e46edd8f539a3bd3f82aa9847f763a6713eee27d4d2b",
+   "materials": [
+    "MN | Bearing race"
+   ]
+  },
+  "Board | Swatch.006": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "e530dcba0a47ec2a8aa5e4ca90b98e358d6ca0f6de1f0b50374c706ba6369d9b",
+   "materials": [
+    "CTX | Lapis"
+   ]
+  },
+  "Board | Swatch.007": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "c5dad80a8845ebbcb45177a1bb46f46e4a785320006ed2361873b706c2cc50d7",
+   "materials": [
+    "CTX | Basalt"
+   ]
+  },
+  "Board | Title": {
+   "type": "FONT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -4e-08,
+     -1.0,
+     0.51899999
+    ],
+    [
+     0.0,
+     1.0,
+     -4e-08,
+     2.05500007
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90b | Material board"
+   ]
+  },
+  "CAM | Bearing close": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.87583822,
+     -0.17521884,
+     0.449673,
+     1.35000002
+    ],
+    [
+     0.48260486,
+     0.31798962,
+     -0.816073,
+     -2.45000005
+    ],
+    [
+     2e-08,
+     0.93176228,
+     0.36306891,
+     3.75
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "CAM | Foundation close": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.84623283,
+     -0.11495795,
+     0.52026397,
+     3.4000001
+    ],
+    [
+     0.53281325,
+     0.1825804,
+     -0.82630163,
+     -5.4000001
+    ],
+    [
+     -6e-08,
+     0.97644717,
+     0.21575665,
+     1.85000002
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "CAM | Front orthographic": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.6e-07,
+     -1.0,
+     -20.0
+    ],
+    [
+     0.0,
+     1.0,
+     -1.6e-07,
+     2.75
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "CAM | Full monument preview": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.80994213,
+     -0.18287709,
+     0.55726987,
+     8.39999962
+    ],
+    [
+     0.58650982,
+     0.25254452,
+     -0.7695632,
+     -11.60000038
+    ],
+    [
+     2e-08,
+     0.9501459,
+     0.31180567,
+     7.19999981
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "CAM | Human scale": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.99801147,
+     -0.00264637,
+     -0.06297673,
+     0.0
+    ],
+    [
+     -0.06303231,
+     -0.04190093,
+     -0.99713153,
+     -9.5
+    ],
+    [
+     -0.0,
+     0.99911827,
+     -0.04198442,
+     2.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "CAM | Materials": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.6e-07,
+     -1.0,
+     -8.0
+    ],
+    [
+     0.0,
+     1.0,
+     -1.6e-07,
+     1.14999998
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "CAM | Pedestal close": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.85910153,
+     -0.04842854,
+     0.50950885,
+     2.79999995
+    ],
+    [
+     0.51180524,
+     0.08129065,
+     -0.8552469,
+     -4.69999981
+    ],
+    [
+     5e-08,
+     0.9955132,
+     0.0946229,
+     2.20000005
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "CAM | Three-quarter": {
+   "type": "CAMERA",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.79543173,
+     0.09962999,
+     -0.59779781,
+     -8.0
+    ],
+    [
+     -0.60604322,
+     0.13076448,
+     -0.78460962,
+     -10.5
+    ],
+    [
+     8e-08,
+     0.9863947,
+     0.1643943,
+     4.80000019
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "Foundation | Brass cornice band": {
+   "type": "MESH",
+   "parent": "Foundation | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "01 | Foundation"
+   ],
+   "vertices": 224,
+   "polygons": 224,
+   "triangles": 448,
+   "mesh_hash": "e295aa1bc90277032f004801ba5dc27b13bec427e6df19d5a36fa252aa06cdaf",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Foundation | Brass lower band": {
+   "type": "MESH",
+   "parent": "Foundation | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "01 | Foundation"
+   ],
+   "vertices": 224,
+   "polygons": 224,
+   "triangles": 448,
+   "mesh_hash": "4f5017dcf81a2e0de5c4070a269b3cb50b86b55bb7582e84de2dae385b8cbd9d",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Foundation | Octagonal plinth": {
+   "type": "MESH",
+   "parent": "Foundation | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "01 | Foundation"
+   ],
+   "vertices": 1096,
+   "polygons": 1086,
+   "triangles": 2188,
+   "mesh_hash": "147dc6f89f79846880232a1368f13fec411729fcc5446a8d3cd3eaa51f9ad3aa",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Foundation | origin": {
+   "type": "EMPTY",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "01 | Foundation"
+   ]
+  },
+  "Foundation | Top bronze keys": {
+   "type": "MESH",
+   "parent": "Foundation | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "01 | Foundation"
+   ],
+   "vertices": 448,
+   "polygons": 432,
+   "triangles": 864,
+   "mesh_hash": "7a64c6513b1b00851a654c96fcf15d230ed564f3f1ac672e1c791ea7cfd86e03",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Globe | Celestial atlas body": {
+   "type": "MESH",
+   "parent": "GlobePivot",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     4.07999992
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "vertices": 12642,
+   "polygons": 12800,
+   "triangles": 25280,
+   "mesh_hash": "c8b34e7002750d477e3790ca3b3edf4bfab1fba9adfe84fd3eb776a5d862dba5",
+   "materials": [
+    "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum"
+   ]
+  },
+  "Globe | Equatorial band": {
+   "type": "MESH",
+   "parent": "GlobePivot",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     4.07999992
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "vertices": 1536,
+   "polygons": 1392,
+   "triangles": 2784,
+   "mesh_hash": "b7e651d20b7a6fc54ba4423ea323a50434078fd4dccb468031d3f8f58173354b",
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ]
+  },
+  "Globe | North polar fitting": {
+   "type": "MESH",
+   "parent": "GlobePivot",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     5.01999998
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "vertices": 960,
+   "polygons": 912,
+   "triangles": 1824,
+   "mesh_hash": "d895bb144867194cd5d052273fbc4a9b3569d2ed215a704a5ee36866e08f01f9",
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ]
+  },
+  "Globe | South polar fitting": {
+   "type": "MESH",
+   "parent": "GlobePivot",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -1.0,
+     9e-08,
+     0.0
+    ],
+    [
+     0.0,
+     -9e-08,
+     -1.0,
+     3.13999987
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ],
+   "vertices": 960,
+   "polygons": 912,
+   "triangles": 1824,
+   "mesh_hash": "0e988afd23591998f2830f0bb3b9868248c82190808ac5f29c4c47c35d3196d5",
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ]
+  },
+  "GlobePivot": {
+   "type": "EMPTY",
+   "parent": "Armillary | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     4.07999992
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "03a | Celestial globe (Stage 2)"
+   ]
+  },
+  "Human | origin": {
+   "type": "EMPTY",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.8499999
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -2.29999995
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "05 | Reference | 1.8 m human"
+   ]
+  },
+  "Mosaic | Brass perimeter": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 1152,
+   "polygons": 1152,
+   "triangles": 2304,
+   "mesh_hash": "c00cfe8f79aedfede578666bdca51b80143345cf8ddc552712b3d1d6a903b90f",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Mosaic | Cardinal ray": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "581ffb54ab9a86e91b268bcbbbd4170358d1f15f708618cfe6734eda2c18a96b",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Mosaic | Cardinal ray.001": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "a1f4fe0a57dcef47078d27e10c30a48ce655e7a86d57143efd546a159c2dfcd4",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Mosaic | Cardinal ray.002": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "da3cbf18fdf3048582f05f56bfceeb02ffecc90543e43dc3fa0528577efef462",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Mosaic | Cardinal ray.003": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "f6086bb59002ad50051a06e90902b9bacc86562217e4b4447ae3ef4c07b2a519",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Mosaic | Foundation setting ring": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 384,
+   "polygons": 384,
+   "triangles": 768,
+   "mesh_hash": "68a1a3b825177f3cf0e8c790c029653af8491ceb34b71e9a9a5baf6e795ee87d",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Mosaic | Ordinal ray": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "d4232d648b7a7f08f9eaf8aa6c1afca5248e59473401b041ef61d85f2144dd86",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Mosaic | Ordinal ray.001": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "9a59917a4d2524a4f83753e5819fcdc0817bfa15b1bd7db3b4093e30849809a2",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Mosaic | Ordinal ray.002": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "66d547c5a9992505c7231acb30f2df5d56628ab18647677c6fdd72f57d0e9070",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Mosaic | Ordinal ray.003": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 56,
+   "polygons": 54,
+   "triangles": 108,
+   "mesh_hash": "5676e24d27f72bae27976c4f990fc85cc353e193058f26fb5ff3ba73f5987205",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Mosaic | origin": {
+   "type": "EMPTY",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ]
+  },
+  "Mosaic | Slate field": {
+   "type": "MESH",
+   "parent": "Mosaic | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "vertices": 592,
+   "polygons": 492,
+   "triangles": 1184,
+   "mesh_hash": "596a56cc80fcdb6e75f7021c9b1eb44fa91c70843e8d7acc61f0e76b76f3a2df",
+   "materials": [
+    "CTX | Basalt"
+   ]
+  },
+  "Pedestal | Abacus": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 224,
+   "polygons": 218,
+   "triangles": 444,
+   "mesh_hash": "ba89df1feb76d3bc98d2285c19d51d560d4d792b8dc43d8c52eb7b73c079f766",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Pedestal | Abacus brass fillet": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 224,
+   "polygons": 224,
+   "triangles": 448,
+   "mesh_hash": "d7d957e046d30d6fb673a5e74167447fdc2b57fe13911b5fb9414ce013220105",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Abacus bronze knops": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 912,
+   "polygons": 1024,
+   "triangles": 1792,
+   "mesh_hash": "22bbe6ecc1229baeeee5a027bcb6e4b0137f684c590619a276fd204586480d8d",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Bearing bolts": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 448,
+   "polygons": 432,
+   "triangles": 864,
+   "mesh_hash": "2b8a27360fd7b6dd2c424779b6d8276a779f495f656d0904dbc6bb5e311b484f",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Bearing dais": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 448,
+   "polygons": 418,
+   "triangles": 892,
+   "mesh_hash": "0fd37274363d6cff03f6093a6288b1b81f5cedb65f63d2524fca2f12b331fa29",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Bearing degree ticks": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1344,
+   "polygons": 1296,
+   "triangles": 2592,
+   "mesh_hash": "b05264e41485a71de0388f5302582229aa34de6507001b5d60ce8e53d9741bb8",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Bearing hub": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 384,
+   "polygons": 384,
+   "triangles": 768,
+   "mesh_hash": "53620962a7cf54eeda9d8fa6a90386771a855564305a79cb13abde85aba2029a",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Bearing hub cap": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 384,
+   "polygons": 384,
+   "triangles": 768,
+   "mesh_hash": "f853bf4dc50611b86a20b1df4a5b05581e76d4475fd5dfd073f83d1a428d6017",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Bearing outer lip": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 768,
+   "polygons": 768,
+   "triangles": 1536,
+   "mesh_hash": "39e052d73cbf57f91af346863fb77e341744828a942f186c08dcaa573bce0d6d",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Bearing outer ring": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 768,
+   "polygons": 768,
+   "triangles": 1536,
+   "mesh_hash": "14a01df1e14ed4a5fbf4b506d0e5998cd4f5399f2298bca39e372617bc2efbfd",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Bearing race": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 768,
+   "polygons": 768,
+   "triangles": 1536,
+   "mesh_hash": "0f3a389e9ae13f812c26685493e9901ca108de3ebdb3f7e4d246fb5055b11b39",
+   "materials": [
+    "MN | Bearing race"
+   ]
+  },
+  "Pedestal | Bearing spokes": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 448,
+   "polygons": 432,
+   "triangles": 864,
+   "mesh_hash": "e76bbbe35202ddc9ea48b067854d53ae32a1cfadca20ee0efb680f2f3ec91d6b",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Brass panel borders": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1792,
+   "polygons": 1728,
+   "triangles": 3456,
+   "mesh_hash": "489e63d8e72140cfb51b8690beff0216f3f89d5515612399b8fe10a605d45d31",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Bronze collars": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 416,
+   "polygons": 404,
+   "triangles": 824,
+   "mesh_hash": "213a271f7b0a88f9f0d8a80015a7b4babb6d44a16f9fe67672eb1d0a2103a561",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Bronze reinforcing ribs": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 5000,
+   "polygons": 4952,
+   "triangles": 9936,
+   "mesh_hash": "58b9f4a3de9fdc0c1191d1c4cd97c7e11aea3a8d0a517034074c44fafafde9ba",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Capital bell": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 320,
+   "polygons": 314,
+   "triangles": 636,
+   "mesh_hash": "30ae0edc692e9bb301a1499cd5c6c66c853776a051714285c2dc44fa8240c7a5",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Pedestal | Capital bronze brackets": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1480,
+   "polygons": 1456,
+   "triangles": 2928,
+   "mesh_hash": "f72222e3df9d93a146a16129f01441baf7865305f293e8523128125e57ec0cca",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Collar bolts": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1344,
+   "polygons": 1280,
+   "triangles": 2624,
+   "mesh_hash": "19ac9c8c5b939c4268eaa0c1a859fda07ecfebb1306bb7d16589f2968a89dda1",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Emblem bezel": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     0.70710677,
+     0.70710677,
+     0.0,
+     0.0
+    ],
+    [
+     -0.70710677,
+     0.70710677,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 384,
+   "polygons": 384,
+   "triangles": 768,
+   "mesh_hash": "64076352ba937225447eb70f3df3e8551fd4885a5ea4388989d35b5659722abd",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Emblem bezel.001": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 384,
+   "polygons": 384,
+   "triangles": 768,
+   "mesh_hash": "229cb432cabe11fac7dc33be66a35303d32415f839fa9aa0e02a5348851d3d13",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Emblem bezel.002": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     0.70710677,
+     0.70710677,
+     0.0,
+     0.0
+    ],
+    [
+     -0.70710677,
+     0.70710677,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 384,
+   "polygons": 384,
+   "triangles": 768,
+   "mesh_hash": "b1a6e1ec28fbc258f130b0b81ea60086f1ffa37bc8206600d1be49a75ed4b7fb",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Emblem bezel.003": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 384,
+   "polygons": 384,
+   "triangles": 768,
+   "mesh_hash": "c41a8ada8118a8b61c95f8bfba49e02b592acc69dd956f9914f52d009f910bc7",
+   "materials": [
+    "MN | Aged bronze"
+   ]
+  },
+  "Pedestal | Faceted stone core": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1280,
+   "polygons": 1202,
+   "triangles": 2556,
+   "mesh_hash": "3090b2cd4564ae7ac5d74a28f17db83815e9a4439e4d47981316490ba885a89b",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Pedestal | Foot brass band lower": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 224,
+   "polygons": 224,
+   "triangles": 448,
+   "mesh_hash": "6c5187308cfe471aa06eb428705317e0e241bca4a335e52ec77fd950f2ddab5f",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Foot brass band upper": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 224,
+   "polygons": 224,
+   "triangles": 448,
+   "mesh_hash": "77b80be61c79fe64f64301c6cfbe665720028a8921bbe3a8a5742508cf9ffc22",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Meridian emblem": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     0.70710677,
+     0.70710677,
+     0.0,
+     0.68641686
+    ],
+    [
+     -0.70710677,
+     0.70710677,
+     0.0,
+     0.28432316
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67000008
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1632,
+   "polygons": 1762,
+   "triangles": 3004,
+   "mesh_hash": "039ed9da0879e33f638629316552a41b218d278bae0c81f82efe93bfd6bd94db",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Meridian emblem.001": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.28432316
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.68641686
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67000008
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1632,
+   "polygons": 1762,
+   "triangles": 3004,
+   "mesh_hash": "6b918fd61aa54ec31c8dfe35f156842ae2cf050fcdaf8588b4dae57e7777fcd5",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Meridian emblem.002": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     0.70710677,
+     0.70710677,
+     0.0,
+     -0.68641686
+    ],
+    [
+     -0.70710677,
+     0.70710677,
+     0.0,
+     -0.28432316
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67000008
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1632,
+   "polygons": 1762,
+   "triangles": 3004,
+   "mesh_hash": "3ddbe619b1682568c7472cb8bb2307a4f88f6a163ec08513bd7419506928fb48",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | Meridian emblem.003": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.28432316
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -0.68641686
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67000008
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 1632,
+   "polygons": 1762,
+   "triangles": 3004,
+   "mesh_hash": "6a20b4486e0b975a9a927dfbaba37971a4ff6ee6358fd475f89a477f195a7aa8",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  },
+  "Pedestal | origin": {
+   "type": "EMPTY",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ]
+  },
+  "Pedestal | Raised stone tablets": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 224,
+   "polygons": 216,
+   "triangles": 432,
+   "mesh_hash": "01c983c63b2deb7e6869d98ebe541cab996d885dc294410ab00a2b7b4aedbc08",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Pedestal | Splayed foot": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 440,
+   "polygons": 434,
+   "triangles": 876,
+   "mesh_hash": "fb29f3a76ce7c9097a05895b5a96893349ef12478ee332f4b723ec96ed380467",
+   "materials": [
+    "MN | Limestone"
+   ]
+  },
+  "Pedestal | Stone recessed panels": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 224,
+   "polygons": 216,
+   "triangles": 432,
+   "mesh_hash": "2a002f2a1ecfdc7d24936d6f8e541f11cc3933f972c80cab17e79fb52a60dc91",
+   "materials": [
+    "MN | Limestone recess"
+   ]
+  },
+  "Pedestal | Teal enamel panels": {
+   "type": "MESH",
+   "parent": "Pedestal | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72000003
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "vertices": 224,
+   "polygons": 216,
+   "triangles": 432,
+   "mesh_hash": "4129834e84035d191bc936016ee834a2e2dbc18e19c8c15e0fc78361910b5a40",
+   "materials": [
+    "MN | Meridian teal"
+   ]
+  },
+  "Reference | Human 1.80 m": {
+   "type": "MESH",
+   "parent": "Human | origin",
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.8499999
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -2.29999995
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "05 | Reference | 1.8 m human"
+   ],
+   "vertices": 1314,
+   "polygons": 1280,
+   "triangles": 2552,
+   "mesh_hash": "55972286a25894435066012b8dc1fe4c56dcff0a0dae9ef41bc618dd9dc79353",
+   "materials": [
+    "REF | Matte clay"
+   ]
+  },
+  "Review | Cyclorama": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ],
+   "vertices": 192,
+   "polygons": 96,
+   "triangles": 192,
+   "mesh_hash": "7a0dc155e76b388bbdadd80103d0ef67997d77c0104bee02c16d60f804961f61",
+   "materials": [
+    "REVIEW | Backdrop"
+   ]
+  },
+  "Review | Fill": {
+   "type": "LIGHT",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.55470002,
+     0.24682721,
+     -0.79459691,
+     -7.5
+    ],
+    [
+     -0.83205038,
+     0.16455133,
+     -0.52973104,
+     -5.0
+    ],
+    [
+     -5e-08,
+     0.95498651,
+     0.29664931,
+     4.80000019
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "Review | Floor": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ],
+   "vertices": 4,
+   "polygons": 1,
+   "triangles": 2,
+   "mesh_hash": "281fddc807a3f5cd4a8331064eb92bfac2bdda30a757311b64408a94377ae2e4",
+   "materials": [
+    "REVIEW | Floor"
+   ]
+  },
+  "Review | Key": {
+   "type": "LIGHT",
+   "parent": null,
+   "matrix_world": [
+    [
+     0.79435778,
+     -0.30453834,
+     0.52559692,
+     6.5
+    ],
+    [
+     0.60745019,
+     0.39824224,
+     -0.68731898,
+     -8.5
+    ],
+    [
+     9e-08,
+     0.86525112,
+     0.50133866,
+     8.80000019
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "Review | Low bounce": {
+   "type": "LIGHT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.05989224,
+     -0.99820483,
+     -5.0
+    ],
+    [
+     0.0,
+     0.99820483,
+     -0.05989224,
+     0.69999999
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "Review | Rim": {
+   "type": "LIGHT",
+   "parent": null,
+   "matrix_world": [
+    [
+     -0.94868332,
+     -0.14836273,
+     0.27926421,
+     2.5
+    ],
+    [
+     0.31622776,
+     -0.44508806,
+     0.83779269,
+     7.5
+    ],
+    [
+     -4e-08,
+     0.88311106,
+     0.46916401,
+     7.19999981
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "Review | Top": {
+   "type": "LIGHT",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "90 | Review setup"
+   ]
+  },
+  "SRC | Compass medallion": {
+   "type": "MESH",
+   "parent": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "collections": [
+    "91 | Source | Compass medallion (hidden)"
+   ],
+   "vertices": 544,
+   "polygons": 402,
+   "triangles": 828,
+   "mesh_hash": "e5a41f6de421223afcdd312561f7e340cc506593e7174d14d581a4b94b0dd6dc",
+   "materials": [
+    "MN | Antique brass"
+   ]
+  }
+ },
+ "materials": {
+  "CTX | Arcane (temporary)": {
+   "name": "CTX | Arcane (temporary)",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.17464741,
+    0.13013647,
+    0.25415209,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.17464741,
+        0.13013647,
+        0.25415209,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.6600000262260437
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "CTX | Basalt": {
+   "name": "CTX | Basalt",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.02315337,
+    0.03071344,
+    0.03560131,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.02315337,
+        0.03071344,
+        0.03560131,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.8999999761581421
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       12.0
+      ],
+      [
+       "Detail",
+       4.0
+      ],
+      [
+       "Roughness",
+       0.6000000238418579
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Color Ramp",
+     "type": "VALTORGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Noise Texture.001",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       90.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.6000000238418579
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.23999999463558197
+      ],
+      [
+       "Distance",
+       0.019999999552965164
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Color Ramp",
+     "Factor"
+    ],
+    [
+     "Color Ramp",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture.001",
+     "Vector"
+    ],
+    [
+     "Noise Texture.001",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ]
+   ]
+  },
+  "CTX | Fire (temporary)": {
+   "name": "CTX | Fire (temporary)",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.39157248,
+    0.08021982,
+    0.03189603,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.39157248,
+        0.08021982,
+        0.03189603,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.699999988079071
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "CTX | Frost (temporary)": {
+   "name": "CTX | Frost (temporary)",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.21223076,
+    0.39157248,
+    0.44520119,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.21223076,
+        0.39157248,
+        0.44520119,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.6200000047683716
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "CTX | Lapis": {
+   "name": "CTX | Lapis",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.00972122,
+    0.0409152,
+    0.08228271,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.00972122,
+        0.0409152,
+        0.08228271,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.18000000715255737
+      ],
+      [
+       "Roughness",
+       0.36000001430511475
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.2800000011920929
+      ],
+      [
+       "Coat Roughness",
+       0.11999999731779099
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       9.0
+      ],
+      [
+       "Detail",
+       4.0
+      ],
+      [
+       "Roughness",
+       0.550000011920929
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Color Ramp",
+     "type": "VALTORGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Noise Texture.001",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       45.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.07999999821186066
+      ],
+      [
+       "Distance",
+       0.006000000052154064
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Color Ramp",
+     "Factor"
+    ],
+    [
+     "Color Ramp",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture.001",
+     "Vector"
+    ],
+    [
+     "Noise Texture.001",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ]
+   ]
+  },
+  "CTX | Nature (temporary)": {
+   "name": "CTX | Nature (temporary)",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.12743768,
+    0.20155625,
+    0.05951124,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.12743768,
+        0.20155625,
+        0.05951124,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.7200000286102295
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "MAT | Globe | Meridian Celestial Atlas | P2 A Moderate": {
+   "name": "MAT | Globe | Meridian Celestial Atlas | P2 A Moderate",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.21176471,
+    0.35686275,
+    0.43921569,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.80000001,
+        0.80000001,
+        0.80000001,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.12999999523162842
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Base colour",
+     "type": "TEX_IMAGE",
+     "label": "Base colour",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Roughness",
+     "type": "TEX_IMAGE",
+     "label": "Roughness",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Metallic",
+     "type": "TEX_IMAGE",
+     "label": "Metallic",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Normal",
+     "type": "TEX_IMAGE",
+     "label": "Normal",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Emission mask",
+     "type": "TEX_IMAGE",
+     "label": "Emission mask",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Normal Map",
+     "type": "NORMAL_MAP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       1.0
+      ],
+      [
+       "Color",
+       [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Atlas Base colour",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Atlas Roughness",
+     "Color",
+     "Principled BSDF",
+     "Roughness"
+    ],
+    [
+     "Atlas Metallic",
+     "Color",
+     "Principled BSDF",
+     "Metallic"
+    ],
+    [
+     "Atlas Normal",
+     "Color",
+     "Atlas Normal Map",
+     "Color"
+    ],
+    [
+     "Atlas Normal Map",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ],
+    [
+     "Atlas Emission mask",
+     "Color",
+     "Principled BSDF",
+     "Emission Color"
+    ]
+   ]
+  },
+  "MAT | Globe | Meridian Celestial Atlas | P2 B Balanced": {
+   "name": "MAT | Globe | Meridian Celestial Atlas | P2 B Balanced",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.21176471,
+    0.35686275,
+    0.43921569,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.80000001,
+        0.80000001,
+        0.80000001,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.12999999523162842
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Base colour",
+     "type": "TEX_IMAGE",
+     "label": "Base colour",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Roughness",
+     "type": "TEX_IMAGE",
+     "label": "Roughness",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Metallic",
+     "type": "TEX_IMAGE",
+     "label": "Metallic",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Normal",
+     "type": "TEX_IMAGE",
+     "label": "Normal",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Emission mask",
+     "type": "TEX_IMAGE",
+     "label": "Emission mask",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Normal Map",
+     "type": "NORMAL_MAP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       1.0
+      ],
+      [
+       "Color",
+       [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Atlas Base colour",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Atlas Roughness",
+     "Color",
+     "Principled BSDF",
+     "Roughness"
+    ],
+    [
+     "Atlas Metallic",
+     "Color",
+     "Principled BSDF",
+     "Metallic"
+    ],
+    [
+     "Atlas Normal",
+     "Color",
+     "Atlas Normal Map",
+     "Color"
+    ],
+    [
+     "Atlas Normal Map",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ],
+    [
+     "Atlas Emission mask",
+     "Color",
+     "Principled BSDF",
+     "Emission Color"
+    ]
+   ]
+  },
+  "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum": {
+   "name": "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.21176471,
+    0.35686275,
+    0.43921569,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.80000001,
+        0.80000001,
+        0.80000001,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.12999999523162842
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Base colour",
+     "type": "TEX_IMAGE",
+     "label": "Base colour",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Roughness",
+     "type": "TEX_IMAGE",
+     "label": "Roughness",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Metallic",
+     "type": "TEX_IMAGE",
+     "label": "Metallic",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Normal",
+     "type": "TEX_IMAGE",
+     "label": "Normal",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Emission mask",
+     "type": "TEX_IMAGE",
+     "label": "Emission mask",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Atlas Normal Map",
+     "type": "NORMAL_MAP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       1.0
+      ],
+      [
+       "Color",
+       [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Atlas Base colour",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Atlas Roughness",
+     "Color",
+     "Principled BSDF",
+     "Roughness"
+    ],
+    [
+     "Atlas Metallic",
+     "Color",
+     "Principled BSDF",
+     "Metallic"
+    ],
+    [
+     "Atlas Normal",
+     "Color",
+     "Atlas Normal Map",
+     "Color"
+    ],
+    [
+     "Atlas Normal Map",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ],
+    [
+     "Atlas Emission mask",
+     "Color",
+     "Principled BSDF",
+     "Emission Color"
+    ]
+   ]
+  },
+  "MN | Aged bronze": {
+   "name": "MN | Aged bronze",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.12477182,
+    0.08228271,
+    0.04373503,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.12477182,
+        0.08228271,
+        0.04373503,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.8799999952316284
+      ],
+      [
+       "Roughness",
+       0.4300000071525574
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       4.5
+      ],
+      [
+       "Detail",
+       5.0
+      ],
+      [
+       "Roughness",
+       0.6000000238418579
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Color Ramp",
+     "type": "VALTORGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF.001",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.07421357,
+        0.13563333,
+        0.10224173,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.15000000596046448
+      ],
+      [
+       "Roughness",
+       0.7400000095367432
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Mix Shader",
+     "type": "MIX_SHADER",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Noise Texture.001",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       42.0
+      ],
+      [
+       "Detail",
+       4.0
+      ],
+      [
+       "Roughness",
+       0.6000000238418579
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.2199999988079071
+      ],
+      [
+       "Distance",
+       0.019999999552965164
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Color Ramp",
+     "Factor"
+    ],
+    [
+     "Color Ramp",
+     "Color",
+     "Mix Shader",
+     "Factor"
+    ],
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Mix Shader",
+     "Shader"
+    ],
+    [
+     "Principled BSDF.001",
+     "BSDF",
+     "Mix Shader",
+     "Shader"
+    ],
+    [
+     "Mix Shader",
+     "Shader",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture.001",
+     "Vector"
+    ],
+    [
+     "Noise Texture.001",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF.001",
+     "Normal"
+    ]
+   ]
+  },
+  "MN | Antique brass": {
+   "name": "MN | Antique brass",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.46778381,
+    0.32314321,
+    0.10946171,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.46778381,
+        0.32314321,
+        0.10946171,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       1.0
+      ],
+      [
+       "Roughness",
+       0.2800000011920929
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.3499999940395355
+      ],
+      [
+       "Anisotropic Rotation",
+       0.25
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       8.0
+      ],
+      [
+       "Detail",
+       4.0
+      ],
+      [
+       "Roughness",
+       0.550000011920929
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Color Ramp",
+     "type": "VALTORGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Noise Texture.001",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       240.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.04500000178813934
+      ],
+      [
+       "Distance",
+       0.004000000189989805
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Color Ramp",
+     "Factor"
+    ],
+    [
+     "Color Ramp",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture.001",
+     "Vector"
+    ],
+    [
+     "Noise Texture.001",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ]
+   ]
+  },
+  "MN | Bearing race": {
+   "name": "MN | Bearing race",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.01764195,
+    0.01680738,
+    0.01370208,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.01764195,
+        0.01680738,
+        0.01370208,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.7799999713897705
+      ],
+      [
+       "Roughness",
+       0.36000001430511475
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       70.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.10000000149011612
+      ],
+      [
+       "Distance",
+       0.006000000052154064
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ]
+   ]
+  },
+  "MN | Limestone": {
+   "name": "MN | Limestone",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.47353148,
+    0.41788507,
+    0.30498731,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.47353148,
+        0.41788507,
+        0.30498731,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.8199999928474426
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       6.5
+      ],
+      [
+       "Detail",
+       5.0
+      ],
+      [
+       "Roughness",
+       0.550000011920929
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Color Ramp",
+     "type": "VALTORGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Geometry",
+     "type": "NEW_GEOMETRY",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Color Ramp.001",
+     "type": "VALTORGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Math",
+     "type": "MATH",
+     "label": "",
+     "inputs": [
+      [
+       "Value",
+       0.5
+      ],
+      [
+       "Value",
+       0.3199999928474426
+      ],
+      [
+       "Value",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Mix (Legacy)",
+     "type": "MIX_RGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ],
+      [
+       "Color1",
+       [
+        0.5,
+        0.5,
+        0.5,
+        1.0
+       ]
+      ],
+      [
+       "Color2",
+       [
+        0.61720657,
+        0.55834037,
+        0.42326766,
+        1.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Noise Texture.001",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       55.0
+      ],
+      [
+       "Detail",
+       4.0
+      ],
+      [
+       "Roughness",
+       0.6499999761581421
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.20000000298023224
+      ],
+      [
+       "Distance",
+       0.02500000037252903
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Noise Texture.002",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       13.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Map Range",
+     "type": "MAP_RANGE",
+     "label": "",
+     "inputs": [
+      [
+       "Value",
+       1.0
+      ],
+      [
+       "From Min",
+       0.0
+      ],
+      [
+       "From Max",
+       1.0
+      ],
+      [
+       "To Min",
+       0.7599999904632568
+      ],
+      [
+       "To Max",
+       0.8999999761581421
+      ],
+      [
+       "Steps",
+       4.0
+      ],
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "From Min",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "From Max",
+       [
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "To Min",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "To Max",
+       [
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Steps",
+       [
+        4.0,
+        4.0,
+        4.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Color Ramp",
+     "Factor"
+    ],
+    [
+     "Geometry",
+     "Pointiness",
+     "Color Ramp.001",
+     "Factor"
+    ],
+    [
+     "Color Ramp.001",
+     "Color",
+     "Math",
+     "Value"
+    ],
+    [
+     "Color Ramp",
+     "Color",
+     "Mix (Legacy)",
+     "Color1"
+    ],
+    [
+     "Math",
+     "Value",
+     "Mix (Legacy)",
+     "Factor"
+    ],
+    [
+     "Mix (Legacy)",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture.001",
+     "Vector"
+    ],
+    [
+     "Noise Texture.001",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ],
+    [
+     "Noise Texture.002",
+     "Factor",
+     "Map Range",
+     "Value"
+    ],
+    [
+     "Map Range",
+     "Result",
+     "Principled BSDF",
+     "Roughness"
+    ]
+   ]
+  },
+  "MN | Limestone recess": {
+   "name": "MN | Limestone recess",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.29613826,
+    0.25818285,
+    0.18447499,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.29613826,
+        0.25818285,
+        0.18447499,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.8999999761581421
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       9.0
+      ],
+      [
+       "Detail",
+       4.0
+      ],
+      [
+       "Roughness",
+       0.6000000238418579
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Color Ramp",
+     "type": "VALTORGB",
+     "label": "",
+     "inputs": [
+      [
+       "Factor",
+       0.5
+      ]
+     ]
+    },
+    {
+     "name": "Noise Texture.001",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       60.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.6000000238418579
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.18000000715255737
+      ],
+      [
+       "Distance",
+       0.019999999552965164
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Color Ramp",
+     "Factor"
+    ],
+    [
+     "Color Ramp",
+     "Color",
+     "Principled BSDF",
+     "Base Color"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture.001",
+     "Vector"
+    ],
+    [
+     "Noise Texture.001",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ]
+   ]
+  },
+  "MN | Meridian teal": {
+   "name": "MN | Meridian teal",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.00856813,
+    0.04373503,
+    0.05126946,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.00856813,
+        0.04373503,
+        0.05126946,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.3400000035762787
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.30000001192092896
+      ],
+      [
+       "Coat Roughness",
+       0.1599999964237213
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       40.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.5
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.07000000029802322
+      ],
+      [
+       "Distance",
+       0.006000000052154064
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ]
+   ]
+  },
+  "REF | Matte clay": {
+   "name": "REF | Matte clay",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.15896083,
+    0.14412847,
+    0.11697067,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.15896083,
+        0.14412847,
+        0.11697067,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.8500000238418579
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "REVIEW | Backdrop": {
+   "name": "REVIEW | Backdrop",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.01680738,
+    0.01850022,
+    0.02217389,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.01680738,
+        0.01850022,
+        0.02217389,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.9200000166893005
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "REVIEW | Board": {
+   "name": "REVIEW | Board",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.01161224,
+    0.01298303,
+    0.01599629,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.01161224,
+        0.01298303,
+        0.01599629,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.7200000286102295
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  },
+  "REVIEW | Floor": {
+   "name": "REVIEW | Floor",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.02955684,
+    0.02955684,
+    0.03433981,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.02955684,
+        0.02955684,
+        0.03433981,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.8799999952316284
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.0
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    },
+    {
+     "name": "Texture Coordinate",
+     "type": "TEX_COORD",
+     "label": "",
+     "inputs": []
+    },
+    {
+     "name": "Noise Texture",
+     "type": "TEX_NOISE",
+     "label": "",
+     "inputs": [
+      [
+       "Vector",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "W",
+       0.0
+      ],
+      [
+       "Scale",
+       3.0
+      ],
+      [
+       "Detail",
+       3.0
+      ],
+      [
+       "Roughness",
+       0.6000000238418579
+      ],
+      [
+       "Lacunarity",
+       2.0
+      ],
+      [
+       "Offset",
+       0.0
+      ],
+      [
+       "Gain",
+       1.0
+      ],
+      [
+       "Distortion",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Bump",
+     "type": "BUMP",
+     "label": "",
+     "inputs": [
+      [
+       "Strength",
+       0.05999999865889549
+      ],
+      [
+       "Distance",
+       0.019999999552965164
+      ],
+      [
+       "Filter Width",
+       0.10000000149011612
+      ],
+      [
+       "Height",
+       1.0
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ],
+    [
+     "Texture Coordinate",
+     "Object",
+     "Noise Texture",
+     "Vector"
+    ],
+    [
+     "Noise Texture",
+     "Factor",
+     "Bump",
+     "Height"
+    ],
+    [
+     "Bump",
+     "Normal",
+     "Principled BSDF",
+     "Normal"
+    ]
+   ]
+  },
+  "REVIEW | Text": {
+   "name": "REVIEW | Text",
+   "use_nodes": true,
+   "diffuse_color": [
+    0.79129791,
+    0.73791039,
+    0.63759685,
+    1.0
+   ],
+   "nodes": [
+    {
+     "name": "Material Output",
+     "type": "OUTPUT_MATERIAL",
+     "label": "",
+     "inputs": [
+      [
+       "Displacement",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Thickness",
+       0.0
+      ]
+     ]
+    },
+    {
+     "name": "Principled BSDF",
+     "type": "BSDF_PRINCIPLED",
+     "label": "",
+     "inputs": [
+      [
+       "Base Color",
+       [
+        0.79129791,
+        0.73791039,
+        0.63759685,
+        1.0
+       ]
+      ],
+      [
+       "Metallic",
+       0.0
+      ],
+      [
+       "Roughness",
+       0.41999998688697815
+      ],
+      [
+       "IOR",
+       1.5
+      ],
+      [
+       "Alpha",
+       1.0
+      ],
+      [
+       "Thin Wall",
+       false
+      ],
+      [
+       "Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Weight",
+       0.0
+      ],
+      [
+       "Diffuse Roughness",
+       0.0
+      ],
+      [
+       "Subsurface Weight",
+       0.0
+      ],
+      [
+       "Subsurface Radius",
+       [
+        1.0,
+        0.2,
+        0.1
+       ]
+      ],
+      [
+       "Subsurface Scale",
+       0.004999999888241291
+      ],
+      [
+       "Subsurface IOR",
+       1.399999976158142
+      ],
+      [
+       "Subsurface Anisotropy",
+       0.0
+      ],
+      [
+       "Specular IOR Level",
+       0.5
+      ],
+      [
+       "Specular Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Anisotropic",
+       0.0
+      ],
+      [
+       "Anisotropic Rotation",
+       0.0
+      ],
+      [
+       "Tangent",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Transmission Weight",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Scale",
+       0.0
+      ],
+      [
+       "Transmission Dispersion Abbe Number",
+       20.0
+      ],
+      [
+       "Coat Weight",
+       0.0
+      ],
+      [
+       "Coat Roughness",
+       0.029999999329447746
+      ],
+      [
+       "Coat IOR",
+       1.5
+      ],
+      [
+       "Coat Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Coat Normal",
+       [
+        0.0,
+        0.0,
+        0.0
+       ]
+      ],
+      [
+       "Sheen Weight",
+       0.0
+      ],
+      [
+       "Sheen Roughness",
+       0.5
+      ],
+      [
+       "Sheen Tint",
+       [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      ],
+      [
+       "Emission Color",
+       [
+        0.79129791,
+        0.73791039,
+        0.63759685,
+        1.0
+       ]
+      ],
+      [
+       "Emission Strength",
+       0.25
+      ],
+      [
+       "Thin Film Thickness",
+       0.0
+      ],
+      [
+       "Thin Film IOR",
+       1.3300000429153442
+      ]
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Principled BSDF",
+     "BSDF",
+     "Material Output",
+     "Surface"
+    ]
+   ]
+  }
+ },
+ "images": {
+  "Globe | Atlas | Base colour": {
+   "filepath": "//textures/stage2/globe_basecolor.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | Atlas | Emission mask": {
+   "filepath": "//textures/stage2/globe_emission_mask.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | Atlas | Metallic": {
+   "filepath": "//textures/stage2/globe_metallic.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | Atlas | Normal": {
+   "filepath": "//textures/stage2/globe_normal.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | Atlas | Roughness": {
+   "filepath": "//textures/stage2/globe_roughness.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | A | Base colour": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_a_moderate/globe_basecolor.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | P2 Atlas | A | Emission mask": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_a_moderate/globe_emission_mask.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | P2 Atlas | A | Metallic": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_a_moderate/globe_metallic.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | A | Normal": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_a_moderate/globe_normal.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | A | Roughness": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_a_moderate/globe_roughness.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | B | Base colour": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_b_balanced/globe_basecolor.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | P2 Atlas | B | Emission mask": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_b_balanced/globe_emission_mask.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | P2 Atlas | B | Metallic": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_b_balanced/globe_metallic.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | B | Normal": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_b_balanced/globe_normal.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | B | Roughness": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_b_balanced/globe_roughness.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | C | Base colour": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_c_maximum/globe_basecolor.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | P2 Atlas | C | Emission mask": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_c_maximum/globe_emission_mask.png",
+   "source": "FILE",
+   "size": [
+    4096,
+    2048
+   ],
+   "colorspace": "sRGB",
+   "packed": false
+  },
+  "Globe | P2 Atlas | C | Metallic": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_c_maximum/globe_metallic.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | C | Normal": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_c_maximum/globe_normal.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Globe | P2 Atlas | C | Roughness": {
+   "filepath": "//textures/stage2_refinement_pass2/variant_c_maximum/globe_roughness.png",
+   "source": "FILE",
+   "size": [
+    2048,
+    1024
+   ],
+   "colorspace": "Non-Color",
+   "packed": false
+  },
+  "Render Result": {
+   "filepath": "",
+   "source": "VIEWER",
+   "size": [
+    0,
+    0
+   ],
+   "colorspace": "",
+   "packed": false
+  },
+  "Viewer Node": {
+   "filepath": "",
+   "source": "VIEWER",
+   "size": [
+    256,
+    256
+   ],
+   "colorspace": "",
+   "packed": false
+  }
+ },
+ "temporary_collection": "03 | Context | Armillary (temporary)",
+ "temporary_objects": [
+  "Armillary | Arcane (temporary)",
+  "Armillary | Arcane socket",
+  "Armillary | Ecliptic",
+  "Armillary | Ecliptic plane",
+  "Armillary | Fire (temporary)",
+  "Armillary | Fire socket",
+  "Armillary | Frost (temporary)",
+  "Armillary | Frost socket",
+  "Armillary | Nature (temporary)",
+  "Armillary | Nature socket",
+  "Armillary | Oblique meridian",
+  "Armillary | Prime meridian",
+  "Armillary | Spindle",
+  "Armillary | Spindle lower collar",
+  "Armillary | Spindle upper collar",
+  "Armillary | origin"
+ ]
+}

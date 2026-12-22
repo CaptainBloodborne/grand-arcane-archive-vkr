@@ -1,0 +1,1588 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_constellations_v1",
+  "candidate_id": "candidate_03_rich",
+  "candidate_label": "Candidate 3 - Rich Celestial Atlas",
+  "seed": 271829,
+  "longitude_convention": "0 = review front (-Y), +90 = right (+X), +/-180 = back (+Y); equirectangular u = 0.5 + lon/360",
+  "latitude_convention": "degrees; +90 = north (+Z); v = 0.5 + lat/180",
+  "notes": "Working shape labels are review-only notes, not approved names, lore or written script. No text is baked into the asset textures.",
+  "group_count": 13,
+  "constellation_star_count": 79,
+  "connection_count": 70,
+  "isolated_star_count": 60,
+  "annotation_count": 11,
+  "group_centres": [
+    {
+      "id": "group_01",
+      "lon": -38.321,
+      "lat": 34.77
+    },
+    {
+      "id": "group_02",
+      "lon": 1.112,
+      "lat": 15.605
+    },
+    {
+      "id": "group_03",
+      "lon": 37.95,
+      "lat": -11.702
+    },
+    {
+      "id": "group_04",
+      "lon": -16.338,
+      "lat": -38.536
+    },
+    {
+      "id": "group_05",
+      "lon": 41.526,
+      "lat": 30.096
+    },
+    {
+      "id": "group_06",
+      "lon": 125.145,
+      "lat": 31.137
+    },
+    {
+      "id": "group_07",
+      "lon": 159.306,
+      "lat": 14.656
+    },
+    {
+      "id": "group_08",
+      "lon": -165.416,
+      "lat": -36.155
+    },
+    {
+      "id": "group_09",
+      "lon": -137.305,
+      "lat": -54.743
+    },
+    {
+      "id": "group_10",
+      "lon": 80.909,
+      "lat": -38.038
+    },
+    {
+      "id": "group_11",
+      "lon": -82.35,
+      "lat": 69.826
+    },
+    {
+      "id": "group_12",
+      "lon": 131.985,
+      "lat": -47.894
+    },
+    {
+      "id": "group_13",
+      "lon": -95.001,
+      "lat": 12.021
+    }
+  ],
+  "minimum_group_centre_separation_deg": 26.766,
+  "front_group_count": 5,
+  "front_groups": [
+    "group_01",
+    "group_02",
+    "group_03",
+    "group_04",
+    "group_05"
+  ],
+  "groups": [
+    {
+      "id": "group_01",
+      "working_shape": "horned crown, open lower branches",
+      "hemisphere": "north",
+      "line_width_px": 3.8,
+      "stars": [
+        {
+          "id": "g01s0",
+          "lon": -47.856,
+          "lat": 34.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g01s1",
+          "lon": -43.238,
+          "lat": 39.0,
+          "size_px": 8.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g01s2",
+          "lon": -37.464,
+          "lat": 42.0,
+          "size_px": 11.0,
+          "tone": "ivory",
+          "ring": true
+        },
+        {
+          "id": "g01s3",
+          "lon": -31.691,
+          "lat": 39.0,
+          "size_px": 8.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g01s4",
+          "lon": -28.226,
+          "lat": 33.0,
+          "size_px": 6.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g01s5",
+          "lon": -34.0,
+          "lat": 27.0,
+          "size_px": 5.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g01s6",
+          "lon": -45.547,
+          "lat": 28.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "group_02",
+      "working_shape": "winged vessel, closed hull with one raised wing",
+      "hemisphere": "equatorial",
+      "line_width_px": 3.6,
+      "stars": [
+        {
+          "id": "g02s0",
+          "lon": -9.337,
+          "lat": 15.0,
+          "size_px": 5.5,
+          "tone": "gold"
+        },
+        {
+          "id": "g02s1",
+          "lon": -5.214,
+          "lat": 20.0,
+          "size_px": 7.5,
+          "tone": "ivory"
+        },
+        {
+          "id": "g02s2",
+          "lon": -0.061,
+          "lat": 24.0,
+          "size_px": 10.0,
+          "tone": "ivory",
+          "ring": true
+        },
+        {
+          "id": "g02s3",
+          "lon": 5.092,
+          "lat": 21.0,
+          "size_px": 8.5,
+          "tone": "gold"
+        },
+        {
+          "id": "g02s4",
+          "lon": 12.306,
+          "lat": 16.0,
+          "size_px": 5.5,
+          "tone": "ivory"
+        },
+        {
+          "id": "g02s5",
+          "lon": 8.184,
+          "lat": 10.0,
+          "size_px": 7.5,
+          "tone": "gold"
+        },
+        {
+          "id": "g02s6",
+          "lon": 2.0,
+          "lat": 7.0,
+          "size_px": 8.5,
+          "tone": "ivory"
+        },
+        {
+          "id": "g02s7",
+          "lon": -4.184,
+          "lat": 11.0,
+          "size_px": 6.5,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "group_03",
+      "working_shape": "winged vessel, one long sweep and a hull branch",
+      "hemisphere": "south",
+      "line_width_px": 3.7,
+      "stars": [
+        {
+          "id": "g03s0",
+          "lon": 27.846,
+          "lat": -8.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g03s1",
+          "lon": 31.907,
+          "lat": -4.0,
+          "size_px": 8.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g03s2",
+          "lon": 38.0,
+          "lat": -6.0,
+          "size_px": 11.0,
+          "tone": "ivory",
+          "ring": true
+        },
+        {
+          "id": "g03s3",
+          "lon": 44.093,
+          "lat": -9.0,
+          "size_px": 7.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g03s4",
+          "lon": 48.154,
+          "lat": -14.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g03s5",
+          "lon": 44.093,
+          "lat": -19.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g03s6",
+          "lon": 38.0,
+          "lat": -18.0,
+          "size_px": 7.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g03s7",
+          "lon": 31.907,
+          "lat": -15.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "group_04",
+      "working_shape": "hollow lyre, unequal arms and a hanging base star",
+      "hemisphere": "south",
+      "line_width_px": 3.5,
+      "stars": [
+        {
+          "id": "g04s0",
+          "lon": -27.749,
+          "lat": -33.0,
+          "size_px": 5.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g04s1",
+          "lon": -23.832,
+          "lat": -41.0,
+          "size_px": 7.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g04s2",
+          "lon": -16.0,
+          "lat": -44.0,
+          "size_px": 10.0,
+          "tone": "ivory",
+          "ring": true
+        },
+        {
+          "id": "g04s3",
+          "lon": -8.168,
+          "lat": -40.0,
+          "size_px": 7.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g04s4",
+          "lon": -5.557,
+          "lat": -32.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g04s5",
+          "lon": -19.916,
+          "lat": -28.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g04s6",
+          "lon": -12.084,
+          "lat": -50.0,
+          "size_px": 4.0,
+          "tone": "gold"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "group_05",
+      "working_shape": "northern circlet, closed seven-star ring",
+      "hemisphere": "north",
+      "line_width_px": 3.2,
+      "stars": [
+        {
+          "id": "g05s0",
+          "lon": 35.205,
+          "lat": 31.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g05s1",
+          "lon": 37.47,
+          "lat": 35.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g05s2",
+          "lon": 43.133,
+          "lat": 36.0,
+          "size_px": 7.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g05s3",
+          "lon": 48.795,
+          "lat": 32.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g05s4",
+          "lon": 47.663,
+          "lat": 26.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g05s5",
+          "lon": 42.0,
+          "lat": 24.0,
+          "size_px": 5.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g05s6",
+          "lon": 36.337,
+          "lat": 26.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "group_06",
+      "working_shape": "sundered sail, open crescent",
+      "hemisphere": "north",
+      "line_width_px": 3.2,
+      "stars": [
+        {
+          "id": "g06s0",
+          "lon": 115.762,
+          "lat": 28.0,
+          "size_px": 5.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g06s1",
+          "lon": 120.381,
+          "lat": 36.0,
+          "size_px": 6.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g06s2",
+          "lon": 127.309,
+          "lat": 39.0,
+          "size_px": 9.0,
+          "tone": "ivory",
+          "ring": true
+        },
+        {
+          "id": "g06s3",
+          "lon": 133.083,
+          "lat": 34.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g06s4",
+          "lon": 130.774,
+          "lat": 26.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g06s5",
+          "lon": 123.845,
+          "lat": 23.0,
+          "size_px": 4.0,
+          "tone": "gold"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "group_07",
+      "working_shape": "watcher's key, shaft with two teeth",
+      "hemisphere": "equatorial",
+      "line_width_px": 3.3,
+      "stars": [
+        {
+          "id": "g07s0",
+          "lon": 149.694,
+          "lat": 17.0,
+          "size_px": 5.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g07s1",
+          "lon": 153.816,
+          "lat": 19.0,
+          "size_px": 6.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g07s2",
+          "lon": 160.0,
+          "lat": 18.0,
+          "size_px": 9.0,
+          "tone": "ivory",
+          "ring": true
+        },
+        {
+          "id": "g07s3",
+          "lon": 166.184,
+          "lat": 16.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g07s4",
+          "lon": 168.245,
+          "lat": 11.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g07s5",
+          "lon": 162.061,
+          "lat": 10.0,
+          "size_px": 4.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g07s6",
+          "lon": 154.847,
+          "lat": 11.0,
+          "size_px": 4.0,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "id": "group_08",
+      "working_shape": "drowned bell, open rim with clapper",
+      "hemisphere": "south",
+      "line_width_px": 3.2,
+      "stars": [
+        {
+          "id": "g08s0",
+          "lon": -174.652,
+          "lat": -30.0,
+          "size_px": 5.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g08s1",
+          "lon": -170.944,
+          "lat": -36.0,
+          "size_px": 7.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g08s2",
+          "lon": -166.0,
+          "lat": -40.0,
+          "size_px": 9.0,
+          "tone": "ivory",
+          "ring": true
+        },
+        {
+          "id": "g08s3",
+          "lon": -159.82,
+          "lat": -35.0,
+          "size_px": 6.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g08s4",
+          "lon": -157.348,
+          "lat": -30.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g08s5",
+          "lon": -163.528,
+          "lat": -45.0,
+          "size_px": 4.0,
+          "tone": "gold"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "group_09",
+      "working_shape": "quiet anchor, crossbar and hooked base",
+      "hemisphere": "south",
+      "line_width_px": 3.0,
+      "stars": [
+        {
+          "id": "g09s0",
+          "lon": -147.994,
+          "lat": -48.0,
+          "size_px": 4.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g09s1",
+          "lon": -141.497,
+          "lat": -52.0,
+          "size_px": 6.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g09s2",
+          "lon": -133.376,
+          "lat": -55.0,
+          "size_px": 8.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g09s3",
+          "lon": -125.254,
+          "lat": -50.0,
+          "size_px": 5.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g09s4",
+          "lon": -133.376,
+          "lat": -62.0,
+          "size_px": 4.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g09s5",
+          "lon": -141.497,
+          "lat": -60.0,
+          "size_px": 3.0,
+          "tone": "gold"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "id": "group_10",
+      "working_shape": "ember seed, tiny three-star sprout",
+      "hemisphere": "south",
+      "line_width_px": 2.8,
+      "stars": [
+        {
+          "id": "g10s0",
+          "lon": 77.462,
+          "lat": -40.0,
+          "size_px": 3.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g10s1",
+          "lon": 82.538,
+          "lat": -37.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g10s2",
+          "lon": 78.731,
+          "lat": -34.0,
+          "size_px": 4.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g10s3",
+          "lon": 85.076,
+          "lat": -41.0,
+          "size_px": 3.0,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "group_11",
+      "working_shape": "north spire, four-star zigzag",
+      "hemisphere": "north",
+      "line_width_px": 2.8,
+      "stars": [
+        {
+          "id": "g11s0",
+          "lon": -88.008,
+          "lat": 64.0,
+          "size_px": 3.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g11s1",
+          "lon": -80.0,
+          "lat": 68.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g11s2",
+          "lon": -74.661,
+          "lat": 72.0,
+          "size_px": 4.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g11s3",
+          "lon": -85.339,
+          "lat": 75.0,
+          "size_px": 3.0,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "group_12",
+      "working_shape": "little sickle, shallow three-star curve",
+      "hemisphere": "south",
+      "line_width_px": 2.9,
+      "stars": [
+        {
+          "id": "g12s0",
+          "lon": 124.528,
+          "lat": -46.0,
+          "size_px": 3.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g12s1",
+          "lon": 129.011,
+          "lat": -49.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g12s2",
+          "lon": 134.989,
+          "lat": -50.0,
+          "size_px": 4.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g12s3",
+          "lon": 139.472,
+          "lat": -46.0,
+          "size_px": 3.0,
+          "tone": "gold"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "group_13",
+      "working_shape": "pilgrim's step, small ascending fork",
+      "hemisphere": "north",
+      "line_width_px": 2.9,
+      "stars": [
+        {
+          "id": "g13s0",
+          "lon": -100.112,
+          "lat": 9.0,
+          "size_px": 3.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g13s1",
+          "lon": -97.045,
+          "lat": 13.0,
+          "size_px": 5.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g13s2",
+          "lon": -92.955,
+          "lat": 12.0,
+          "size_px": 4.0,
+          "tone": "ivory"
+        },
+        {
+          "id": "g13s3",
+          "lon": -89.888,
+          "lat": 10.0,
+          "size_px": 3.0,
+          "tone": "gold"
+        },
+        {
+          "id": "g13s4",
+          "lon": -95.0,
+          "lat": 16.0,
+          "size_px": 3.0,
+          "tone": "ivory"
+        }
+      ],
+      "connections": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  ],
+  "isolated_stars": [
+    {
+      "id": "iso_01",
+      "lon": 167.073,
+      "lat": -33.796,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_02",
+      "lon": 57.879,
+      "lat": -2.804,
+      "size_px": 3,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_03",
+      "lon": 168.533,
+      "lat": -69.783,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_04",
+      "lon": -138.491,
+      "lat": 30.97,
+      "size_px": 5,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_05",
+      "lon": -77.533,
+      "lat": -32.546,
+      "size_px": 3,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_06",
+      "lon": -37.986,
+      "lat": 32.969,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_07",
+      "lon": 103.303,
+      "lat": 68.251,
+      "size_px": 7,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_08",
+      "lon": 150.596,
+      "lat": -31.761,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_09",
+      "lon": 85.588,
+      "lat": -4.419,
+      "size_px": 5,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_10",
+      "lon": -20.265,
+      "lat": 17.326,
+      "size_px": 7,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_11",
+      "lon": -117.339,
+      "lat": -44.346,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_12",
+      "lon": -101.032,
+      "lat": -42.024,
+      "size_px": 3,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_13",
+      "lon": -95.748,
+      "lat": -51.497,
+      "size_px": 7,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_14",
+      "lon": -148.923,
+      "lat": 18.014,
+      "size_px": 3,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_15",
+      "lon": 51.622,
+      "lat": -25.135,
+      "size_px": 4,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_16",
+      "lon": 109.179,
+      "lat": 29.947,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_17",
+      "lon": -169.908,
+      "lat": 43.865,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_18",
+      "lon": -136.727,
+      "lat": 70.038,
+      "size_px": 7,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_19",
+      "lon": -167.519,
+      "lat": 6.311,
+      "size_px": 7,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_20",
+      "lon": -156.062,
+      "lat": -15.997,
+      "size_px": 6,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_21",
+      "lon": -58.359,
+      "lat": 13.026,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_22",
+      "lon": -59.154,
+      "lat": -21.959,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_23",
+      "lon": -126.108,
+      "lat": -67.623,
+      "size_px": 3,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_24",
+      "lon": -79.172,
+      "lat": -48.056,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_25",
+      "lon": -116.083,
+      "lat": -49.08,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_26",
+      "lon": -110.98,
+      "lat": -8.529,
+      "size_px": 4,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_27",
+      "lon": -109.34,
+      "lat": 21.106,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_28",
+      "lon": 173.978,
+      "lat": 0.851,
+      "size_px": 3,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_29",
+      "lon": -120.128,
+      "lat": 6.592,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_30",
+      "lon": 24.0,
+      "lat": 0.374,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_31",
+      "lon": 23.117,
+      "lat": -45.965,
+      "size_px": 5,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_32",
+      "lon": 3.313,
+      "lat": 57.234,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_33",
+      "lon": 6.696,
+      "lat": -70.917,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_34",
+      "lon": -118.026,
+      "lat": -5.134,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_35",
+      "lon": -97.301,
+      "lat": -45.676,
+      "size_px": 3,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_36",
+      "lon": 126.597,
+      "lat": 58.566,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_37",
+      "lon": -174.019,
+      "lat": -76.022,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_38",
+      "lon": -50.865,
+      "lat": 59.433,
+      "size_px": 3,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_39",
+      "lon": -24.381,
+      "lat": -62.494,
+      "size_px": 3,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_40",
+      "lon": -11.878,
+      "lat": 39.211,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_41",
+      "lon": -108.458,
+      "lat": -38.988,
+      "size_px": 3,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_42",
+      "lon": 142.888,
+      "lat": 14.73,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_43",
+      "lon": 171.82,
+      "lat": -3.903,
+      "size_px": 7,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_44",
+      "lon": -151.922,
+      "lat": -63.551,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_45",
+      "lon": 149.087,
+      "lat": -22.396,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_46",
+      "lon": -109.596,
+      "lat": 31.193,
+      "size_px": 5,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_47",
+      "lon": -94.075,
+      "lat": 45.936,
+      "size_px": 5,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_48",
+      "lon": 151.062,
+      "lat": 64.947,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_49",
+      "lon": -57.068,
+      "lat": -13.701,
+      "size_px": 4,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_50",
+      "lon": -5.89,
+      "lat": 0.064,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_51",
+      "lon": 146.591,
+      "lat": 3.02,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_52",
+      "lon": 132.623,
+      "lat": 63.421,
+      "size_px": 5,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_53",
+      "lon": -49.446,
+      "lat": 63.068,
+      "size_px": 4,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_54",
+      "lon": 102.986,
+      "lat": 17.968,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_55",
+      "lon": -125.179,
+      "lat": 64.563,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_56",
+      "lon": -128.855,
+      "lat": 57.049,
+      "size_px": 4,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_57",
+      "lon": -1.997,
+      "lat": -61.843,
+      "size_px": 4,
+      "tone": "gold"
+    },
+    {
+      "id": "iso_58",
+      "lon": -13.959,
+      "lat": -76.253,
+      "size_px": 3,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_59",
+      "lon": 76.017,
+      "lat": -68.137,
+      "size_px": 6,
+      "tone": "ivory"
+    },
+    {
+      "id": "iso_60",
+      "lon": -173.191,
+      "lat": -67.455,
+      "size_px": 4,
+      "tone": "ivory"
+    }
+  ],
+  "annotations": [
+    {
+      "type": "halo",
+      "lon": -45.0,
+      "lat": 51.0,
+      "radius_deg": 2.6,
+      "opacity": 0.5
+    },
+    {
+      "type": "halo",
+      "lon": -16.0,
+      "lat": -44.0,
+      "radius_deg": 2.4,
+      "opacity": 0.5
+    },
+    {
+      "type": "halo",
+      "lon": 114.0,
+      "lat": 47.0,
+      "radius_deg": 2.6,
+      "opacity": 0.45
+    },
+    {
+      "type": "halo",
+      "lon": -150.0,
+      "lat": 50.0,
+      "radius_deg": 2.8,
+      "opacity": 0.45
+    },
+    {
+      "type": "dotted_arc",
+      "lon": -65.0,
+      "lat": 60.0,
+      "radius_deg": 6.0,
+      "start_deg": 200.0,
+      "end_deg": 260.0,
+      "dots": 7,
+      "opacity": 0.45
+    },
+    {
+      "type": "dotted_arc",
+      "lon": 70.0,
+      "lat": -55.0,
+      "radius_deg": 5.0,
+      "start_deg": 20.0,
+      "end_deg": 80.0,
+      "dots": 6,
+      "opacity": 0.4
+    },
+    {
+      "type": "dotted_arc",
+      "lon": 140.0,
+      "lat": -25.0,
+      "radius_deg": 5.5,
+      "start_deg": 240.0,
+      "end_deg": 300.0,
+      "dots": 6,
+      "opacity": 0.4
+    },
+    {
+      "type": "dotted_arc",
+      "lon": -120.0,
+      "lat": -25.0,
+      "radius_deg": 5.0,
+      "start_deg": 120.0,
+      "end_deg": 175.0,
+      "dots": 6,
+      "opacity": 0.4
+    },
+    {
+      "type": "graduated_arc",
+      "lon": 18.0,
+      "lat": 60.0,
+      "radius_deg": 5.0,
+      "start_deg": 180.0,
+      "end_deg": 230.0,
+      "ticks": 4,
+      "opacity": 0.45
+    },
+    {
+      "type": "graduated_arc",
+      "lon": -45.0,
+      "lat": -65.0,
+      "radius_deg": 5.0,
+      "start_deg": 300.0,
+      "end_deg": 350.0,
+      "ticks": 4,
+      "opacity": 0.45
+    },
+    {
+      "type": "graduated_arc",
+      "lon": 85.0,
+      "lat": 5.0,
+      "radius_deg": 4.5,
+      "start_deg": 210.0,
+      "end_deg": 260.0,
+      "ticks": 3,
+      "opacity": 0.4
+    }
+  ],
+  "review_notes": [
+    "Adds four small satellite figures to the balanced composition rather than enlarging the primary groups.",
+    "Secondary markings increase to four halos, four dotted arcs and three graduated arcs while negative space is retained."
+  ]
+}

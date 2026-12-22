@@ -1,0 +1,44 @@
+{
+  "id": "apothecary_cabinet_v1",
+  "status": "visual_prototype",
+  "runtime_file": "staging/containers/shared/apothecary_cabinet/apothecary_cabinet.glb",
+  "source_file": "assets/source/containers/apothecary_cabinet/apothecary_cabinet.blend",
+  "source": {
+    "kind": "assistant_authored_procedural_geometry",
+    "tool": "Blender 5.2.3 LTS",
+    "scripts": [
+      "tools/art/build_apothecary_cabinet.py",
+      "tools/art/finalize_apothecary_cabinet.py"
+    ],
+    "paid_generation": false
+  },
+  "rights": {
+    "geometry": "New geometry authored for this project; no imported third-party model.",
+    "texture": "Existing Poly Haven Dark Wood base color, CC0 per project CREDITS.md",
+    "texture_source_url": "https://polyhaven.com/a/dark_wood"
+  },
+  "dimensions_m": {
+    "width": 2.467,
+    "depth": 0.729,
+    "height": 2.923
+  },
+  "pivot": "ground level, horizontal center",
+  "runtime_triangles": 17092,
+  "runtime_meshes": 1,
+  "runtime_material_surfaces": 5,
+  "collision_role": "static furniture; simplified collision pending",
+  "geometry_checks_passed": true,
+  "glb_structure_checks_passed": true,
+  "blender_visual_review_passed": true,
+  "engine_review_passed": false,
+  "technical_checks_passed": false,
+  "pending": [
+    "Godot scale and material review",
+    "player reach",
+    "simple collision",
+    "sorting anchors",
+    "runtime performance",
+    "user art approval"
+  ],
+  "crown_backing": "CrownWoodBacking included in runtime GLB"
+}

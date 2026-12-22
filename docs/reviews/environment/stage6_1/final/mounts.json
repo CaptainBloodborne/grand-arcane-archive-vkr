@@ -1,0 +1,561 @@
+{
+  "before_sha256": "43cc3b2e95823d5f386bd97afaaf1bc2d45013766c0186be80ee954e4fc118b4",
+  "after_sha256": "47117703442c27e76bacab9a9f6921e4e360c80e52339a36b67390936c98dea3",
+  "changed": [
+    "MN5 | Element | Arcane claw setting",
+    "MN5 | Element | Arcane mount arm",
+    "MN5 | Element | Arcane mount shoe",
+    "MN5 | Element | Fire claw setting",
+    "MN5 | Element | Fire mount arm",
+    "MN5 | Element | Fire mount shoe",
+    "MN5 | Element | Frost claw setting",
+    "MN5 | Element | Frost mount arm",
+    "MN5 | Element | Frost mount shoe",
+    "MN5 | Element | Nature claw setting",
+    "MN5 | Element | Nature mount arm",
+    "MN5 | Element | Nature mount shoe",
+    "MN5R | Element | Arcane containment shell",
+    "MN5R | Element | Arcane elemental core",
+    "MN5R | Element | Fire containment shell",
+    "MN5R | Element | Fire elemental core",
+    "MN5R | Element | Frost containment shell",
+    "MN5R | Element | Frost elemental core",
+    "MN5R | Element | Nature containment shell",
+    "MN5R | Element | Nature elemental core"
+  ],
+  "shared_meshes": [
+    "MN6.1 | Shared mount_shoe",
+    "MN6.1 | Shared mount_arm",
+    "MN6.1 | Shared claw_setting"
+  ],
+  "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+  ],
+  "dimensions_mm": {
+    "plate": [
+      80,
+      116,
+      14
+    ],
+    "arm": 42,
+    "taper_diameters": [
+      52,
+      32
+    ],
+    "collar_major": 210,
+    "collar_section": 24,
+    "claws": 4,
+    "claw_diameters": [
+      18,
+      9
+    ],
+    "shell": 380
+  },
+  "after": {
+    "Fire": {
+      "contacts": [
+        {
+          "pair": [
+            "MN5 | Ring | Prime band",
+            "MN5 | Element | Fire mount shoe"
+          ],
+          "triangle_pairs": 44,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.0009999945759773254,
+          "witness": [
+            [
+              -1.229398250579834,
+              4.73712682723999,
+              0.04280019551515579
+            ],
+            [
+              -1.229398250579834,
+              4.73712682723999,
+              0.04180020093917847
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Fire mount shoe",
+            "MN5 | Element | Fire mount arm"
+          ],
+          "triangle_pairs": 78,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.0008168562198989093,
+          "witness": [
+            [
+              -1.2452291250228882,
+              4.670973300933838,
+              0.06980017572641373
+            ],
+            [
+              -1.2456685304641724,
+              4.67032527923584,
+              0.07003308087587357
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Fire mount arm",
+            "MN5 | Element | Fire claw setting"
+          ],
+          "triangle_pairs": 48,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.004999972879886627,
+          "witness": [
+            [
+              -1.2318063974380493,
+              4.679841041564941,
+              0.10800016671419144
+            ],
+            [
+              -1.2318063974380493,
+              4.679841041564941,
+              0.10300019383430481
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Fire claw setting",
+            "MN5R | Element | Fire containment shell"
+          ],
+          "triangle_pairs": 82,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.0003370226768311113,
+          "witness": [
+            [
+              -1.1402759552001953,
+              4.856457233428955,
+              0.2649903893470764
+            ],
+            [
+              -1.140127182006836,
+              4.856746196746826,
+              0.26490122079849243
+            ]
+          ]
+        }
+      ],
+      "non_chain_crossings": [],
+      "core_clearance_lower_m": 0.040143607736353615,
+      "joint_triangle_pairs_blender": {
+        "band:plate": 44,
+        "plate:boss": 50,
+        "plate:stud0": 24,
+        "plate:stud1": 24,
+        "boss:cuff": 66,
+        "cuff:taper": 54,
+        "taper:hub": 48,
+        "collar:spoke0": 34,
+        "collar:claw0": 28,
+        "collar:spoke1": 34,
+        "collar:claw1": 26,
+        "collar:spoke2": 34,
+        "collar:claw2": 28,
+        "collar:spoke3": 34,
+        "collar:claw3": 26,
+        "hub:spoke0": 40,
+        "hub:spoke1": 38,
+        "hub:spoke2": 38,
+        "hub:spoke3": 40,
+        "claw0:glass": 20,
+        "claw1:glass": 22,
+        "claw2:glass": 20,
+        "claw3:glass": 22
+      },
+      "center_y_up_m": [
+        -1.2246339321136475,
+        4.694143295288086,
+        0.3140001595020294
+      ],
+      "diameter_m": 0.38000037174996826,
+      "shell_to_structure_lower_m": 0.08224885711283936
+    },
+    "Frost": {
+      "contacts": [
+        {
+          "pair": [
+            "MN5 | Ring | Prime band",
+            "MN5 | Element | Frost mount shoe"
+          ],
+          "triangle_pairs": 43,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.0009999945759773254,
+          "witness": [
+            [
+              1.229398250579834,
+              3.422873020172119,
+              -0.04280019551515579
+            ],
+            [
+              1.229398250579834,
+              3.422873020172119,
+              -0.04180020093917847
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Frost mount shoe",
+            "MN5 | Element | Frost mount arm"
+          ],
+          "triangle_pairs": 78,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.0008170991204679012,
+          "witness": [
+            [
+              1.2478032112121582,
+              3.445261001586914,
+              -0.06980019062757492
+            ],
+            [
+              1.248315691947937,
+              3.444668769836426,
+              -0.07003316283226013
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Frost mount arm",
+            "MN5 | Element | Frost claw setting"
+          ],
+          "triangle_pairs": 50,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.004999972879886627,
+          "witness": [
+            [
+              1.2158335447311401,
+              3.4792189598083496,
+              -0.10800016671419144
+            ],
+            [
+              1.2158335447311401,
+              3.4792189598083496,
+              -0.10300019383430481
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Frost claw setting",
+            "MN5R | Element | Frost containment shell"
+          ],
+          "triangle_pairs": 80,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.00033756831544451416,
+          "witness": [
+            [
+              1.3089914321899414,
+              3.6281700134277344,
+              -0.26499029994010925
+            ],
+            [
+              1.3091404438018799,
+              3.6284594535827637,
+              -0.2649010121822357
+            ]
+          ]
+        }
+      ],
+      "non_chain_crossings": [],
+      "core_clearance_lower_m": 0.03623641799166036,
+      "joint_triangle_pairs_blender": {
+        "band:plate": 44,
+        "plate:boss": 50,
+        "plate:stud0": 24,
+        "plate:stud1": 24,
+        "boss:cuff": 66,
+        "cuff:taper": 54,
+        "taper:hub": 50,
+        "collar:spoke0": 34,
+        "collar:claw0": 27,
+        "collar:spoke1": 34,
+        "collar:claw1": 26,
+        "collar:spoke2": 34,
+        "collar:claw2": 27,
+        "collar:spoke3": 34,
+        "collar:claw3": 27,
+        "hub:spoke0": 40,
+        "hub:spoke1": 38,
+        "hub:spoke2": 38,
+        "hub:spoke3": 40,
+        "claw0:glass": 20,
+        "claw1:glass": 24,
+        "claw2:glass": 20,
+        "claw3:glass": 24
+      },
+      "center_y_up_m": [
+        1.2246334552764893,
+        3.4658563137054443,
+        -0.3140001595020294
+      ],
+      "diameter_m": 0.38000030220719294,
+      "shell_to_structure_lower_m": 0.08224895148887179
+    },
+    "Nature": {
+      "contacts": [
+        {
+          "pair": [
+            "MN5 | Ring | Prime band",
+            "MN5 | Element | Nature mount shoe"
+          ],
+          "triangle_pairs": 43,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.00025560942594893277,
+          "witness": [
+            [
+              -0.6970000267028809,
+              2.872760772705078,
+              -0.04280036315321922
+            ],
+            [
+              -0.6967841386795044,
+              2.872623920440674,
+              -0.042800359427928925
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Nature mount shoe",
+            "MN5 | Element | Nature mount arm"
+          ],
+          "triangle_pairs": 78,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.0008171446388587356,
+          "witness": [
+            [
+              -0.7501581907272339,
+              2.896756887435913,
+              -0.06980033963918686
+            ],
+            [
+              -0.7506603598594666,
+              2.896155834197998,
+              -0.07003333419561386
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Nature mount arm",
+            "MN5 | Element | Nature claw setting"
+          ],
+          "triangle_pairs": 48,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.004999987781047821,
+          "witness": [
+            [
+              -0.7488293647766113,
+              2.9277162551879883,
+              -0.10800033062696457
+            ],
+            [
+              -0.7488293647766113,
+              2.9277162551879883,
+              -0.10300034284591675
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Nature claw setting",
+            "MN5R | Element | Nature containment shell"
+          ],
+          "triangle_pairs": 74,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.000325741566484794,
+          "witness": [
+            [
+              -0.6333887577056885,
+              3.076000213623047,
+              -0.2649904489517212
+            ],
+            [
+              -0.633213222026825,
+              3.0762617588043213,
+              -0.26490744948387146
+            ]
+          ]
+        }
+      ],
+      "non_chain_crossings": [],
+      "core_clearance_lower_m": 0.02954302607569892,
+      "joint_triangle_pairs_blender": {
+        "band:plate": 44,
+        "plate:boss": 50,
+        "plate:stud0": 24,
+        "plate:stud1": 24,
+        "boss:cuff": 66,
+        "cuff:taper": 54,
+        "taper:hub": 50,
+        "collar:spoke0": 34,
+        "collar:claw0": 27,
+        "collar:spoke1": 34,
+        "collar:claw1": 27,
+        "collar:spoke2": 34,
+        "collar:claw2": 27,
+        "collar:spoke3": 34,
+        "collar:claw3": 26,
+        "hub:spoke0": 40,
+        "hub:spoke1": 38,
+        "hub:spoke2": 38,
+        "hub:spoke3": 40,
+        "claw0:glass": 22,
+        "claw1:glass": 18,
+        "claw2:glass": 22,
+        "claw3:glass": 18
+      },
+      "center_y_up_m": [
+        -0.7335593700408936,
+        2.922938585281372,
+        -0.31400030851364136
+      ],
+      "diameter_m": 0.38000029975634597,
+      "shell_to_structure_lower_m": 0.08224677714476097
+    },
+    "Arcane": {
+      "contacts": [
+        {
+          "pair": [
+            "MN5 | Ring | Prime band",
+            "MN5 | Element | Arcane mount shoe"
+          ],
+          "triangle_pairs": 44,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.00025560942594893277,
+          "witness": [
+            [
+              0.6970000267028809,
+              5.287239074707031,
+              0.04280036315321922
+            ],
+            [
+              0.6967841386795044,
+              5.2873759269714355,
+              0.04280037060379982
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Arcane mount shoe",
+            "MN5 | Element | Arcane mount arm"
+          ],
+          "triangle_pairs": 78,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.000816983578260988,
+          "witness": [
+            [
+              0.7267832159996033,
+              5.267312049865723,
+              0.06980034708976746
+            ],
+            [
+              0.7265138030052185,
+              5.268047332763672,
+              0.0700332373380661
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Arcane mount arm",
+            "MN5 | Element | Arcane claw setting"
+          ],
+          "triangle_pairs": 49,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.004999987781047821,
+          "witness": [
+            [
+              0.7249922752380371,
+              5.223548412322998,
+              0.10800033062696457
+            ],
+            [
+              0.7249922752380371,
+              5.223548412322998,
+              0.10300034284591675
+            ]
+          ]
+        },
+        {
+          "pair": [
+            "MN5 | Element | Arcane claw setting",
+            "MN5R | Element | Arcane containment shell"
+          ],
+          "triangle_pairs": 74,
+          "gap_lower_m": 0,
+          "gap_upper_m": 0,
+          "nearest_vertex_face_m": 0.0003254309995099902,
+          "witness": [
+            [
+              0.6333887577056885,
+              5.0839996337890625,
+              0.2649904489517212
+            ],
+            [
+              0.6332134008407593,
+              5.083738327026367,
+              0.2649075388908386
+            ]
+          ]
+        }
+      ],
+      "non_chain_crossings": [],
+      "core_clearance_lower_m": 0.03814568632387416,
+      "joint_triangle_pairs_blender": {
+        "band:plate": 44,
+        "plate:boss": 50,
+        "plate:stud0": 24,
+        "plate:stud1": 24,
+        "boss:cuff": 66,
+        "cuff:taper": 54,
+        "taper:hub": 49,
+        "collar:spoke0": 34,
+        "collar:claw0": 27,
+        "collar:spoke1": 34,
+        "collar:claw1": 27,
+        "collar:spoke2": 34,
+        "collar:claw2": 28,
+        "collar:spoke3": 34,
+        "collar:claw3": 26,
+        "hub:spoke0": 40,
+        "hub:spoke1": 38,
+        "hub:spoke2": 38,
+        "hub:spoke3": 40,
+        "claw0:glass": 20,
+        "claw1:glass": 18,
+        "claw2:glass": 20,
+        "claw3:glass": 18
+      },
+      "center_y_up_m": [
+        0.7335593700408936,
+        5.237061500549316,
+        0.31400030851364136
+      ],
+      "diameter_m": 0.38000036807369847,
+      "shell_to_structure_lower_m": 0.08224671318376234
+    }
+  }
+}

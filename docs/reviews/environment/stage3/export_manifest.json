@@ -1,0 +1,2176 @@
+{
+  "stage": "3.1",
+  "generated": "2026-12-13",
+  "source": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+    "bytes": 1849935,
+    "sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343",
+    "hash_verified_before_and_after": true,
+    "saved": false
+  },
+  "approved_scope": {
+    "lower_assembly": "Stage 1.2 foundation + pedestal, 37 meshes",
+    "globe": "Stage 2 Pass 2 Variant C, 4 meshes",
+    "globe_parent": "GlobePivot re-rooted at world (0, 0, 4.080) m; temporary armillary parent excluded"
+  },
+  "excluded_context": [
+    "Armillary | origin and all temporary armillary meshes",
+    "Mosaic | origin and all temporary compass mosaic meshes",
+    "Human | origin and reference human",
+    "Review | cameras, lights, floor and cyclorama",
+    "Board | material board meshes and text",
+    "SRC | Compass medallion"
+  ],
+  "export": {
+    "path": "staging/environment/nexus/stage3/meridian_nexus_stage3.glb",
+    "bytes": 4906964,
+    "sha256": "d71f819891f8cd5f89be68742ee30a083a8ac0f18a1b05f1477de10617e1f7a0",
+    "format": "GLB 2.0",
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "settings": {
+      "use_selection": true,
+      "use_active_scene": true,
+      "export_yup": true,
+      "export_apply": true,
+      "export_texcoords": true,
+      "export_normals": true,
+      "export_tangents": true,
+      "export_materials": "EXPORT",
+      "export_image_format": "NONE",
+      "export_animations": false,
+      "export_cameras": false,
+      "export_lights": false
+    },
+    "scene_count": 1,
+    "scene_name": "Meridian Nexus | Stage 3",
+    "node_count": 44,
+    "mesh_count": 41,
+    "primitive_count": 43,
+    "material_count": 7,
+    "triangle_count": 90816,
+    "image_count": 0,
+    "texture_count": 0,
+    "animation_count": 0,
+    "scenes": [
+      {
+        "name": "Meridian Nexus | Stage 3",
+        "nodes": [
+          4,
+          9,
+          43
+        ]
+      }
+    ]
+  },
+  "textures": [
+    {
+      "name": "globe_basecolor.png",
+      "source": "assets/source/architecture/meridian_nexus/textures/stage2_refinement_pass2/variant_c_maximum/globe_basecolor.png",
+      "source_bytes": 898050,
+      "source_sha256": "d9504b223641c43e31ac2db8464fa9b982a02e591a56246483ce7edafe4e1dcc",
+      "runtime_copy": "assets/production/architecture/meridian_nexus/textures/globe_basecolor.png",
+      "runtime_bytes": 898050,
+      "runtime_sha256": "d9504b223641c43e31ac2db8464fa9b982a02e591a56246483ce7edafe4e1dcc"
+    },
+    {
+      "name": "globe_emission_mask.png",
+      "source": "assets/source/architecture/meridian_nexus/textures/stage2_refinement_pass2/variant_c_maximum/globe_emission_mask.png",
+      "source_bytes": 401719,
+      "source_sha256": "56ac10ae8c36c70a55cea708fe8800871fb44975db06e7cd1e9a6c3a6999522f",
+      "runtime_copy": "assets/production/architecture/meridian_nexus/textures/globe_emission_mask.png",
+      "runtime_bytes": 401719,
+      "runtime_sha256": "56ac10ae8c36c70a55cea708fe8800871fb44975db06e7cd1e9a6c3a6999522f"
+    },
+    {
+      "name": "globe_metallic.png",
+      "source": "assets/source/architecture/meridian_nexus/textures/stage2_refinement_pass2/variant_c_maximum/globe_metallic.png",
+      "source_bytes": 46155,
+      "source_sha256": "b7fa57487e06a7a1c7f6d9cfd5f5788baea8d5d0c657d7c42b05ca6bec425b64",
+      "runtime_copy": "assets/production/architecture/meridian_nexus/textures/globe_metallic.png",
+      "runtime_bytes": 46155,
+      "runtime_sha256": "b7fa57487e06a7a1c7f6d9cfd5f5788baea8d5d0c657d7c42b05ca6bec425b64"
+    },
+    {
+      "name": "globe_normal.png",
+      "source": "assets/source/architecture/meridian_nexus/textures/stage2_refinement_pass2/variant_c_maximum/globe_normal.png",
+      "source_bytes": 294484,
+      "source_sha256": "dcf5411f800f47cd5683f09c797b57142c04f1fcb63d5ba2c4d0f933e30921d5",
+      "runtime_copy": "assets/production/architecture/meridian_nexus/textures/globe_normal.png",
+      "runtime_bytes": 294484,
+      "runtime_sha256": "dcf5411f800f47cd5683f09c797b57142c04f1fcb63d5ba2c4d0f933e30921d5"
+    },
+    {
+      "name": "globe_roughness.png",
+      "source": "assets/source/architecture/meridian_nexus/textures/stage2_refinement_pass2/variant_c_maximum/globe_roughness.png",
+      "source_bytes": 161925,
+      "source_sha256": "df13560ea54ad184c048e85d218352ff368dc319a68b28caee00c4b7ef9cc7c4",
+      "runtime_copy": "assets/production/architecture/meridian_nexus/textures/globe_roughness.png",
+      "runtime_bytes": 161925,
+      "runtime_sha256": "df13560ea54ad184c048e85d218352ff368dc319a68b28caee00c4b7ef9cc7c4"
+    }
+  ],
+  "objects": [
+    {
+      "name": "Foundation | Brass cornice band",
+      "data_name": "Foundation | Brass cornice band",
+      "parent": "Foundation | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.715664,
+          -1.715664,
+          0.66
+        ],
+        "max": [
+          1.715664,
+          1.715664,
+          0.672
+        ],
+        "size": [
+          3.431327,
+          3.431327,
+          0.012
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.666
+        ]
+      },
+      "vertices": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Foundation | Brass lower band",
+      "data_name": "Foundation | Brass lower band",
+      "parent": "Foundation | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.723664,
+          -1.723664,
+          0.172
+        ],
+        "max": [
+          1.723664,
+          1.723664,
+          0.184
+        ],
+        "size": [
+          3.447327,
+          3.447327,
+          0.012
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.178
+        ]
+      },
+      "vertices": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Foundation | Octagonal plinth",
+      "data_name": "Foundation | Octagonal plinth",
+      "parent": "Foundation | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.750015,
+          -1.750015,
+          0.0
+        ],
+        "max": [
+          1.750015,
+          1.750015,
+          0.72
+        ],
+        "size": [
+          3.500031,
+          3.500031,
+          0.72
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.36
+        ]
+      },
+      "vertices": 1096,
+      "triangles": 2188,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Foundation | Top bronze keys",
+      "data_name": "Foundation | Top key",
+      "parent": "Foundation | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.571,
+          -1.571,
+          0.7125
+        ],
+        "max": [
+          1.571,
+          1.571,
+          0.7185
+        ],
+        "size": [
+          3.142,
+          3.142,
+          0.006
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.7155
+        ]
+      },
+      "vertices": 448,
+      "triangles": 864,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Globe | Celestial atlas body",
+      "data_name": "Globe | Celestial atlas body",
+      "parent": "GlobePivot",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.94,
+          -0.94,
+          3.14
+        ],
+        "max": [
+          0.94,
+          0.94,
+          5.02
+        ],
+        "size": [
+          1.88,
+          1.88,
+          1.88
+        ],
+        "center": [
+          0.0,
+          0.0,
+          4.08
+        ]
+      },
+      "vertices": 12642,
+      "triangles": 25280,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum"
+      ]
+    },
+    {
+      "name": "Globe | Equatorial band",
+      "data_name": "Globe | Equatorial band",
+      "parent": "GlobePivot",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.96,
+          -0.96,
+          4.055
+        ],
+        "max": [
+          0.96,
+          0.96,
+          4.105
+        ],
+        "size": [
+          1.919999,
+          1.919999,
+          0.05
+        ],
+        "center": [
+          0.0,
+          0.0,
+          4.08
+        ]
+      },
+      "vertices": 1536,
+      "triangles": 2784,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Globe | North polar fitting",
+      "data_name": "Globe | North polar fitting",
+      "parent": "GlobePivot",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.94
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.085,
+          -0.085,
+          5.0
+        ],
+        "max": [
+          0.085,
+          0.085,
+          5.04
+        ],
+        "size": [
+          0.17,
+          0.17,
+          0.04
+        ],
+        "center": [
+          0.0,
+          0.0,
+          5.02
+        ]
+      },
+      "vertices": 960,
+      "triangles": 1824,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Globe | South polar fitting",
+      "data_name": "Globe | South polar fitting",
+      "parent": "GlobePivot",
+      "location_blender": [
+        0.0,
+        0.0,
+        -0.94
+      ],
+      "rotation_euler_blender": [
+        3.141593,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.085,
+          -0.085,
+          3.12
+        ],
+        "max": [
+          0.085,
+          0.085,
+          3.16
+        ],
+        "size": [
+          0.17,
+          0.17,
+          0.04
+        ],
+        "center": [
+          0.0,
+          0.0,
+          3.14
+        ]
+      },
+      "vertices": 960,
+      "triangles": 1824,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass",
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Abacus",
+      "data_name": "Pedestal | Abacus",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.229327,
+          -1.229327,
+          2.452
+        ],
+        "max": [
+          1.229327,
+          1.229327,
+          2.554
+        ],
+        "size": [
+          2.458655,
+          2.458655,
+          0.102
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.503
+        ]
+      },
+      "vertices": 224,
+      "triangles": 444,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Abacus brass fillet",
+      "data_name": "Pedestal | Abacus brass fillet",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.234664,
+          -1.234664,
+          2.516
+        ],
+        "max": [
+          1.234664,
+          1.234664,
+          2.528
+        ],
+        "size": [
+          2.469327,
+          2.469327,
+          0.012
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.522
+        ]
+      },
+      "vertices": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Abacus bronze knops",
+      "data_name": "Pedestal | Abacus knop",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.247,
+          -1.247,
+          2.4705
+        ],
+        "max": [
+          1.247,
+          1.247,
+          2.5335
+        ],
+        "size": [
+          2.494,
+          2.494,
+          0.063
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.502
+        ]
+      },
+      "vertices": 912,
+      "triangles": 1792,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing bolts",
+      "data_name": "Pedestal | Bearing bolt",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.464,
+          -0.464,
+          2.678
+        ],
+        "max": [
+          0.464,
+          0.464,
+          2.69
+        ],
+        "size": [
+          0.928,
+          0.928,
+          0.012
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.684
+        ]
+      },
+      "vertices": 448,
+      "triangles": 864,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing dais",
+      "data_name": "Pedestal | Bearing dais",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.06,
+          -1.06,
+          2.549
+        ],
+        "max": [
+          1.06,
+          1.06,
+          2.586
+        ],
+        "size": [
+          2.12,
+          2.12,
+          0.037
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.5675
+        ]
+      },
+      "vertices": 448,
+      "triangles": 892,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing degree ticks",
+      "data_name": "Pedestal | Bearing tick",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.399,
+          -0.399,
+          2.678
+        ],
+        "max": [
+          0.399,
+          0.399,
+          2.681
+        ],
+        "size": [
+          0.798,
+          0.798,
+          0.003
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.6795
+        ]
+      },
+      "vertices": 1344,
+      "triangles": 2592,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing hub",
+      "data_name": "Pedestal | Bearing hub",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.18,
+          -0.18,
+          2.585
+        ],
+        "max": [
+          0.18,
+          0.18,
+          2.706
+        ],
+        "size": [
+          0.36,
+          0.36,
+          0.121
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.6455
+        ]
+      },
+      "vertices": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing hub cap",
+      "data_name": "Pedestal | Bearing hub cap",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.19,
+          -0.19,
+          2.706
+        ],
+        "max": [
+          0.19,
+          0.19,
+          2.71
+        ],
+        "size": [
+          0.38,
+          0.38,
+          0.004
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.708
+        ]
+      },
+      "vertices": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing outer lip",
+      "data_name": "Pedestal | Bearing outer lip",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.472,
+          -0.472,
+          2.669
+        ],
+        "max": [
+          0.472,
+          0.472,
+          2.678
+        ],
+        "size": [
+          0.944,
+          0.944,
+          0.009
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.6735
+        ]
+      },
+      "vertices": 768,
+      "triangles": 1536,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing outer ring",
+      "data_name": "Pedestal | Bearing outer ring",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.47,
+          -0.47,
+          2.585
+        ],
+        "max": [
+          0.47,
+          0.47,
+          2.67
+        ],
+        "size": [
+          0.94,
+          0.94,
+          0.085
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.6275
+        ]
+      },
+      "vertices": 768,
+      "triangles": 1536,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing race",
+      "data_name": "Pedestal | Bearing race",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.345,
+          -0.345,
+          2.585
+        ],
+        "max": [
+          0.345,
+          0.345,
+          2.636
+        ],
+        "size": [
+          0.69,
+          0.69,
+          0.051
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.6105
+        ]
+      },
+      "vertices": 768,
+      "triangles": 1536,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Bearing race"
+      ]
+    },
+    {
+      "name": "Pedestal | Bearing spokes",
+      "data_name": "Pedestal | Bearing spoke",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.355,
+          -0.355,
+          2.636
+        ],
+        "max": [
+          0.355,
+          0.355,
+          2.66
+        ],
+        "size": [
+          0.71,
+          0.71,
+          0.024
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.648
+        ]
+      },
+      "vertices": 448,
+      "triangles": 864,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Brass panel borders",
+      "data_name": "Pedestal | Brass panel frame",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.818824,
+          -0.818824,
+          1.209
+        ],
+        "max": [
+          0.818824,
+          0.818824,
+          2.131
+        ],
+        "size": [
+          1.637649,
+          1.637649,
+          0.922
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.67
+        ]
+      },
+      "vertices": 1792,
+      "triangles": 3456,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Bronze collars",
+      "data_name": "Pedestal | Lower bronze collar",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.917552,
+          -0.917552,
+          1.105
+        ],
+        "max": [
+          0.917552,
+          0.917552,
+          2.22
+        ],
+        "size": [
+          1.835103,
+          1.835103,
+          1.115
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.6625
+        ]
+      },
+      "vertices": 416,
+      "triangles": 824,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Bronze reinforcing ribs",
+      "data_name": "Pedestal | Foot strap",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.479973,
+          -1.479973,
+          0.72
+        ],
+        "max": [
+          1.479973,
+          1.479973,
+          2.22
+        ],
+        "size": [
+          2.959947,
+          2.959947,
+          1.5
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.47
+        ]
+      },
+      "vertices": 5000,
+      "triangles": 9936,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Capital bell",
+      "data_name": "Pedestal | Capital bell",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.177874,
+          -1.177874,
+          2.22
+        ],
+        "max": [
+          1.177874,
+          1.177874,
+          2.452
+        ],
+        "size": [
+          2.355748,
+          2.355748,
+          0.232
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.336
+        ]
+      },
+      "vertices": 320,
+      "triangles": 636,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Capital bronze brackets",
+      "data_name": "Pedestal | Capital bracket",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.248293,
+          -1.248293,
+          2.255
+        ],
+        "max": [
+          1.248293,
+          1.248293,
+          2.472
+        ],
+        "size": [
+          2.496586,
+          2.496586,
+          0.217
+        ],
+        "center": [
+          0.0,
+          0.0,
+          2.3635
+        ]
+      },
+      "vertices": 1480,
+      "triangles": 2928,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Collar bolts",
+      "data_name": "Pedestal | Collar bolt",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.860121,
+          -0.860121,
+          1.114947
+        ],
+        "max": [
+          0.860121,
+          0.860121,
+          2.209053
+        ],
+        "size": [
+          1.720243,
+          1.720243,
+          1.094105
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.662
+        ]
+      },
+      "vertices": 1344,
+      "triangles": 2624,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel",
+      "data_name": "Pedestal | Emblem bezel",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        -0.785398
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          0.515209,
+          0.114739,
+          1.491
+        ],
+        "max": [
+          0.852081,
+          0.451611,
+          1.849
+        ],
+        "size": [
+          0.336872,
+          0.336872,
+          0.358
+        ],
+        "center": [
+          0.683645,
+          0.283175,
+          1.67
+        ]
+      },
+      "vertices": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel.001",
+      "data_name": "Pedestal | Emblem bezel.001",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.44855,
+          0.610815,
+          1.491
+        ],
+        "max": [
+          -0.117801,
+          0.756475,
+          1.849
+        ],
+        "size": [
+          0.330749,
+          0.14566,
+          0.358
+        ],
+        "center": [
+          -0.283175,
+          0.683645,
+          1.67
+        ]
+      },
+      "vertices": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel.002",
+      "data_name": "Pedestal | Emblem bezel.002",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        -0.785398
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.852081,
+          -0.451611,
+          1.491
+        ],
+        "max": [
+          -0.515209,
+          -0.114739,
+          1.849
+        ],
+        "size": [
+          0.336872,
+          0.336872,
+          0.358
+        ],
+        "center": [
+          -0.683645,
+          -0.283175,
+          1.67
+        ]
+      },
+      "vertices": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Emblem bezel.003",
+      "data_name": "Pedestal | Emblem bezel.003",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          0.117801,
+          -0.756475,
+          1.491
+        ],
+        "max": [
+          0.44855,
+          -0.610815,
+          1.849
+        ],
+        "size": [
+          0.330749,
+          0.14566,
+          0.358
+        ],
+        "center": [
+          0.283175,
+          -0.683645,
+          1.67
+        ]
+      },
+      "vertices": 384,
+      "triangles": 768,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Aged bronze"
+      ]
+    },
+    {
+      "name": "Pedestal | Faceted stone core",
+      "data_name": "Pedestal | Faceted stone core",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.878311,
+          -0.878311,
+          1.105
+        ],
+        "max": [
+          0.878311,
+          0.878311,
+          2.22
+        ],
+        "size": [
+          1.756623,
+          1.756623,
+          1.115
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.6625
+        ]
+      },
+      "vertices": 1280,
+      "triangles": 2556,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Foot brass band lower",
+      "data_name": "Pedestal | Foot brass band lower",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.459664,
+          -1.459664,
+          0.728
+        ],
+        "max": [
+          1.459664,
+          1.459664,
+          0.74
+        ],
+        "size": [
+          2.919327,
+          2.919327,
+          0.012
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.734
+        ]
+      },
+      "vertices": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Foot brass band upper",
+      "data_name": "Pedestal | Foot brass band upper",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.011664,
+          -1.011664,
+          0.965
+        ],
+        "max": [
+          1.011664,
+          1.011664,
+          0.978
+        ],
+        "size": [
+          2.023327,
+          2.023327,
+          0.013
+        ],
+        "center": [
+          0.0,
+          0.0,
+          0.9715
+        ]
+      },
+      "vertices": 224,
+      "triangles": 448,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem",
+      "data_name": "Compass rose.005",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.686417,
+        0.284323,
+        0.95
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        -0.785398
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          0.531841,
+          0.132381,
+          1.510083
+        ],
+        "max": [
+          0.832002,
+          0.432542,
+          1.829917
+        ],
+        "size": [
+          0.300161,
+          0.300161,
+          0.319833
+        ],
+        "center": [
+          0.681921,
+          0.282461,
+          1.67
+        ]
+      },
+      "vertices": 1632,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem.001",
+      "data_name": "Compass rose.006",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        -0.284323,
+        0.686417,
+        0.95
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.430934,
+          0.618149,
+          1.510083
+        ],
+        "max": [
+          -0.133988,
+          0.745694,
+          1.829917
+        ],
+        "size": [
+          0.296946,
+          0.127546,
+          0.319833
+        ],
+        "center": [
+          -0.282461,
+          0.681921,
+          1.67
+        ]
+      },
+      "vertices": 1632,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem.002",
+      "data_name": "Compass rose.007",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        -0.686417,
+        -0.284323,
+        0.95
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        -0.785398
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.832002,
+          -0.432542,
+          1.510083
+        ],
+        "max": [
+          -0.531841,
+          -0.132381,
+          1.829917
+        ],
+        "size": [
+          0.300161,
+          0.300161,
+          0.319833
+        ],
+        "center": [
+          -0.681921,
+          -0.282461,
+          1.67
+        ]
+      },
+      "vertices": 1632,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Meridian emblem.003",
+      "data_name": "Compass rose.008",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.284323,
+        -0.686417,
+        0.95
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          0.133988,
+          -0.745694,
+          1.510083
+        ],
+        "max": [
+          0.430934,
+          -0.618149,
+          1.829917
+        ],
+        "size": [
+          0.296946,
+          0.127546,
+          0.319833
+        ],
+        "center": [
+          0.282461,
+          -0.681921,
+          1.67
+        ]
+      },
+      "vertices": 1632,
+      "triangles": 3004,
+      "uv_layers": [
+        "Metre tile"
+      ],
+      "material_slots": [
+        "MN | Antique brass"
+      ]
+    },
+    {
+      "name": "Pedestal | Raised stone tablets",
+      "data_name": "Pedestal | Raised panel tablet",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.768366,
+          -0.768366,
+          1.32
+        ],
+        "max": [
+          0.768366,
+          0.768366,
+          2.02
+        ],
+        "size": [
+          1.536731,
+          1.536731,
+          0.7
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.67
+        ]
+      },
+      "vertices": 224,
+      "triangles": 432,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Splayed foot",
+      "data_name": "Pedestal | Splayed foot",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -1.449815,
+          -1.449815,
+          0.72
+        ],
+        "max": [
+          1.450045,
+          1.449815,
+          1.105
+        ],
+        "size": [
+          2.899861,
+          2.899631,
+          0.385
+        ],
+        "center": [
+          0.000115,
+          0.0,
+          0.9125
+        ]
+      },
+      "vertices": 440,
+      "triangles": 876,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Limestone"
+      ]
+    },
+    {
+      "name": "Pedestal | Stone recessed panels",
+      "data_name": "Pedestal | Panel field",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.768634,
+          -0.768634,
+          1.245
+        ],
+        "max": [
+          0.768634,
+          0.768634,
+          2.095
+        ],
+        "size": [
+          1.537267,
+          1.537267,
+          0.85
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.67
+        ]
+      },
+      "vertices": 224,
+      "triangles": 432,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Limestone recess"
+      ]
+    },
+    {
+      "name": "Pedestal | Teal enamel panels",
+      "data_name": "Pedestal | Panel field.001",
+      "parent": "Pedestal | origin",
+      "location_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_euler_blender": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_blender": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bounds_world_blender": {
+        "min": [
+          -0.768634,
+          -0.768634,
+          1.245
+        ],
+        "max": [
+          0.768634,
+          0.768634,
+          2.095
+        ],
+        "size": [
+          1.537267,
+          1.537267,
+          0.85
+        ],
+        "center": [
+          0.0,
+          0.0,
+          1.67
+        ]
+      },
+      "vertices": 224,
+      "triangles": 432,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "material_slots": [
+        "MN | Meridian teal"
+      ]
+    }
+  ],
+  "material_slots": {
+    "MAT | Globe | Meridian Celestial Atlas | P2 C Maximum": 1,
+    "MN | Aged bronze": 16,
+    "MN | Antique brass": 18,
+    "MN | Bearing race": 1,
+    "MN | Limestone": 6,
+    "MN | Limestone recess": 1,
+    "MN | Meridian teal": 1
+  }
+}

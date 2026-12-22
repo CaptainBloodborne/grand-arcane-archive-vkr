@@ -1,0 +1,166 @@
+{
+  "stage": 5,
+  "revision": 1,
+  "blend": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5_revision1.blend",
+    "sha256": "139b89f87968f150e3166fe5e296664c89051354dd0ef04a57c57c4e9ea6f658",
+    "bytes": 3453549
+  },
+  "source": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+    "sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98"
+  },
+  "collection": "03 | Armillary mechanism (Stage 5)",
+  "summary": {
+    "collection_objects": 53,
+    "collection_meshes": 45,
+    "collection_empties": 8,
+    "new_shells": 4,
+    "new_cores": 4
+  },
+  "elements": [
+    {
+      "name": "Fire",
+      "center_world_m": [
+        -1.20245802,
+        -0.26036501,
+        4.68302202
+      ],
+      "fixed_pivot": "MN5 | Element | Fire | Fixed pivot",
+      "shell": "MN5R | Element | Fire containment shell",
+      "core": "MN5R | Element | Fire elemental core",
+      "mounts": {
+        "claw setting": "MN5 | Element | Fire claw setting",
+        "mount shoe": "MN5 | Element | Fire mount shoe",
+        "mount arm": "MN5 | Element | Fire mount arm"
+      },
+      "core_max_radius_m": 0.14939943,
+      "core_shell_gap_m": 0.04043886
+    },
+    {
+      "name": "Frost",
+      "center_world_m": [
+        1.20245802,
+        0.26036501,
+        3.47697711
+      ],
+      "fixed_pivot": "MN5 | Element | Frost | Fixed pivot",
+      "shell": "MN5R | Element | Frost containment shell",
+      "core": "MN5R | Element | Frost elemental core",
+      "mounts": {
+        "claw setting": "MN5 | Element | Frost claw setting",
+        "mount shoe": "MN5 | Element | Frost mount shoe",
+        "mount arm": "MN5 | Element | Frost mount arm"
+      },
+      "core_max_radius_m": 0.15330661,
+      "core_shell_gap_m": 0.03649766
+    },
+    {
+      "name": "Nature",
+      "center_world_m": [
+        -0.65175498,
+        0.62905002,
+        3.05197096
+      ],
+      "fixed_pivot": "MN5 | Element | Nature | Fixed pivot",
+      "shell": "MN5R | Element | Nature containment shell",
+      "core": "MN5R | Element | Nature elemental core",
+      "mounts": {
+        "claw setting": "MN5 | Element | Nature claw setting",
+        "mount shoe": "MN5 | Element | Nature mount shoe",
+        "mount arm": "MN5 | Element | Nature mount arm"
+      },
+      "core_max_radius_m": 0.16000003,
+      "core_shell_gap_m": 0.02965828
+    },
+    {
+      "name": "Arcane",
+      "center_world_m": [
+        0.65175498,
+        -0.62905002,
+        5.10802889
+      ],
+      "fixed_pivot": "MN5 | Element | Arcane | Fixed pivot",
+      "shell": "MN5R | Element | Arcane containment shell",
+      "core": "MN5R | Element | Arcane elemental core",
+      "mounts": {
+        "claw setting": "MN5 | Element | Arcane claw setting",
+        "mount shoe": "MN5 | Element | Arcane mount shoe",
+        "mount arm": "MN5 | Element | Arcane mount arm"
+      },
+      "core_max_radius_m": 0.15139736,
+      "core_shell_gap_m": 0.03819015
+    }
+  ],
+  "render_views": [
+    {
+      "id": "01",
+      "file": "renders/01_element_fire.png",
+      "label": "ELEMENT CLOSE-UP | FIRE"
+    },
+    {
+      "id": "02",
+      "file": "renders/02_element_frost.png",
+      "label": "ELEMENT CLOSE-UP | FROST"
+    },
+    {
+      "id": "03",
+      "file": "renders/03_element_nature.png",
+      "label": "ELEMENT CLOSE-UP | NATURE"
+    },
+    {
+      "id": "04",
+      "file": "renders/04_element_arcane.png",
+      "label": "ELEMENT CLOSE-UP | ARCANE"
+    },
+    {
+      "id": "05",
+      "file": "renders/05_elements_group_south_east.png",
+      "label": "ELEMENTS | SOUTH-EAST GROUP"
+    },
+    {
+      "id": "06",
+      "file": "renders/06_elements_group_north_west.png",
+      "label": "ELEMENTS | NORTH-WEST GROUP"
+    },
+    {
+      "id": "07",
+      "file": "renders/07_armillary_three_quarter.png",
+      "label": "ARMILLARY | THREE-QUARTER"
+    },
+    {
+      "id": "08",
+      "file": "renders/08_armillary_front.png",
+      "label": "ARMILLARY | FRONT"
+    },
+    {
+      "id": "09",
+      "file": "renders/09_armillary_rear.png",
+      "label": "ARMILLARY | REAR"
+    },
+    {
+      "id": "10",
+      "file": "renders/10_armillary_mechanical_detail.png",
+      "label": "ARMILLARY | MECHANICAL INTEGRATION"
+    },
+    {
+      "id": "11",
+      "file": "renders/11_monument_front.png",
+      "label": "MONUMENT | FRONT"
+    },
+    {
+      "id": "12",
+      "file": "renders/12_monument_three_quarter.png",
+      "label": "MONUMENT | THREE-QUARTER"
+    },
+    {
+      "id": "13",
+      "file": "renders/13_hall_context.png",
+      "label": "MONUMENT | HALL CONTEXT"
+    }
+  ],
+  "limits": [
+    "This manifest describes the review revision only; it is not a production export manifest.",
+    "No bloom, particles, animation or lighting changes are included."
+  ]
+}

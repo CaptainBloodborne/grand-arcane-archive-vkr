@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "MN | Antique brass"
+albedo_color = Color(0.467784, 0.323143, 0.109462, 1)
+metallic = 1.0
+roughness = 0.28
+anisotropy_enabled = true
+anisotropy = 0.35
+cull_mode = 2

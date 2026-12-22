@@ -1,0 +1,105 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c21580chrmtgs" path="res://scripts/shelf.gd" id="1_sh"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wood_furniture.tres" id="2_wood"]
+[ext_resource type="PackedScene" uid="uid://drxxy5w28lhak" path="res://scenes/slot.tscn" id="3_sl"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_post"]
+material = ExtResource("2_wood")
+size = Vector3(0.08, 1.4, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_foot"]
+material = ExtResource("2_wood")
+size = Vector3(0.1, 0.08, 0.44)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bar"]
+material = ExtResource("2_wood")
+size = Vector3(0.78, 0.06, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_peg"]
+material = ExtResource("2_wood")
+size = Vector3(0.04, 0.04, 0.16)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_main"]
+size = Vector3(0.85, 1.45, 0.44)
+
+[node name="ShelfWeapon" type="Node3D"]
+script = ExtResource("1_sh")
+slot_size = 2
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0)
+shape = SubResource("BoxShape3D_main")
+
+[node name="PostL" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.7, 0)
+mesh = SubResource("BoxMesh_post")
+
+[node name="PostR" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.7, 0)
+mesh = SubResource("BoxMesh_post")
+
+[node name="FootL" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.04, 0)
+mesh = SubResource("BoxMesh_foot")
+
+[node name="FootR" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35, 0.04, 0)
+mesh = SubResource("BoxMesh_foot")
+
+[node name="BarBottom" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+mesh = SubResource("BoxMesh_bar")
+
+[node name="BarTop" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
+mesh = SubResource("BoxMesh_bar")
+
+[node name="PegL1" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.45, 0.08)
+mesh = SubResource("BoxMesh_peg")
+
+[node name="PegR1" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.45, 0.08)
+mesh = SubResource("BoxMesh_peg")
+
+[node name="PegL2" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.85, 0.08)
+mesh = SubResource("BoxMesh_peg")
+
+[node name="PegR2" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.85, 0.08)
+mesh = SubResource("BoxMesh_peg")
+
+[node name="PegL3" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 1.25, 0.08)
+mesh = SubResource("BoxMesh_peg")
+
+[node name="PegR3" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 1.25, 0.08)
+mesh = SubResource("BoxMesh_peg")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot1" parent="Slots" instance=ExtResource("3_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47, 0.08)
+snap_rotation_degrees = Vector3(0, 0, 90)
+size_class = 2
+
+[node name="Slot2" parent="Slots" instance=ExtResource("3_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.87, 0.08)
+snap_rotation_degrees = Vector3(0, 0, 90)
+size_class = 2
+
+[node name="Slot3" parent="Slots" instance=ExtResource("3_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.27, 0.08)
+snap_rotation_degrees = Vector3(0, 0, 90)
+size_class = 2
+
+[node name="Sign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0.05)
+billboard = 1
+font_size = 32
+outline_size = 10

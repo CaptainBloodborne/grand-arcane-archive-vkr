@@ -1,0 +1,1359 @@
+{
+ "schema": "meridian_nexus_stage5_motion_study_v1",
+ "stage": 5,
+ "generated": "2026-12-13T16:38:08.621424+00:00",
+ "blend": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend"
+ },
+ "method": {
+  "step_deg": 15.0,
+  "angles": [
+   0.0,
+   15.0,
+   30.0,
+   45.0,
+   60.0,
+   75.0,
+   90.0,
+   105.0,
+   120.0,
+   135.0,
+   150.0,
+   165.0,
+   180.0,
+   195.0,
+   210.0,
+   225.0,
+   240.0,
+   255.0,
+   270.0,
+   285.0,
+   300.0,
+   315.0,
+   330.0,
+   345.0
+  ],
+  "moving_parts": "pivot descendants, evaluated mesh at each step",
+  "overlap": "BVHTree triangle-pair overlap against every static Stage 5 mesh and the preserved globe",
+  "distance": "bidirectional nearest-surface sample",
+  "restored_rotation": true
+ },
+ "criteria": {
+  "max_overlap_triangles": 0,
+  "min_gem_clearance_m": 0.01,
+  "min_mount_clearance_m": 0.005,
+  "min_trunnion_clearance_m": 0.0035
+ },
+ "records": {
+  "oblique_ring": {
+   "pivot": "MN5 | Pivot | Oblique ring",
+   "axis": "LOCAL_Z",
+   "angles_deg": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0,
+    105.0,
+    120.0,
+    135.0,
+    150.0,
+    165.0,
+    180.0,
+    195.0,
+    210.0,
+    225.0,
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0
+   ],
+   "min_gem_clearance_m": 0.030922,
+   "min_mount_clearance_m": 0.011909,
+   "max_overlap_triangles": 0,
+   "rows": [
+    {
+     "angle_deg": 0.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378843,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329482,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329481,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 15.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379382,
+      "Nature": 0.036471,
+      "Arcane": 0.030922
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.01191,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 30.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378862,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane claw setting": 0.011915,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 45.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378843,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329482,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329481,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 60.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379381,
+      "Nature": 0.036471,
+      "Arcane": 0.030923
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.011909,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 75.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378862,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane claw setting": 0.011915,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 90.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378842,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329481,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329481,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 105.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379381,
+      "Nature": 0.036471,
+      "Arcane": 0.030922
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.01191,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 120.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378862,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127427,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127427,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458191,
+      "MN5 | Element | Arcane claw setting": 0.011915,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 135.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378842,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329481,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329481,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 150.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379381,
+      "Nature": 0.036471,
+      "Arcane": 0.030923
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.01191,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 165.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378862,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127427,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458191,
+      "MN5 | Element | Arcane claw setting": 0.011915,
+      "MN5 | Element | Arcane mount arm": 0.458191
+     }
+    },
+    {
+     "angle_deg": 180.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378843,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329482,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329481,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 195.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379382,
+      "Nature": 0.036471,
+      "Arcane": 0.030922
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.01191,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 210.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378863,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane claw setting": 0.011914,
+      "MN5 | Element | Arcane mount arm": 0.458191
+     }
+    },
+    {
+     "angle_deg": 225.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378843,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329482,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329482,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 240.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379382,
+      "Nature": 0.036471,
+      "Arcane": 0.030922
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.011909,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 255.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378862,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane claw setting": 0.011915,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 270.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378843,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329482,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329482,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 285.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379382,
+      "Nature": 0.036471,
+      "Arcane": 0.030923
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.011909,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 300.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378862,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane claw setting": 0.011914,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 315.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378843,
+      "Frost": 0.37939,
+      "Nature": 0.036666,
+      "Arcane": 0.031117
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329482,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost claw setting": 0.329482,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature claw setting": 0.012012,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane claw setting": 0.012012,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 330.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378871,
+      "Frost": 0.379382,
+      "Nature": 0.036471,
+      "Arcane": 0.030922
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329488,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost claw setting": 0.329488,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature claw setting": 0.01191,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane claw setting": 0.011909,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 345.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.378863,
+      "Frost": 0.379356,
+      "Nature": 0.036669,
+      "Arcane": 0.03112
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.329456,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost claw setting": 0.329456,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature claw setting": 0.011915,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane claw setting": 0.011915,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    }
+   ]
+  },
+  "ecliptic_ring": {
+   "pivot": "MN5 | Pivot | Ecliptic ring",
+   "axis": "LOCAL_Z",
+   "angles_deg": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0,
+    105.0,
+    120.0,
+    135.0,
+    150.0,
+    165.0,
+    180.0,
+    195.0,
+    210.0,
+    225.0,
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0
+   ],
+   "min_gem_clearance_m": 0.306209,
+   "min_mount_clearance_m": 0.19652,
+   "max_overlap_triangles": 0,
+   "rows": [
+    {
+     "angle_deg": 0.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196532,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208375,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 15.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306209,
+      "Frost": 0.307166,
+      "Nature": 1.22503,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208364,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208364,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 30.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306211,
+      "Frost": 0.307117,
+      "Nature": 1.225018,
+      "Arcane": 1.224354
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208403,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane claw setting": 1.208403,
+      "MN5 | Element | Arcane mount arm": 0.801851
+     }
+    },
+    {
+     "angle_deg": 45.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196532,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208376,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 60.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306209,
+      "Frost": 0.307166,
+      "Nature": 1.225031,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288992,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208364,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208364,
+      "MN5 | Element | Arcane mount arm": 0.801867
+     }
+    },
+    {
+     "angle_deg": 75.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306211,
+      "Frost": 0.307117,
+      "Nature": 1.225019,
+      "Arcane": 1.224355
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288992,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208403,
+      "MN5 | Element | Nature mount arm": 0.801851,
+      "MN5 | Element | Arcane claw setting": 1.208403,
+      "MN5 | Element | Arcane mount arm": 0.801851
+     }
+    },
+    {
+     "angle_deg": 90.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208376,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 105.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306209,
+      "Frost": 0.307166,
+      "Nature": 1.225031,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208364,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208364,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 120.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306211,
+      "Frost": 0.307117,
+      "Nature": 1.225019,
+      "Arcane": 1.224354
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208403,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane claw setting": 1.208402,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 135.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208376,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 150.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306209,
+      "Frost": 0.307166,
+      "Nature": 1.225031,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208364,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208364,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 165.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306212,
+      "Frost": 0.307117,
+      "Nature": 1.225018,
+      "Arcane": 1.224354
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208402,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane claw setting": 1.208403,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 180.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208376,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 195.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306209,
+      "Frost": 0.307166,
+      "Nature": 1.22503,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208363,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208363,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 210.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306211,
+      "Frost": 0.307117,
+      "Nature": 1.225018,
+      "Arcane": 1.224354
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208403,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane claw setting": 1.208402,
+      "MN5 | Element | Arcane mount arm": 0.801851
+     }
+    },
+    {
+     "angle_deg": 225.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306211,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208376,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 240.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306209,
+      "Frost": 0.307166,
+      "Nature": 1.225031,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208364,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208364,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 255.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306212,
+      "Frost": 0.307117,
+      "Nature": 1.225019,
+      "Arcane": 1.224354
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208403,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane claw setting": 1.208403,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 270.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208376,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 285.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307166,
+      "Nature": 1.225031,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288993,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208364,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208364,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 300.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306212,
+      "Frost": 0.307117,
+      "Nature": 1.225018,
+      "Arcane": 1.224354
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208403,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane claw setting": 1.208403,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 315.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.30621,
+      "Frost": 0.307169,
+      "Nature": 1.225053,
+      "Arcane": 1.224366
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature claw setting": 1.208376,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane claw setting": 1.208376,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 330.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306209,
+      "Frost": 0.307166,
+      "Nature": 1.22503,
+      "Arcane": 1.224393
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature claw setting": 1.208364,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane claw setting": 1.208363,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 345.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "gem_clearance_m": {
+      "Fire": 0.306211,
+      "Frost": 0.307117,
+      "Nature": 1.225018,
+      "Arcane": 1.224354
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire claw setting": 0.288992,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost claw setting": 0.288993,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature claw setting": 1.208403,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane claw setting": 1.208402,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    }
+   ]
+  },
+  "globe": {
+   "pivot": "GlobePivot",
+   "axis": "LOCAL_Z",
+   "angles_deg": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0,
+    105.0,
+    120.0,
+    135.0,
+    150.0,
+    165.0,
+    180.0,
+    195.0,
+    210.0,
+    225.0,
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0
+   ],
+   "min_trunnion_clearance_m": 0.004,
+   "max_overlap_triangles": 0,
+   "rows": [
+    {
+     "angle_deg": 0.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 15.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 30.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 45.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 60.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 75.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 90.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 105.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 120.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 135.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 150.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 165.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 180.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 195.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 210.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 225.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 240.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 255.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 270.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 285.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 300.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 315.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 330.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 345.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    }
+   ]
+  }
+ },
+ "failures": [],
+ "pass": true,
+ "limits": [
+  "The sweep proves sampled positions at 15 degree steps, not continuous motion.",
+  "Rotational symmetry of each band makes the sampled envelope representative, but the discrete graduation and key geometry is only sampled at these steps."
+ ]
+}

@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dkv8ydo7b46hw"]
+
+[ext_resource type="Script" uid="uid://fjc70sh1qmt1" path="res://scripts/end.gd" id="1_n735c"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_we06s"]
+font_size = 48
+
+[node name="End" type="Control" unique_id=318854384]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_n735c")
+game_scene = "uid://b8ou7xlx8da2t"
+title_scene = "uid://d30yuj3pmxsjj"
+
+[node name="Background" type="ColorRect" parent="." unique_id=1602893501]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 640.0
+color = Color(0.42745098, 0.9019608, 0.7607843, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=40298818]
+layout_mode = 0
+offset_right = 1150.0
+offset_bottom = 641.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=557199700]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=521751450]
+custom_minimum_size = Vector2(650, 100)
+custom_maximum_size = Vector2(650, 400)
+layout_mode = 2
+text = "Library is tide up! Congrats!"
+label_settings = SubResource("LabelSettings_we06s")
+autowrap_mode = 3
+
+[node name="PlayAgainButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=343981786]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Play Again"
+
+[node name="TitleButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1270907458]
+layout_mode = 2
+text = "Main Menu"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/PlayAgainButton" to="." method="_on_play_again_button_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/TitleButton" to="." method="_on_title_button_pressed"]

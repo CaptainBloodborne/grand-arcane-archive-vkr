@@ -1,0 +1,1409 @@
+{
+  "file": "assets/source/architecture/meridian_nexus/meridian_nexus_stage1_2.blend",
+  "file_sha256": "5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd",
+  "file_size_bytes": 1402220,
+  "blender_version": "5.3.1",
+  "baseline": {
+    "path": "assets/source/architecture/meridian_nexus/review/stage1_2/stage1_1_baseline_geometry.json",
+    "source_sha256": "50a8c46a0314b2e2dcb9356db511ae3f553f9ca66dbac058dbef72fee71da0b6"
+  },
+  "sources": {
+    "Stage 1": {
+      "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage1.blend",
+      "sha256": "bfd78b30134c61b81e06ecd1bc452e99f08b48bf993d82602e749625937fa8fb",
+      "expected": "bfd78b30134c61b81e06ecd1bc452e99f08b48bf993d82602e749625937fa8fb",
+      "unchanged": true
+    },
+    "Stage 1.1": {
+      "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage1_1.blend",
+      "sha256": "50a8c46a0314b2e2dcb9356db511ae3f553f9ca66dbac058dbef72fee71da0b6",
+      "expected": "50a8c46a0314b2e2dcb9356db511ae3f553f9ca66dbac058dbef72fee71da0b6",
+      "unchanged": true
+    }
+  },
+  "object_count": 108,
+  "material_count": 17,
+  "asset_object_count": 37,
+  "asset_triangle_count": 59104,
+  "asset_material_count": 6,
+  "bounds": {
+    "foundation": {
+      "min": [
+        -1.750015,
+        -1.750015,
+        0.0
+      ],
+      "max": [
+        1.750015,
+        1.750015,
+        0.72
+      ],
+      "size": [
+        3.500031,
+        3.500031,
+        0.72
+      ]
+    },
+    "pedestal": {
+      "min": [
+        -1.479973,
+        -1.479973,
+        0.72
+      ],
+      "max": [
+        1.479973,
+        1.479973,
+        2.71
+      ],
+      "size": [
+        2.959947,
+        2.959947,
+        1.99
+      ]
+    },
+    "armillary_context": {
+      "min": [
+        -1.493438,
+        -1.249229,
+        2.65
+      ],
+      "max": [
+        1.493438,
+        1.249229,
+        5.5
+      ],
+      "size": [
+        2.986876,
+        2.498459,
+        2.85
+      ]
+    },
+    "mosaic_context": {
+      "min": [
+        -3.5,
+        -3.5,
+        0.002
+      ],
+      "max": [
+        3.5,
+        3.5,
+        0.017
+      ],
+      "size": [
+        7.0,
+        7.0,
+        0.015
+      ]
+    },
+    "human_reference": {
+      "min": [
+        2.486416,
+        -2.4625,
+        0.0
+      ],
+      "max": [
+        3.213583,
+        -2.169229,
+        1.8
+      ],
+      "size": [
+        0.727167,
+        0.293271,
+        1.8
+      ]
+    }
+  },
+  "origins": {
+    "foundation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pedestal": [
+      0.0,
+      0.0,
+      0.72
+    ],
+    "armillary": [
+      0.0,
+      0.0,
+      2.65
+    ]
+  },
+  "attachments": {
+    "pedestal_base_minus_foundation_top_m": 0.0,
+    "bearing_top_minus_spindle_base_m": 0.06
+  },
+  "topology": {
+    "objects": 37,
+    "triangles": 59104,
+    "vertices": 30368,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "inward_components": 0,
+    "components": 422,
+    "objects_without_uv": 0,
+    "objects_with_uv_out_of_bounds": 0,
+    "objects_with_zero_uv_area": 0,
+    "objects_with_modifiers": 0,
+    "objects_with_empty_material_slot": 0,
+    "objects_with_bad_scale": 0
+  },
+  "uv_issues": [],
+  "mesh_issues": [],
+  "materials": [
+    {
+      "name": "MN | Aged bronze",
+      "users": 25,
+      "shader_unchanged": true,
+      "has_principled": true
+    },
+    {
+      "name": "MN | Antique brass",
+      "users": 25,
+      "shader_unchanged": true,
+      "has_principled": true
+    },
+    {
+      "name": "MN | Bearing race",
+      "users": 2,
+      "shader_unchanged": true,
+      "has_principled": true
+    },
+    {
+      "name": "MN | Limestone",
+      "users": 11,
+      "shader_unchanged": true,
+      "has_principled": true
+    },
+    {
+      "name": "MN | Limestone recess",
+      "users": 2,
+      "shader_unchanged": true,
+      "has_principled": true
+    },
+    {
+      "name": "MN | Meridian teal",
+      "users": 2,
+      "shader_unchanged": true,
+      "has_principled": true
+    }
+  ],
+  "material_datablocks": 17,
+  "counts": {
+    "total_objects": 108,
+    "asset_mesh_objects": 37,
+    "foundation_mesh_objects": 4,
+    "pedestal_mesh_objects": 33,
+    "asset_vertices": 30368,
+    "asset_triangles": 59104,
+    "foundation_vertices": 1992,
+    "foundation_triangles": 3948,
+    "pedestal_vertices": 28376,
+    "pedestal_triangles": 55156,
+    "plinth_vertices": 1096,
+    "plinth_polygons": 1086,
+    "plinth_triangles": 2188
+  },
+  "triangle_reduction": {
+    "asset_total": 18272,
+    "foundation_total": 18272,
+    "pedestal_total": 0,
+    "removed_ornaments": 16560,
+    "plinth_cavity_and_caps": 1712
+  },
+  "intersections": {
+    "foundation_vs_pedestal": 176,
+    "foundation_vs_mosaic": 0,
+    "pedestal_vs_armillary": 248,
+    "pedestal_vs_mosaic": 0,
+    "armillary_vs_mosaic": 0
+  },
+  "foundation": {
+    "structural_meshes": [
+      "Foundation | Brass cornice band",
+      "Foundation | Brass lower band",
+      "Foundation | Octagonal plinth",
+      "Foundation | Top bronze keys"
+    ],
+    "removed_ornaments": [
+      "Foundation | Brass panel borders",
+      "Foundation | Bronze plaques",
+      "Foundation | Compass recess backings",
+      "Foundation | Compass relief",
+      "Foundation | Compass relief.001",
+      "Foundation | Compass relief.002",
+      "Foundation | Compass relief.003",
+      "Foundation | Raised panel tablets",
+      "Foundation | Recessed panels"
+    ],
+    "plinth_topology": {
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "duplicate_faces": 0,
+      "components": 1,
+      "inward_components": 0,
+      "vertices": 1096,
+      "polygons": 1086,
+      "triangles": 2188
+    },
+    "plinth_uv": {
+      "bounds_u": [
+        0.003601,
+        0.992352
+      ],
+      "bounds_v": [
+        0.003601,
+        0.996399
+      ],
+      "uv_area": 0.243322,
+      "zero_area_faces": 0
+    },
+    "plinth_surface_rays": [
+      {
+        "face_angle_deg": 22.5,
+        "samples": 99,
+        "max_radial_error_m": 5.9e-07,
+        "min_normal_alignment": 0.99999993,
+        "all_hit": true
+      },
+      {
+        "face_angle_deg": 67.5,
+        "samples": 99,
+        "max_radial_error_m": 4.7e-07,
+        "min_normal_alignment": 0.99999982,
+        "all_hit": true
+      },
+      {
+        "face_angle_deg": 112.5,
+        "samples": 99,
+        "max_radial_error_m": 4.7e-07,
+        "min_normal_alignment": 0.99999982,
+        "all_hit": true
+      },
+      {
+        "face_angle_deg": 157.5,
+        "samples": 99,
+        "max_radial_error_m": 5.4e-07,
+        "min_normal_alignment": 0.99999987,
+        "all_hit": true
+      },
+      {
+        "face_angle_deg": 202.5,
+        "samples": 99,
+        "max_radial_error_m": 5.9e-07,
+        "min_normal_alignment": 0.99999991,
+        "all_hit": true
+      },
+      {
+        "face_angle_deg": 247.5,
+        "samples": 99,
+        "max_radial_error_m": 4.7e-07,
+        "min_normal_alignment": 0.99999988,
+        "all_hit": true
+      },
+      {
+        "face_angle_deg": 292.5,
+        "samples": 99,
+        "max_radial_error_m": 4.7e-07,
+        "min_normal_alignment": 0.99999988,
+        "all_hit": true
+      },
+      {
+        "face_angle_deg": 337.5,
+        "samples": 99,
+        "max_radial_error_m": 5.4e-07,
+        "min_normal_alignment": 0.99999987,
+        "all_hit": true
+      }
+    ],
+    "residual_cavity_faces": [
+      {
+        "face_angle_deg": 22.5,
+        "residual_cavity_faces": 0
+      },
+      {
+        "face_angle_deg": 67.5,
+        "residual_cavity_faces": 0
+      },
+      {
+        "face_angle_deg": 112.5,
+        "residual_cavity_faces": 0
+      },
+      {
+        "face_angle_deg": 157.5,
+        "residual_cavity_faces": 0
+      },
+      {
+        "face_angle_deg": 202.5,
+        "residual_cavity_faces": 0
+      },
+      {
+        "face_angle_deg": 247.5,
+        "residual_cavity_faces": 0
+      },
+      {
+        "face_angle_deg": 292.5,
+        "residual_cavity_faces": 0
+      },
+      {
+        "face_angle_deg": 337.5,
+        "residual_cavity_faces": 0
+      }
+    ],
+    "limestone_face_areas": [
+      {
+        "face_angle_deg": 22.5,
+        "limestone_face_area_m2": 0.38819082
+      },
+      {
+        "face_angle_deg": 67.5,
+        "limestone_face_area_m2": 0.38910827
+      },
+      {
+        "face_angle_deg": 112.5,
+        "limestone_face_area_m2": 0.38910836
+      },
+      {
+        "face_angle_deg": 157.5,
+        "limestone_face_area_m2": 0.38819082
+      },
+      {
+        "face_angle_deg": 202.5,
+        "limestone_face_area_m2": 0.38819082
+      },
+      {
+        "face_angle_deg": 247.5,
+        "limestone_face_area_m2": 0.38910837
+      },
+      {
+        "face_angle_deg": 292.5,
+        "limestone_face_area_m2": 0.38910837
+      },
+      {
+        "face_angle_deg": 337.5,
+        "limestone_face_area_m2": 0.38819082
+      }
+    ],
+    "cap_triangles": [
+      {
+        "face_angle_deg": 22.5,
+        "cap_triangles": 4,
+        "expected_cap_triangles": 4
+      },
+      {
+        "face_angle_deg": 67.5,
+        "cap_triangles": 34,
+        "expected_cap_triangles": 34
+      },
+      {
+        "face_angle_deg": 112.5,
+        "cap_triangles": 34,
+        "expected_cap_triangles": 34
+      },
+      {
+        "face_angle_deg": 157.5,
+        "cap_triangles": 4,
+        "expected_cap_triangles": 4
+      },
+      {
+        "face_angle_deg": 202.5,
+        "cap_triangles": 4,
+        "expected_cap_triangles": 4
+      },
+      {
+        "face_angle_deg": 247.5,
+        "cap_triangles": 34,
+        "expected_cap_triangles": 34
+      },
+      {
+        "face_angle_deg": 292.5,
+        "cap_triangles": 34,
+        "expected_cap_triangles": 34
+      },
+      {
+        "face_angle_deg": 337.5,
+        "cap_triangles": 4,
+        "expected_cap_triangles": 4
+      }
+    ],
+    "silhouette": {
+      "max_delta_m": 5e-07,
+      "outside_panel_max_delta_m": 9e-07,
+      "rows": [
+        {
+          "z": 0.0,
+          "max_radius_current": 1.747012,
+          "max_radius_baseline": 1.747012
+        },
+        {
+          "z": 0.02,
+          "max_radius_current": 1.750015,
+          "max_radius_baseline": 1.750015
+        },
+        {
+          "z": 0.04,
+          "max_radius_current": 1.750015,
+          "max_radius_baseline": 1.750015
+        },
+        {
+          "z": 0.06,
+          "max_radius_current": 1.74757,
+          "max_radius_baseline": 1.74757
+        },
+        {
+          "z": 0.08,
+          "max_radius_current": 1.725932,
+          "max_radius_baseline": 1.725932
+        },
+        {
+          "z": 0.1,
+          "max_radius_current": 1.719216,
+          "max_radius_baseline": 1.719216
+        },
+        {
+          "z": 0.12,
+          "max_radius_current": 1.719215,
+          "max_radius_baseline": 1.719215
+        },
+        {
+          "z": 0.14,
+          "max_radius_current": 1.719215,
+          "max_radius_baseline": 1.719215
+        },
+        {
+          "z": 0.16,
+          "max_radius_current": 1.719215,
+          "max_radius_baseline": 1.719215
+        },
+        {
+          "z": 0.18,
+          "max_radius_current": 1.716667,
+          "max_radius_baseline": 1.716667
+        },
+        {
+          "z": 0.2,
+          "max_radius_current": 1.676667,
+          "max_radius_baseline": 1.676667
+        },
+        {
+          "z": 0.22,
+          "max_radius_current": 1.647143,
+          "max_radius_baseline": 1.647143
+        },
+        {
+          "z": 0.24,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.26,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.28,
+          "max_radius_current": 1.639216,
+          "max_radius_baseline": 1.639216
+        },
+        {
+          "z": 0.3,
+          "max_radius_current": 1.639216,
+          "max_radius_baseline": 1.639216
+        },
+        {
+          "z": 0.32,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.34,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.36,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.38,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.4,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.42,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.44,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.46,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.48,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.5,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.52,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.54,
+          "max_radius_current": 1.639215,
+          "max_radius_baseline": 1.639215
+        },
+        {
+          "z": 0.56,
+          "max_radius_current": 1.66,
+          "max_radius_baseline": 1.66
+        },
+        {
+          "z": 0.58,
+          "max_radius_current": 1.700293,
+          "max_radius_baseline": 1.700293
+        },
+        {
+          "z": 0.6,
+          "max_radius_current": 1.709215,
+          "max_radius_baseline": 1.709215
+        },
+        {
+          "z": 0.62,
+          "max_radius_current": 1.709215,
+          "max_radius_baseline": 1.709215
+        },
+        {
+          "z": 0.64,
+          "max_radius_current": 1.709215,
+          "max_radius_baseline": 1.709215
+        },
+        {
+          "z": 0.66,
+          "max_radius_current": 1.707506,
+          "max_radius_baseline": 1.707506
+        },
+        {
+          "z": 0.68,
+          "max_radius_current": 1.686133,
+          "max_radius_baseline": 1.686133
+        },
+        {
+          "z": 0.7,
+          "max_radius_current": 1.663455,
+          "max_radius_baseline": 1.663455
+        },
+        {
+          "z": 0.72,
+          "max_radius_current": 1.656212,
+          "max_radius_baseline": 1.656212
+        }
+      ]
+    },
+    "brass_band_continuity": [
+      {
+        "band": "Foundation | Brass cornice band",
+        "z": 0.663,
+        "misses": []
+      },
+      {
+        "band": "Foundation | Brass cornice band",
+        "z": 0.666,
+        "misses": []
+      },
+      {
+        "band": "Foundation | Brass cornice band",
+        "z": 0.669,
+        "misses": []
+      },
+      {
+        "band": "Foundation | Brass lower band",
+        "z": 0.175,
+        "misses": []
+      },
+      {
+        "band": "Foundation | Brass lower band",
+        "z": 0.178,
+        "misses": []
+      },
+      {
+        "band": "Foundation | Brass lower band",
+        "z": 0.181,
+        "misses": []
+      }
+    ],
+    "bronze_keys": {
+      "count": 8,
+      "angles_deg": [
+        0.0,
+        44.999997,
+        90.0,
+        134.999997,
+        180.0,
+        224.999997,
+        270.0,
+        314.999997
+      ],
+      "islands": [
+        {
+          "angle_deg": 0.0,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        },
+        {
+          "angle_deg": 44.999997,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        },
+        {
+          "angle_deg": 90.0,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        },
+        {
+          "angle_deg": 134.999997,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        },
+        {
+          "angle_deg": 180.0,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        },
+        {
+          "angle_deg": 224.999997,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        },
+        {
+          "angle_deg": 270.0,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        },
+        {
+          "angle_deg": 314.999997,
+          "verts": 56,
+          "tris": 108,
+          "width_m": 0.052,
+          "depth_m": 0.052,
+          "radial_min_m": 1.519,
+          "radial_max_m": 1.571,
+          "z_min_m": 0.7125,
+          "z_max_m": 0.7185
+        }
+      ]
+    }
+  },
+  "pedestal": {
+    "mesh_status": [
+      {
+        "name": "Pedestal | Splayed foot",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Foot brass band lower",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Foot brass band upper",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Faceted stone core",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Stone recessed panels",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Raised stone tablets",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Brass panel borders",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Teal enamel panels",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Emblem bezel",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Meridian emblem",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Emblem bezel.001",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Meridian emblem.001",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Emblem bezel.002",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Meridian emblem.002",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Emblem bezel.003",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Meridian emblem.003",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bronze reinforcing ribs",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bronze collars",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Collar bolts",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Capital bell",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Abacus",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Abacus brass fillet",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Capital bronze brackets",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Abacus bronze knops",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing dais",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing outer ring",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing outer lip",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing race",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing hub",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing hub cap",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing spokes",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing bolts",
+        "status": "unchanged"
+      },
+      {
+        "name": "Pedestal | Bearing degree ticks",
+        "status": "unchanged"
+      }
+    ],
+    "faces": [
+      {
+        "face": 1,
+        "angle_deg": 22.5,
+        "kind": "decorated",
+        "teal_islands": 1,
+        "stone_recess_islands": 0,
+        "raised_tablet_islands": 0,
+        "emblems": [
+          "Pedestal | Meridian emblem"
+        ],
+        "bezels": [
+          "Pedestal | Emblem bezel"
+        ]
+      },
+      {
+        "face": 2,
+        "angle_deg": 67.5,
+        "kind": "plain",
+        "teal_islands": 0,
+        "stone_recess_islands": 1,
+        "raised_tablet_islands": 1,
+        "emblems": [],
+        "bezels": []
+      },
+      {
+        "face": 3,
+        "angle_deg": 112.5,
+        "kind": "decorated",
+        "teal_islands": 1,
+        "stone_recess_islands": 0,
+        "raised_tablet_islands": 0,
+        "emblems": [
+          "Pedestal | Meridian emblem.001"
+        ],
+        "bezels": [
+          "Pedestal | Emblem bezel.001"
+        ]
+      },
+      {
+        "face": 4,
+        "angle_deg": 157.5,
+        "kind": "plain",
+        "teal_islands": 0,
+        "stone_recess_islands": 1,
+        "raised_tablet_islands": 1,
+        "emblems": [],
+        "bezels": []
+      },
+      {
+        "face": 5,
+        "angle_deg": 202.5,
+        "kind": "decorated",
+        "teal_islands": 1,
+        "stone_recess_islands": 0,
+        "raised_tablet_islands": 0,
+        "emblems": [
+          "Pedestal | Meridian emblem.002"
+        ],
+        "bezels": [
+          "Pedestal | Emblem bezel.002"
+        ]
+      },
+      {
+        "face": 6,
+        "angle_deg": 247.5,
+        "kind": "plain",
+        "teal_islands": 0,
+        "stone_recess_islands": 1,
+        "raised_tablet_islands": 1,
+        "emblems": [],
+        "bezels": []
+      },
+      {
+        "face": 7,
+        "angle_deg": 292.5,
+        "kind": "decorated",
+        "teal_islands": 1,
+        "stone_recess_islands": 0,
+        "raised_tablet_islands": 0,
+        "emblems": [
+          "Pedestal | Meridian emblem.003"
+        ],
+        "bezels": [
+          "Pedestal | Emblem bezel.003"
+        ]
+      },
+      {
+        "face": 8,
+        "angle_deg": 337.5,
+        "kind": "plain",
+        "teal_islands": 0,
+        "stone_recess_islands": 1,
+        "raised_tablet_islands": 1,
+        "emblems": [],
+        "bezels": []
+      }
+    ],
+    "decorated_faces": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "plain_faces": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "emblems": {
+      "Pedestal | Meridian emblem": 22.500007,
+      "Pedestal | Meridian emblem.001": 112.500007,
+      "Pedestal | Meridian emblem.002": 202.500007,
+      "Pedestal | Meridian emblem.003": 292.500007
+    },
+    "bezels": {
+      "Pedestal | Emblem bezel": 22.500004,
+      "Pedestal | Emblem bezel.001": 112.500007,
+      "Pedestal | Emblem bezel.002": 202.500004,
+      "Pedestal | Emblem bezel.003": 292.500003
+    },
+    "border_islands_per_face": {
+      "22.5": 4,
+      "67.5": 4,
+      "112.5": 4,
+      "157.5": 4,
+      "202.5": 4,
+      "247.5": 4,
+      "292.5": 4,
+      "337.5": 4
+    },
+    "ribs": {
+      "vertical_count": 8,
+      "foot_gusset_count": 8
+    },
+    "duplicate_world_triangle_count": 0,
+    "field_overlap_pairs": {
+      "Pedestal | Teal enamel panels_vs_Pedestal | Stone recessed panels": 0,
+      "Pedestal | Teal enamel panels_vs_Pedestal | Raised stone tablets": 0,
+      "Pedestal | Stone recessed panels_vs_Pedestal | Raised stone tablets": 0
+    },
+    "coplanar_front_overlap_pairs": []
+  },
+  "checks": [
+    {
+      "check": "Stage 1.2 is checked against the approved Stage 1.1 baseline",
+      "pass": true,
+      "detail": "baseline source SHA-256 50a8c46a0314b2e2dcb9356db511ae3f553f9ca66dbac058dbef72fee71da0b6"
+    },
+    {
+      "check": "the saved Stage 1.2 source matches its build report",
+      "pass": true,
+      "detail": "source SHA-256 5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd; report 5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd"
+    },
+    {
+      "check": "the Stage 1.2 build report passed",
+      "pass": true,
+      "detail": "13 build checks, all passed: True"
+    },
+    {
+      "check": "Stage 1 and Stage 1.1 sources remain byte-unchanged",
+      "pass": true,
+      "detail": {
+        "Stage 1": "bfd78b30134c61b81e06ecd1bc452e99f08b48bf993d82602e749625937fa8fb",
+        "Stage 1.1": "50a8c46a0314b2e2dcb9356db511ae3f553f9ca66dbac058dbef72fee71da0b6"
+      }
+    },
+    {
+      "check": "foundation footprint is 3.500 x 3.500 m",
+      "pass": true,
+      "detail": "measured 3.500031 x 3.500031 m"
+    },
+    {
+      "check": "foundation elevation is 0.000-0.720 m",
+      "pass": true,
+      "detail": "measured 0.000000-0.720000 m"
+    },
+    {
+      "check": "pedestal footprint is 2.960 x 2.960 m",
+      "pass": true,
+      "detail": "measured 2.959947 x 2.959947 m"
+    },
+    {
+      "check": "pedestal elevation is 0.720-2.710 m",
+      "pass": true,
+      "detail": "measured 0.720000-2.710000 m"
+    },
+    {
+      "check": "foundation flat-to-flat width remains 3.234 m",
+      "pass": true,
+      "detail": "vertex-to-vertex 3.500031 m gives flat-to-flat 3.233607 m"
+    },
+    {
+      "check": "monument height remains 5.500 m",
+      "pass": true,
+      "detail": "highest temporary/asset point 5.500000 m"
+    },
+    {
+      "check": "temporary mosaic remains 7.000 m across",
+      "pass": true,
+      "detail": "measured 7.000000 x 7.000000 m"
+    },
+    {
+      "check": "human reference remains 1.800 m tall",
+      "pass": true,
+      "detail": "measured 1.800000 m"
+    },
+    {
+      "check": "temporary globe remains centred at Z 4.080 m with 1.880 m diameter",
+      "pass": true,
+      "detail": "centre (0.000000, 0.000000, 4.080000), diameter 1.880000 m"
+    },
+    {
+      "check": "foundation origin remains at (0.000, 0.000, 0.000)",
+      "pass": true,
+      "detail": "measured [0.0, 0.0, 0.0]"
+    },
+    {
+      "check": "pedestal origin remains at (0.000, 0.000, 0.720)",
+      "pass": true,
+      "detail": "measured [0.0, 0.0, 0.72]"
+    },
+    {
+      "check": "armillary origin remains at (0.000, 0.000, 2.650)",
+      "pass": true,
+      "detail": "measured [0.0, 0.0, 2.65]"
+    },
+    {
+      "check": "pedestal still seats on the foundation at 0.720 m",
+      "pass": true,
+      "detail": "pedestal base minus foundation top = 0.000000 m"
+    },
+    {
+      "check": "armillary spindle still seats 0.060 m into the bearing",
+      "pass": true,
+      "detail": "bearing top minus spindle base = 0.060000 m"
+    },
+    {
+      "check": "asset meshes remain parented to their origin empties",
+      "pass": true,
+      "detail": "all 37 meshes parented"
+    },
+    {
+      "check": "foundation contains exactly the four structural meshes",
+      "pass": true,
+      "detail": "foundation meshes: ['Foundation | Brass cornice band', 'Foundation | Brass lower band', 'Foundation | Octagonal plinth', 'Foundation | Top bronze keys']"
+    },
+    {
+      "check": "all nine applied foundation ornaments are absent",
+      "pass": true,
+      "detail": "removed objects: 9; any present: []"
+    },
+    {
+      "check": "no replacement symbol, inscription or panel object was added to the foundation",
+      "pass": true,
+      "detail": "foundation object names: ['Foundation | Brass cornice band', 'Foundation | Brass lower band', 'Foundation | Octagonal plinth', 'Foundation | Top bronze keys']"
+    },
+    {
+      "check": "foundation plinth remains one closed, outward, non-degenerate solid",
+      "pass": true,
+      "detail": "boundary=0 non-manifold=0 degenerate=0 duplicate=0 islands=1 inward=0"
+    },
+    {
+      "check": "foundation plinth uses limestone only on every face",
+      "pass": true,
+      "detail": "slots: ['MN | Limestone']; material indices: {0: 1086}"
+    },
+    {
+      "check": "foundation plinth shades continuously, with no panel-perimeter seam",
+      "pass": true,
+      "detail": "flat-shaded faces=0; sharp edges=0"
+    },
+    {
+      "check": "foundation plinth UVs remain inside 0-1 with usable area",
+      "pass": true,
+      "detail": "U 0.003601-0.992352; V 0.003601-0.996399; UV area 0.243322; zero-area faces 0"
+    },
+    {
+      "check": "all eight foundation faces are continuous flush limestone",
+      "pass": true,
+      "detail": "per-face maximum radial error and minimum normal alignment: [(22.5, 5.9e-07, 0.99999993), (67.5, 4.7e-07, 0.99999982), (112.5, 4.7e-07, 0.99999982), (157.5, 5.4e-07, 0.99999987), (202.5, 5.9e-07, 0.99999991), (247.5, 4.7e-07, 0.99999988), (292.5, 4.7e-07, 0.99999988), (337.5, 5.4e-07, 0.99999987)]"
+    },
+    {
+      "check": "no unfinished recess or cavity face remains",
+      "pass": true,
+      "detail": "residual cavity faces: [{'face_angle_deg': 22.5, 'residual_cavity_faces': 0}, {'face_angle_deg': 67.5, 'residual_cavity_faces': 0}, {'face_angle_deg': 112.5, 'residual_cavity_faces': 0}, {'face_angle_deg': 157.5, 'residual_cavity_faces': 0}, {'face_angle_deg': 202.5, 'residual_cavity_faces': 0}, {'face_angle_deg': 247.5, 'residual_cavity_faces': 0}, {'face_angle_deg': 292.5, 'residual_cavity_faces': 0}, {'face_angle_deg': 337.5, 'residual_cavity_faces': 0}]"
+    },
+    {
+      "check": "all eight former panel openings are capped with flush limestone",
+      "pass": true,
+      "detail": "cap triangles per face: [{'face_angle_deg': 22.5, 'cap_triangles': 4, 'expected_cap_triangles': 4}, {'face_angle_deg': 67.5, 'cap_triangles': 34, 'expected_cap_triangles': 34}, {'face_angle_deg': 112.5, 'cap_triangles': 34, 'expected_cap_triangles': 34}, {'face_angle_deg': 157.5, 'cap_triangles': 4, 'expected_cap_triangles': 4}, {'face_angle_deg': 202.5, 'cap_triangles': 4, 'expected_cap_triangles': 4}, {'face_angle_deg': 247.5, 'cap_triangles': 34, 'expected_cap_triangles': 34}, {'face_angle_deg': 292.5, 'cap_triangles': 34, 'expected_cap_triangles': 34}, {'face_angle_deg': 337.5, 'cap_triangles': 4, 'expected_cap_triangles': 4}]"
+    },
+    {
+      "check": "the eight foundation faces carry consistent flush limestone areas",
+      "pass": true,
+      "detail": "face-plane areas: [{'face_angle_deg': 22.5, 'limestone_face_area_m2': 0.38819082}, {'face_angle_deg': 67.5, 'limestone_face_area_m2': 0.38910827}, {'face_angle_deg': 112.5, 'limestone_face_area_m2': 0.38910836}, {'face_angle_deg': 157.5, 'limestone_face_area_m2': 0.38819082}, {'face_angle_deg': 202.5, 'limestone_face_area_m2': 0.38819082}, {'face_angle_deg': 247.5, 'limestone_face_area_m2': 0.38910837}, {'face_angle_deg': 292.5, 'limestone_face_area_m2': 0.38910837}, {'face_angle_deg': 337.5, 'limestone_face_area_m2': 0.38819082}]"
+    },
+    {
+      "check": "foundation outer silhouette is unchanged within 2 mm",
+      "pass": true,
+      "detail": "max per-row silhouette delta 0.00000050 m over 37 rows"
+    },
+    {
+      "check": "foundation surface outside the former panels is unchanged within 2 mm",
+      "pass": true,
+      "detail": "max sampled radial delta away from panel centres 0.00000090 m"
+    },
+    {
+      "check": "foundation plinth dimensions and seating envelope are unchanged",
+      "pass": true,
+      "detail": "before {'min': [-1.750015, -1.750015, 0.0], 'max': [1.750015, 1.750015, 0.72], 'size': [3.500031, 3.500031, 0.72]}; after {'min': [-1.750015, -1.750015, 0.0], 'max': [1.750015, 1.750015, 0.72], 'size': [3.500031, 3.500031, 0.72]}"
+    },
+    {
+      "check": "Foundation | Brass cornice band is preserved exactly",
+      "pass": true,
+      "detail": "mesh and world fingerprint match Stage 1.1"
+    },
+    {
+      "check": "Foundation | Brass lower band is preserved exactly",
+      "pass": true,
+      "detail": "mesh and world fingerprint match Stage 1.1"
+    },
+    {
+      "check": "both brass inlay bands are continuous through 360 degrees",
+      "pass": true,
+      "detail": "band continuity samples: [{'band': 'Foundation | Brass cornice band', 'z': 0.663, 'misses': []}, {'band': 'Foundation | Brass cornice band', 'z': 0.666, 'misses': []}, {'band': 'Foundation | Brass cornice band', 'z': 0.669, 'misses': []}, {'band': 'Foundation | Brass lower band', 'z': 0.175, 'misses': []}, {'band': 'Foundation | Brass lower band', 'z': 0.178, 'misses': []}, {'band': 'Foundation | Brass lower band', 'z': 0.181, 'misses': []}]"
+    },
+    {
+      "check": "all eight structural bronze keys are preserved",
+      "pass": true,
+      "detail": "8 key islands at [0.0, 45.0, 90.0, 135.0, 180.0, 225.0, 270.0, 315.0]; Z 0.7125-0.7185 m; fingerprint match"
+    },
+    {
+      "check": "all 33 pedestal meshes are byte-identical to Stage 1.1",
+      "pass": true,
+      "detail": "33 pedestal meshes, changed: []"
+    },
+    {
+      "check": "pedestal still has eight indexed faces with the four-decorated / four-plain alternation",
+      "pass": true,
+      "detail": "sequence: ['decorated', 'plain', 'decorated', 'plain', 'decorated', 'plain', 'decorated', 'plain']; decorated [1, 3, 5, 7]; plain [2, 4, 6, 8]"
+    },
+    {
+      "check": "pedestal still carries one emblem and one bezel on each decorated face",
+      "pass": true,
+      "detail": "emblems: {'Pedestal | Meridian emblem': 22.5, 'Pedestal | Meridian emblem.001': 112.5, 'Pedestal | Meridian emblem.002': 202.5, 'Pedestal | Meridian emblem.003': 292.5}; bezels: {'Pedestal | Emblem bezel': 22.5, 'Pedestal | Emblem bezel.001': 112.5, 'Pedestal | Emblem bezel.002': 202.5, 'Pedestal | Emblem bezel.003': 292.5}"
+    },
+    {
+      "check": "pedestal still has 32 brass border islands, 8 ribs and 8 foot gussets",
+      "pass": true,
+      "detail": "border islands=32 per face={'22.5': 4, '67.5': 4, '112.5': 4, '157.5': 4, '202.5': 4, '247.5': 4, '292.5': 4, '337.5': 4}; vertical ribs=8; foot gussets=8"
+    },
+    {
+      "check": "no duplicate world-space pedestal panel or emblem triangles",
+      "pass": true,
+      "detail": "0 duplicate triangle(s)"
+    },
+    {
+      "check": "pedestal panel fields still do not overlap",
+      "pass": true,
+      "detail": {
+        "Pedestal | Teal enamel panels_vs_Pedestal | Stone recessed panels": 0,
+        "Pedestal | Teal enamel panels_vs_Pedestal | Raised stone tablets": 0,
+        "Pedestal | Stone recessed panels_vs_Pedestal | Raised stone tablets": 0
+      }
+    },
+    {
+      "check": "no artifact-prone coplanar decorative front surfaces remain on the pedestal",
+      "pass": true,
+      "detail": "0 coplanar front-overlap triangle pair(s)"
+    },
+    {
+      "check": "asset mesh topology remains closed, unique and non-degenerate",
+      "pass": true,
+      "detail": "degenerate=0 duplicate=0 boundary=0 non-manifold=0"
+    },
+    {
+      "check": "all connected asset mesh islands have outward normals",
+      "pass": true,
+      "detail": "422 islands checked, 0 inverted"
+    },
+    {
+      "check": "all asset meshes have usable UVs inside 0-1",
+      "pass": true,
+      "detail": "without UV=0 out-of-bounds=0 zero-area=0"
+    },
+    {
+      "check": "asset meshes still have applied modifiers and unit scale",
+      "pass": true,
+      "detail": "with modifiers=0 bad scale=0"
+    },
+    {
+      "check": "all asset material slots resolve",
+      "pass": true,
+      "detail": "objects with empty slot=0"
+    },
+    {
+      "check": "all six palette materials keep their Stage 1.1 shader properties",
+      "pass": true,
+      "detail": "6 asset materials: [{'name': 'MN | Aged bronze', 'users': 25, 'shader_unchanged': True}, {'name': 'MN | Antique brass', 'users': 25, 'shader_unchanged': True}, {'name': 'MN | Bearing race', 'users': 2, 'shader_unchanged': True}, {'name': 'MN | Limestone', 'users': 11, 'shader_unchanged': True}, {'name': 'MN | Limestone recess', 'users': 2, 'shader_unchanged': True}, {'name': 'MN | Meridian teal', 'users': 2, 'shader_unchanged': True}]"
+    },
+    {
+      "check": "the limestone-recess palette material remains available",
+      "pass": true,
+      "detail": "users: 2"
+    },
+    {
+      "check": "the file still contains the six palette materials and 17 material datablocks",
+      "pass": true,
+      "detail": "17 material datablocks; asset materials present: ['MN | Aged bronze', 'MN | Antique brass', 'MN | Bearing race', 'MN | Limestone', 'MN | Limestone recess', 'MN | Meridian teal']"
+    },
+    {
+      "check": "no object was added, renamed or lost beyond the nine removed ornaments",
+      "pass": true,
+      "detail": "missing: []; extra: []"
+    },
+    {
+      "check": "pedestal, temporary context, cameras, lights and review geometry are unchanged",
+      "pass": true,
+      "detail": "changed: none"
+    },
+    {
+      "check": "collections are unchanged except for the removed foundation ornaments",
+      "pass": true,
+      "detail": "changes: none"
+    },
+    {
+      "check": "review and asset scene settings are unchanged",
+      "pass": true,
+      "detail": "changes: none"
+    },
+    {
+      "check": "no temporary build objects remain in the file",
+      "pass": true,
+      "detail": "total objects: 108"
+    },
+    {
+      "check": "Stage 1.2 counts match the verified structural result",
+      "pass": true,
+      "detail": {
+        "total_objects": 108,
+        "asset_mesh_objects": 37,
+        "foundation_mesh_objects": 4,
+        "pedestal_mesh_objects": 33,
+        "asset_vertices": 30368,
+        "asset_triangles": 59104,
+        "foundation_vertices": 1992,
+        "foundation_triangles": 3948,
+        "pedestal_vertices": 28376,
+        "pedestal_triangles": 55156,
+        "plinth_vertices": 1096,
+        "plinth_polygons": 1086,
+        "plinth_triangles": 2188
+      }
+    },
+    {
+      "check": "triangle reduction is fully accounted for",
+      "pass": true,
+      "detail": {
+        "asset_total": 18272,
+        "foundation_total": 18272,
+        "pedestal_total": 0,
+        "removed_ornaments": 16560,
+        "plinth_cavity_and_caps": 1712
+      }
+    },
+    {
+      "check": "vertex reduction is fully accounted for",
+      "pass": true,
+      "detail": {
+        "asset_vertices": 9720,
+        "foundation_vertices": 9720,
+        "pedestal_vertices": 0
+      }
+    },
+    {
+      "check": "foundation and pedestal bounds remain within the 2 mm tolerance",
+      "pass": true,
+      "detail": "foundation {'min': [-1.750015, -1.750015, 0.0], 'max': [1.750015, 1.750015, 0.72], 'size': [3.500031, 3.500031, 0.72]}; pedestal {'min': [-1.479973, -1.479973, 0.72], 'max': [1.479973, 1.479973, 2.71], 'size': [2.959947, 2.959947, 1.99]}"
+    },
+    {
+      "check": "intersections remain limited to the intended seating and spindle socket",
+      "pass": true,
+      "detail": {
+        "foundation_vs_pedestal": 176,
+        "foundation_vs_mosaic": 0,
+        "pedestal_vs_armillary": 248,
+        "pedestal_vs_mosaic": 0,
+        "armillary_vs_mosaic": 0
+      }
+    },
+    {
+      "check": "asset and review scenes still exist",
+      "pass": true,
+      "detail": "scenes: Meridian Nexus | Asset, Meridian Nexus | Review"
+    },
+    {
+      "check": "asset scene still exposes foundation and pedestal only",
+      "pass": true,
+      "detail": "asset scene children: ['01 | Foundation', '02 | Pedestal']"
+    },
+    {
+      "check": "asset scene remains metric with unit scale 1.0",
+      "pass": true,
+      "detail": "system=METRIC scale_length=1.0"
+    },
+    {
+      "check": "source compass collection remains hidden",
+      "pass": true,
+      "detail": "hide_render=True hide_viewport=True"
+    }
+  ],
+  "passed": true
+}

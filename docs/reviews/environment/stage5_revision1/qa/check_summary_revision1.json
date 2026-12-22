@@ -1,0 +1,351 @@
+{
+  "stage": 5,
+  "revision": 1,
+  "generated": "2026-12-13T18:48:12.835001+00:00",
+  "mode": "full",
+  "blend": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5_revision1.blend",
+    "sha256": "139b89f87968f150e3166fe5e296664c89051354dd0ef04a57c57c4e9ea6f658",
+    "bytes": 3453549
+  },
+  "source": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+    "sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98"
+  },
+  "counts": {
+    "collection_objects": 53,
+    "collection_meshes": 45,
+    "collection_empties": 8,
+    "new_shells": 4,
+    "new_cores": 4
+  },
+  "checks": [
+    {
+      "check": "source.hash",
+      "pass": true,
+      "detail": {
+        "source": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+        "sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98"
+      }
+    },
+    {
+      "check": "build.summary",
+      "pass": true,
+      "detail": {
+        "path": "review/stage5_revision1/qa/build_summary_revision1.json",
+        "checks": 9,
+        "source_sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98"
+      }
+    },
+    {
+      "check": "preservation.fingerprints",
+      "pass": true,
+      "detail": {
+        "objects_compared": 138,
+        "objects_passed": 138,
+        "object_errors": [],
+        "materials_compared": 16,
+        "material_errors": [],
+        "images_compared": 17,
+        "image_errors": [],
+        "unused_images_not_saved": [],
+        "migrated_socket_values": [],
+        "pass": true
+      }
+    },
+    {
+      "check": "old_bodies.removed",
+      "pass": true,
+      "detail": {
+        "objects": [],
+        "materials": [],
+        "images": []
+      }
+    },
+    {
+      "check": "revision.counts",
+      "pass": true,
+      "detail": {
+        "collection_objects": 53,
+        "collection_meshes": 45,
+        "collection_empties": 8,
+        "new_shells": 4,
+        "new_cores": 4
+      }
+    },
+    {
+      "check": "elements.centers",
+      "pass": true,
+      "detail": {
+        "Fire": [
+          -1.20245802,
+          -0.26036501,
+          4.68302202
+        ],
+        "Frost": [
+          1.20245802,
+          0.26036501,
+          3.47697711
+        ],
+        "Nature": [
+          -0.65175498,
+          0.62905002,
+          3.05197096
+        ],
+        "Arcane": [
+          0.65175498,
+          -0.62905002,
+          5.10802889
+        ]
+      }
+    },
+    {
+      "check": "elements.parenting",
+      "pass": true,
+      "detail": {
+        "Fire": "MN5 | Element | Fire | Fixed pivot",
+        "Frost": "MN5 | Element | Frost | Fixed pivot",
+        "Nature": "MN5 | Element | Nature | Fixed pivot",
+        "Arcane": "MN5 | Element | Arcane | Fixed pivot"
+      }
+    },
+    {
+      "check": "elements.shell_geometry",
+      "pass": true,
+      "detail": {
+        "diameter_m": 0.38,
+        "count": 4
+      }
+    },
+    {
+      "check": "elements.core_envelope",
+      "pass": true,
+      "detail": {
+        "Fire": {
+          "max_radius_m": 0.14939943,
+          "core_shell_gap_m": 0.04043886
+        },
+        "Frost": {
+          "max_radius_m": 0.15330661,
+          "core_shell_gap_m": 0.03649766
+        },
+        "Nature": {
+          "max_radius_m": 0.16000003,
+          "core_shell_gap_m": 0.02965828
+        },
+        "Arcane": {
+          "max_radius_m": 0.15139736,
+          "core_shell_gap_m": 0.03819015
+        }
+      }
+    },
+    {
+      "check": "elements.mount_engagement",
+      "pass": true,
+      "detail": {
+        "Fire": {
+          "overlaps": {
+            "claw setting": 148,
+            "mount shoe": 71,
+            "mount arm": 83
+          },
+          "forbidden": [],
+          "core_forbidden": []
+        },
+        "Frost": {
+          "overlaps": {
+            "claw setting": 146,
+            "mount shoe": 71,
+            "mount arm": 86
+          },
+          "forbidden": [],
+          "core_forbidden": []
+        },
+        "Nature": {
+          "overlaps": {
+            "claw setting": 148,
+            "mount shoe": 0,
+            "mount arm": 0
+          },
+          "forbidden": [],
+          "core_forbidden": []
+        },
+        "Arcane": {
+          "overlaps": {
+            "claw setting": 148,
+            "mount shoe": 0,
+            "mount arm": 0
+          },
+          "forbidden": [],
+          "core_forbidden": []
+        }
+      }
+    },
+    {
+      "check": "elements.topology_static",
+      "pass": true,
+      "detail": {
+        "meshes": 8
+      }
+    },
+    {
+      "check": "elements.ray_visibility",
+      "pass": true,
+      "detail": {
+        "shells": 4,
+        "cores": 4
+      }
+    },
+    {
+      "check": "elements.materials",
+      "pass": true,
+      "detail": {
+        "glass": "MN5R | Containment glass",
+        "energy_materials": 19
+      }
+    },
+    {
+      "check": "materials.glass",
+      "pass": true,
+      "detail": {
+        "material": "MN5R | Containment glass"
+      }
+    },
+    {
+      "check": "materials.energy",
+      "pass": true,
+      "detail": {
+        "materials": 19
+      }
+    },
+    {
+      "check": "materials.energy_no_image_textures",
+      "pass": true,
+      "detail": {
+        "materials": 19
+      }
+    },
+    {
+      "check": "materials.identity_palette",
+      "pass": true,
+      "detail": {
+        "Fire": [
+          1.0,
+          0.48,
+          0.015
+        ],
+        "Frost": [
+          0.15,
+          0.55,
+          1.0
+        ],
+        "Nature": [
+          0.2,
+          0.9,
+          0.04
+        ],
+        "Arcane": [
+          0.1,
+          0.01,
+          0.6
+        ]
+      }
+    },
+    {
+      "check": "motion.study",
+      "pass": true,
+      "detail": {
+        "path": "review/stage5_revision1/qa/motion_study_revision1.json",
+        "pass": true,
+        "step_deg": 15.0,
+        "minimums": {
+          "body_clearance_m": 0.026136,
+          "mount_clearance_m": 0.127159,
+          "trunnion_clearance_m": 0.004
+        }
+      }
+    },
+    {
+      "check": "package.renders",
+      "pass": true,
+      "detail": {
+        "renders": 13,
+        "resolution": [
+          1200,
+          1200
+        ],
+        "samples": 48
+      }
+    },
+    {
+      "check": "package.before_renders",
+      "pass": true,
+      "detail": {
+        "renders": 2,
+        "resolution": [
+          1200,
+          1200
+        ]
+      }
+    },
+    {
+      "check": "package.comparison",
+      "pass": true,
+      "detail": {
+        "path": "review/stage5_revision1/renders/14_before_after_orb_revision.png",
+        "size": [
+          2472,
+          2770
+        ],
+        "mode": "RGB",
+        "bytes": 4869358,
+        "sha256": "c633b891fd947a33f09bda08d3e5d0a434e233b53b27fa87b946704e03e022c8"
+      }
+    },
+    {
+      "check": "package.contact_sheet",
+      "pass": true,
+      "detail": {
+        "path": "review/stage5_revision1/contact_sheets/00_stage5_revision1_contact_sheet.png",
+        "size": [
+          1610,
+          1996
+        ],
+        "mode": "RGB",
+        "bytes": 2028014,
+        "sha256": "717f6ce290040d6fc32c706c69d3512a6b19f74b8469889f4c12923577bce440"
+      }
+    },
+    {
+      "check": "package.documents",
+      "pass": true,
+      "detail": {
+        "documents": [
+          "review/stage5_revision1/README.md",
+          "docs/production_status.md",
+          "docs/reviews/meridian_nexus/README.md"
+        ]
+      }
+    },
+    {
+      "check": "package.document_content",
+      "pass": true,
+      "detail": {
+        "revision_readme_pending": true,
+        "revision_readme_not_authorized": true,
+        "revision_readme_query": true,
+        "production_stage5_revision1": true,
+        "production_pending": true,
+        "review_stage5_revision1": true,
+        "review_armillary_approved": true
+      }
+    }
+  ],
+  "failed": [],
+  "pass": true,
+  "limits": [
+    "Headless geometry and package checks cannot establish visual quality or human acceptance.",
+    "The glass is a single thin-walled surface, not a modelled wall thickness.",
+    "Emission is static and hidden from diffuse and shadow rays; it is a review-presentation choice, not exported game lighting."
+  ]
+}

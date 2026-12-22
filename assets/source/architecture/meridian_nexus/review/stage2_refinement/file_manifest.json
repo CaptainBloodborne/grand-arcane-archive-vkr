@@ -1,0 +1,631 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_file_manifest_v1",
+  "generated_utc": "2026-12-12T20:49:09.193481+00:00",
+  "file_count": 99,
+  "groups": {
+    "Stage 2 approved source (unchanged)": {
+      "count": 1,
+      "bytes": 1785660
+    },
+    "Refinement working copies": {
+      "count": 4,
+      "bytes": 7257906
+    },
+    "Authoring, build, render and QA scripts": {
+      "count": 6,
+      "bytes": 145065
+    },
+    "Candidate sources, atlases and review data": {
+      "count": 25,
+      "bytes": 4012873
+    },
+    "High-resolution candidate renders": {
+      "count": 30,
+      "bytes": 106092258
+    },
+    "Contact sheets": {
+      "count": 18,
+      "bytes": 140111156
+    },
+    "Candidate texture sets": {
+      "count": 15,
+      "bytes": 4079293
+    }
+  },
+  "files": [
+    {
+      "group": "Stage 2 approved source (unchanged)",
+      "path": "meridian_nexus_stage2.blend",
+      "bytes": 1785660,
+      "sha256": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d"
+    },
+    {
+      "group": "Refinement working copies",
+      "path": "meridian_nexus_stage2_refinement.blend",
+      "bytes": 1814438,
+      "sha256": "b64bef97c4e28606353201916426aa9744e631bea2227b6cb81abc417b3f8c71"
+    },
+    {
+      "group": "Refinement working copies",
+      "path": "meridian_nexus_stage2_refinement_c1_smooth.blend",
+      "bytes": 1814786,
+      "sha256": "3911407a4768c572d16c659c962323eea81932dcacb821a9ebc3b07abb1714b3"
+    },
+    {
+      "group": "Refinement working copies",
+      "path": "meridian_nexus_stage2_refinement_c2_balanced.blend",
+      "bytes": 1813896,
+      "sha256": "ba36773641789bf8648103b59f0bb9f961c84723fb92f3ffc2a9aed7ca0af952"
+    },
+    {
+      "group": "Refinement working copies",
+      "path": "meridian_nexus_stage2_refinement_c3_rich.blend",
+      "bytes": 1814786,
+      "sha256": "a7b6d9aefae42238bef2bddec9fc73e5b317d14f6398c2f12ec3af016b799482"
+    },
+    {
+      "group": "Authoring, build, render and QA scripts",
+      "path": "author_stage2_refinement_constellations.py",
+      "bytes": 20707,
+      "sha256": "c89bd5da2fc1232cb88f8b88dbef35dbaebab36d302e91579663d8663a4ab9a1"
+    },
+    {
+      "group": "Authoring, build, render and QA scripts",
+      "path": "build_celestial_atlas_stage2_refinement.py",
+      "bytes": 34150,
+      "sha256": "d0e8eddff14d5b450b255bf8d80ba9ef772678465f4fced9f8ba4ba92a4dc28a"
+    },
+    {
+      "group": "Authoring, build, render and QA scripts",
+      "path": "build_stage2_refinement_blend.py",
+      "bytes": 8062,
+      "sha256": "129188685ef6e47a7533ccd843a9920e359f80ad30c14559c3b11fe3b059685d"
+    },
+    {
+      "group": "Authoring, build, render and QA scripts",
+      "path": "render_review_stage2_refinement.py",
+      "bytes": 15101,
+      "sha256": "546becef4d19dc1af8de2b5390c09beea0a35385237f21323a5d44cd507a6c38"
+    },
+    {
+      "group": "Authoring, build, render and QA scripts",
+      "path": "check_stage2_refinement.py",
+      "bytes": 49860,
+      "sha256": "72c30c666ecbe7f77edebdf6cb1602fa3cf660d8ca86612ab2a38f353ca52fd0"
+    },
+    {
+      "group": "Authoring, build, render and QA scripts",
+      "path": "validate_stage2_refinement_package.py",
+      "bytes": 17185,
+      "sha256": "e47eae317a6f775cf4192df20c24d6d829fd7a512ffcb54b97864aa26c0cb5c3"
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/TECHNICAL_REPORT.md",
+      "bytes": 16205,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_01_smooth/atlas_annotated.png",
+      "bytes": 333424,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_01_smooth/constellations.json",
+      "bytes": 18624,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_01_smooth/flattened_atlas.png",
+      "bytes": 727899,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_01_smooth/flattened_emission_mask.png",
+      "bytes": 257666,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_01_smooth/texture_accounting.json",
+      "bytes": 8693,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_02_balanced/atlas_annotated.png",
+      "bytes": 312984,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_02_balanced/constellations.json",
+      "bytes": 22597,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_02_balanced/flattened_atlas.png",
+      "bytes": 659510,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_02_balanced/flattened_emission_mask.png",
+      "bytes": 187943,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_02_balanced/texture_accounting.json",
+      "bytes": 9313,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_03_rich/atlas_annotated.png",
+      "bytes": 327755,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_03_rich/constellations.json",
+      "bytes": 29013,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_03_rich/flattened_atlas.png",
+      "bytes": 691940,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_03_rich/flattened_emission_mask.png",
+      "bytes": 210285,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/candidate_03_rich/texture_accounting.json",
+      "bytes": 10704,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/file_manifest.json",
+      "bytes": 22324,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/package_validation.json",
+      "bytes": 25111,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/qa/meridian_nexus_stage2_refinement_c1_smooth_qa.json",
+      "bytes": 24941,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/qa/meridian_nexus_stage2_refinement_c2_balanced_qa.json",
+      "bytes": 24957,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/qa/meridian_nexus_stage2_refinement_c3_rich_qa.json",
+      "bytes": 24925,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/qa/meridian_nexus_stage2_refinement_qa.json",
+      "bytes": 24921,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/qa_stage2_refinement.json",
+      "bytes": 1820,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/refinement_texture_summary.json",
+      "bytes": 35871,
+      "sha256": null
+    },
+    {
+      "group": "Candidate sources, atlases and review data",
+      "path": "review/stage2_refinement/render_manifest.json",
+      "bytes": 3448,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/01_full_monument_three_quarter.png",
+      "bytes": 3779812,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/02_full_monument_front_orthographic.png",
+      "bytes": 3702604,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/03_globe_isolated_front.png",
+      "bytes": 3365452,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/04_globe_isolated_three_quarter.png",
+      "bytes": 3331791,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/05_globe_isolated_rear.png",
+      "bytes": 3359972,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/06_constellation_closeup.png",
+      "bytes": 3490707,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/07_full_monument_5m.png",
+      "bytes": 3748932,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/08_full_monument_10m.png",
+      "bytes": 3640504,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/09_full_monument_15m.png",
+      "bytes": 3649945,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_01_smooth/10_surface_detail.png",
+      "bytes": 3281335,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/01_full_monument_three_quarter.png",
+      "bytes": 3775110,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/02_full_monument_front_orthographic.png",
+      "bytes": 3703684,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/03_globe_isolated_front.png",
+      "bytes": 3374276,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/04_globe_isolated_three_quarter.png",
+      "bytes": 3328971,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/05_globe_isolated_rear.png",
+      "bytes": 3371421,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/06_constellation_closeup.png",
+      "bytes": 3497484,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/07_full_monument_5m.png",
+      "bytes": 3750585,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/08_full_monument_10m.png",
+      "bytes": 3641068,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/09_full_monument_15m.png",
+      "bytes": 3648447,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_02_balanced/10_surface_detail.png",
+      "bytes": 3280864,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/01_full_monument_three_quarter.png",
+      "bytes": 3775246,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/02_full_monument_front_orthographic.png",
+      "bytes": 3703963,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/03_globe_isolated_front.png",
+      "bytes": 3370936,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/04_globe_isolated_three_quarter.png",
+      "bytes": 3330058,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/05_globe_isolated_rear.png",
+      "bytes": 3373135,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/06_constellation_closeup.png",
+      "bytes": 3496611,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/07_full_monument_5m.png",
+      "bytes": 3749335,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/08_full_monument_10m.png",
+      "bytes": 3640323,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/09_full_monument_15m.png",
+      "bytes": 3648285,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution candidate renders",
+      "path": "review/stage2_refinement/renders/candidate_03_rich/10_surface_detail.png",
+      "bytes": 3281402,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_01_full_monument_three_quarter.png",
+      "bytes": 2877831,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_02_full_monument_front_orthographic.png",
+      "bytes": 2898088,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_03_globe_isolated_front.png",
+      "bytes": 3653525,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_04_globe_isolated_three_quarter.png",
+      "bytes": 3640248,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_05_globe_isolated_rear.png",
+      "bytes": 3640252,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_06_constellation_closeup.png",
+      "bytes": 3610749,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_07_full_monument_5m.png",
+      "bytes": 2773562,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_08_full_monument_10m.png",
+      "bytes": 2665967,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_09_full_monument_15m.png",
+      "bytes": 2677607,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/comparison_10_surface_detail.png",
+      "bytes": 2180448,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_atlas_comparison.png",
+      "bytes": 745307,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_candidate_01_smooth.png",
+      "bytes": 17159795,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_candidate_01_smooth_large.png",
+      "bytes": 13775823,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_candidate_02_balanced.png",
+      "bytes": 17214774,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_candidate_02_balanced_large.png",
+      "bytes": 13823467,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_candidate_03_rich.png",
+      "bytes": 17186596,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_candidate_03_rich_large.png",
+      "bytes": 13799235,
+      "sha256": null
+    },
+    {
+      "group": "Contact sheets",
+      "path": "review/stage2_refinement/contact_sheets/contact_sheet_candidate_comparison.png",
+      "bytes": 15787882,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_01_smooth/globe_basecolor.png",
+      "bytes": 727899,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_01_smooth/globe_emission_mask.png",
+      "bytes": 257666,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_01_smooth/globe_metallic.png",
+      "bytes": 27746,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_01_smooth/globe_normal.png",
+      "bytes": 276279,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_01_smooth/globe_roughness.png",
+      "bytes": 153359,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_02_balanced/globe_basecolor.png",
+      "bytes": 659510,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_02_balanced/globe_emission_mask.png",
+      "bytes": 187943,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_02_balanced/globe_metallic.png",
+      "bytes": 22689,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_02_balanced/globe_normal.png",
+      "bytes": 266379,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_02_balanced/globe_roughness.png",
+      "bytes": 148727,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_03_rich/globe_basecolor.png",
+      "bytes": 691940,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_03_rich/globe_emission_mask.png",
+      "bytes": 210285,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_03_rich/globe_metallic.png",
+      "bytes": 25669,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_03_rich/globe_normal.png",
+      "bytes": 272732,
+      "sha256": null
+    },
+    {
+      "group": "Candidate texture sets",
+      "path": "textures/stage2_refinement/candidate_03_rich/globe_roughness.png",
+      "bytes": 150470,
+      "sha256": null
+    }
+  ]
+}

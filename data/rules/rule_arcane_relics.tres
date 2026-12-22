@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ShelfRule" format=3]
+
+[ext_resource type="Script" path="res://scripts/shelf_rule.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+property = 4
+value = 0
+custom_label = "Arcane Curiosities"
+required_category = 4
+check_category = true
+required_element = 4
+check_element = true
+min_rarity = 1
+check_min_rarity = false

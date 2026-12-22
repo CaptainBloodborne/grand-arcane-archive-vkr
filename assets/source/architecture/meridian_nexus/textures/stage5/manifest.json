@@ -1,0 +1,169 @@
+{
+  "stage": 5,
+  "source": "generate_stage5_textures.py",
+  "resolution": [
+    512,
+    512
+  ],
+  "encoding": "PNG RGB8",
+  "normal_convention": "OpenGL tangent space, +Y up",
+  "metallic_strategy": "constant 0.0 for all four polished minerals",
+  "records": [
+    {
+      "file": "fire_carnelian_basecolor.png",
+      "material": "MN5 | Fire carnelian",
+      "role": "base_color",
+      "colorspace": "sRGB",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "d8b75f78de2675ee1c4dda391064b9d48d64b58ae0fd824ff3a4fea5b4eccadd",
+      "bytes": 149353
+    },
+    {
+      "file": "fire_carnelian_roughness.png",
+      "material": "MN5 | Fire carnelian",
+      "role": "roughness",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "d19066c0738c8e6c47d5b00d15d638a17950814890b51308dd934cfb54871cbf",
+      "bytes": 32400
+    },
+    {
+      "file": "fire_carnelian_normal.png",
+      "material": "MN5 | Fire carnelian",
+      "role": "normal",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "b99ce0e1011f5c0f9c4a6467ba9ede0e1d5b8ed9ac6726854ecb38c6ee42d081",
+      "bytes": 122688
+    },
+    {
+      "file": "frost_quartz_basecolor.png",
+      "material": "MN5 | Frost quartz",
+      "role": "base_color",
+      "colorspace": "sRGB",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "015e0531b81fca9c61d6cdab275bd4cc3c559627a7652aedbdd14a2e31e5e6f5",
+      "bytes": 223349
+    },
+    {
+      "file": "frost_quartz_roughness.png",
+      "material": "MN5 | Frost quartz",
+      "role": "roughness",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "ddafdac698eb35658ffa379b15e8668a5c548bbc61c0c798ae4cf20fa15a6038",
+      "bytes": 30328
+    },
+    {
+      "file": "frost_quartz_normal.png",
+      "material": "MN5 | Frost quartz",
+      "role": "normal",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "2d7d96b7172778182f6e9b8d912c5ea778b8c7b3459883ae1ef121bf72508f76",
+      "bytes": 151034
+    },
+    {
+      "file": "nature_jade_basecolor.png",
+      "material": "MN5 | Nature jade",
+      "role": "base_color",
+      "colorspace": "sRGB",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "f48f0964a4144b3763863dde90d27ddfce75bf60e77763b61512be075894a295",
+      "bytes": 140638
+    },
+    {
+      "file": "nature_jade_roughness.png",
+      "material": "MN5 | Nature jade",
+      "role": "roughness",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "99d8ebdbd7c3a863b7c48c856c2f822f812a937dd6f8222404905b0645673598",
+      "bytes": 37700
+    },
+    {
+      "file": "nature_jade_normal.png",
+      "material": "MN5 | Nature jade",
+      "role": "normal",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "2b82d88770a0a0add9aa5ff627c51f714e49066f4c6337053ece0b8e8c16e397",
+      "bytes": 122261
+    },
+    {
+      "file": "arcane_fluorite_basecolor.png",
+      "material": "MN5 | Arcane fluorite",
+      "role": "base_color",
+      "colorspace": "sRGB",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "b76682a7b3973df26e9407d1e2c7d74a45390c3b46d213be8643268164441d23",
+      "bytes": 156678
+    },
+    {
+      "file": "arcane_fluorite_roughness.png",
+      "material": "MN5 | Arcane fluorite",
+      "role": "roughness",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "751879adc307d73da4c2256e283bbf810017714b33185124b912321df93bc4b9",
+      "bytes": 28798
+    },
+    {
+      "file": "arcane_fluorite_normal.png",
+      "material": "MN5 | Arcane fluorite",
+      "role": "normal",
+      "colorspace": "Non-Color",
+      "resolution": [
+        512,
+        512
+      ],
+      "metallic": 0.0,
+      "sha256": "3338ba5d410aa3f61930f0a9f710d323cbc79cc051df13571b487db1149a7ae2",
+      "bytes": 103343
+    }
+  ]
+}

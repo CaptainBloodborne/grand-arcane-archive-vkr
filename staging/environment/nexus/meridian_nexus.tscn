@@ -1,0 +1,280 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Basalt"]
+albedo_color = Color(0.135, 0.18, 0.20, 1)
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="Limestone"]
+albedo_color = Color(0.65, 0.59, 0.48, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="OldBrass"]
+albedo_color = Color(0.79, 0.55, 0.29, 1)
+metallic = 0.48
+roughness = 0.42
+
+[sub_resource type="StandardMaterial3D" id="PatinatedBronze"]
+albedo_color = Color(0.23, 0.41, 0.38, 1)
+metallic = 0.32
+roughness = 0.52
+
+[sub_resource type="StandardMaterial3D" id="DeepLapis"]
+albedo_color = Color(0.12, 0.30, 0.48, 1)
+metallic = 0.18
+roughness = 0.36
+
+[sub_resource type="StandardMaterial3D" id="Fire"]
+albedo_color = Color(0.87, 0.32, 0.17, 1)
+
+[sub_resource type="StandardMaterial3D" id="Nature"]
+albedo_color = Color(0.40, 0.68, 0.34, 1)
+
+[sub_resource type="StandardMaterial3D" id="Frost"]
+albedo_color = Color(0.49, 0.80, 0.90, 1)
+
+[sub_resource type="StandardMaterial3D" id="Arcane"]
+albedo_color = Color(0.68, 0.46, 0.80, 1)
+
+[sub_resource type="CylinderMesh" id="PavementRim"]
+material = SubResource("OldBrass")
+top_radius = 3.5
+bottom_radius = 3.5
+height = 0.004
+radial_segments = 64
+rings = 0
+cap_bottom = false
+
+[sub_resource type="CylinderMesh" id="PavementField"]
+material = SubResource("Basalt")
+top_radius = 3.39
+bottom_radius = 3.39
+height = 0.003
+radial_segments = 64
+rings = 0
+cap_bottom = false
+
+[sub_resource type="PrismMesh" id="CardinalRay"]
+material = SubResource("Limestone")
+size = Vector3(1.10, 1.99, 0.003)
+
+[sub_resource type="PrismMesh" id="OrdinalRay"]
+material = SubResource("PatinatedBronze")
+size = Vector3(0.96, 1.54, 0.003)
+
+[sub_resource type="CylinderMesh" id="FoundationBlock"]
+material = SubResource("Basalt")
+top_radius = 1.75
+bottom_radius = 1.75
+height = 0.72
+radial_segments = 8
+rings = 0
+
+[sub_resource type="ConvexPolygonShape3D" id="FoundationHull"]
+margin = 0.0
+points = PackedVector3Array(1.75, 0, 0, 1.23743687, 0, 1.23743687, 0, 0, 1.75, -1.23743687, 0, 1.23743687, -1.75, 0, 0, -1.23743687, 0, -1.23743687, 0, 0, -1.75, 1.23743687, 0, -1.23743687, 1.75, 0.72, 0, 1.23743687, 0.72, 1.23743687, 0, 0.72, 1.75, -1.23743687, 0.72, 1.23743687, -1.75, 0.72, 0, -1.23743687, 0.72, -1.23743687, 0, 0.72, -1.75, 1.23743687, 0.72, -1.23743687)
+
+[sub_resource type="CylinderMesh" id="Foot"]
+material = SubResource("Limestone")
+top_radius = 1.04
+bottom_radius = 1.48
+height = 0.33
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Rib"]
+material = SubResource("PatinatedBronze")
+top_radius = 0.20
+bottom_radius = 0.30
+height = 1.62
+radial_segments = 4
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Capital"]
+material = SubResource("OldBrass")
+top_radius = 0.31
+bottom_radius = 0.58
+height = 0.30
+radial_segments = 8
+rings = 0
+
+[sub_resource type="CylinderMesh" id="Spindle"]
+material = SubResource("PatinatedBronze")
+top_radius = 0.077
+bottom_radius = 0.077
+height = 2.83
+radial_segments = 12
+rings = 0
+
+[sub_resource type="SphereMesh" id="CelestialSphere"]
+material = SubResource("DeepLapis")
+radius = 0.94
+height = 1.88
+radial_segments = 48
+rings = 24
+
+[sub_resource type="TorusMesh" id="GlobeEquator"]
+material = SubResource("PatinatedBronze")
+inner_radius = 0.91
+outer_radius = 0.96
+rings = 64
+ring_segments = 8
+
+[sub_resource type="TorusMesh" id="GreatCircle"]
+material = SubResource("OldBrass")
+inner_radius = 1.32
+outer_radius = 1.42
+rings = 64
+ring_segments = 8
+
+[sub_resource type="SphereMesh" id="ElementSphere"]
+radius = 0.19
+height = 0.38
+radial_segments = 24
+rings = 12
+
+[node name="MeridianNexus" type="Node3D"]
+
+[node name="CompassMosaic" type="Node3D" parent="."]
+
+[node name="BrassPerimeter" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(0, 0.004, 0)
+cast_shadow = 0
+mesh = SubResource("PavementRim")
+
+[node name="SlateField" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(0, 0.0075, 0)
+cast_shadow = 0
+mesh = SubResource("PavementField")
+
+[node name="North" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(0, 0.0105, -2.29)
+rotation = Vector3(-1.57079633, 0, 0)
+cast_shadow = 0
+mesh = SubResource("CardinalRay")
+
+[node name="NorthEast" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(1.45, 0.0105, -1.45)
+rotation = Vector3(-1.57079633, -0.78539816, 0)
+cast_shadow = 0
+mesh = SubResource("OrdinalRay")
+
+[node name="East" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(2.29, 0.0105, 0)
+rotation = Vector3(-1.57079633, -1.57079633, 0)
+cast_shadow = 0
+mesh = SubResource("CardinalRay")
+
+[node name="SouthEast" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(1.45, 0.0105, 1.45)
+rotation = Vector3(-1.57079633, -2.35619449, 0)
+cast_shadow = 0
+mesh = SubResource("OrdinalRay")
+
+[node name="South" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(0, 0.0105, 2.29)
+rotation = Vector3(-1.57079633, 3.14159265, 0)
+cast_shadow = 0
+mesh = SubResource("CardinalRay")
+
+[node name="SouthWest" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(-1.45, 0.0105, 1.45)
+rotation = Vector3(-1.57079633, 2.35619449, 0)
+cast_shadow = 0
+mesh = SubResource("OrdinalRay")
+
+[node name="West" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(-2.29, 0.0105, 0)
+rotation = Vector3(-1.57079633, 1.57079633, 0)
+cast_shadow = 0
+mesh = SubResource("CardinalRay")
+
+[node name="NorthWest" type="MeshInstance3D" parent="CompassMosaic"]
+position = Vector3(-1.45, 0.0105, -1.45)
+rotation = Vector3(-1.57079633, 0.78539816, 0)
+cast_shadow = 0
+mesh = SubResource("OrdinalRay")
+
+[node name="Foundation" type="StaticBody3D" parent="."]
+
+[node name="OctagonalPlinth" type="MeshInstance3D" parent="Foundation"]
+position = Vector3(0, 0.36, 0)
+mesh = SubResource("FoundationBlock")
+
+[node name="SolidOctagon" type="CollisionShape3D" parent="Foundation"]
+shape = SubResource("FoundationHull")
+
+[node name="Pedestal" type="Node3D" parent="."]
+
+[node name="SplayedFoot" type="MeshInstance3D" parent="Pedestal"]
+position = Vector3(0, 0.885, 0)
+mesh = SubResource("Foot")
+
+[node name="WestRib" type="MeshInstance3D" parent="Pedestal"]
+position = Vector3(-0.50, 1.75, 0)
+rotation = Vector3(0, 0, -0.32)
+mesh = SubResource("Rib")
+
+[node name="EastRib" type="MeshInstance3D" parent="Pedestal"]
+position = Vector3(0.50, 1.75, 0)
+rotation = Vector3(0, 0, 0.32)
+mesh = SubResource("Rib")
+
+[node name="NorthRib" type="MeshInstance3D" parent="Pedestal"]
+position = Vector3(0, 1.75, -0.50)
+rotation = Vector3(0.32, 0, 0)
+mesh = SubResource("Rib")
+
+[node name="SouthRib" type="MeshInstance3D" parent="Pedestal"]
+position = Vector3(0, 1.75, 0.50)
+rotation = Vector3(-0.32, 0, 0)
+mesh = SubResource("Rib")
+
+[node name="Bearing" type="MeshInstance3D" parent="Pedestal"]
+position = Vector3(0, 2.56, 0)
+mesh = SubResource("Capital")
+
+[node name="Armillary" type="Node3D" parent="."]
+position = Vector3(0, 4.08, 0)
+
+[node name="PolarSpindle" type="MeshInstance3D" parent="Armillary"]
+position = Vector3(0, -0.015, 0)
+mesh = SubResource("Spindle")
+
+[node name="CelestialGlobe" type="MeshInstance3D" parent="Armillary"]
+mesh = SubResource("CelestialSphere")
+
+[node name="GlobeEquator" type="MeshInstance3D" parent="Armillary"]
+rotation = Vector3(-0.15, 0.10, 0.24)
+mesh = SubResource("GlobeEquator")
+
+[node name="PrimeMeridian" type="MeshInstance3D" parent="Armillary"]
+rotation = Vector3(1.57079633, 0.26, 0)
+mesh = SubResource("GreatCircle")
+
+[node name="ObliqueMeridian" type="MeshInstance3D" parent="Armillary"]
+rotation = Vector3(-1.06, 1.05, 0)
+mesh = SubResource("GreatCircle")
+
+[node name="Ecliptic" type="MeshInstance3D" parent="Armillary"]
+rotation = Vector3(0.52, 0.12, 0)
+mesh = SubResource("GreatCircle")
+
+[node name="Fire" type="MeshInstance3D" parent="Armillary/Ecliptic"]
+position = Vector3(-1.266, 0, 0.524)
+mesh = SubResource("ElementSphere")
+material_override = SubResource("Fire")
+
+[node name="Nature" type="MeshInstance3D" parent="Armillary/Ecliptic"]
+position = Vector3(-0.524, 0, -1.266)
+mesh = SubResource("ElementSphere")
+material_override = SubResource("Nature")
+
+[node name="Frost" type="MeshInstance3D" parent="Armillary/Ecliptic"]
+position = Vector3(1.266, 0, -0.524)
+mesh = SubResource("ElementSphere")
+material_override = SubResource("Frost")
+
+[node name="Arcane" type="MeshInstance3D" parent="Armillary/Ecliptic"]
+position = Vector3(0.524, 0, 1.266)
+mesh = SubResource("ElementSphere")
+material_override = SubResource("Arcane")

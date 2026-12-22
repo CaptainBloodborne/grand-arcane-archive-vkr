@@ -1,0 +1,18 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_BaseColor.png" id="1_wex5p"]
+[ext_resource type="Texture2D" path="res://staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_Emissive.png" id="2_uiv8i"]
+[ext_resource type="Texture2D" path="res://staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_Normal.png" id="3_btlx7"]
+[ext_resource type="Texture2D" path="res://staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_ORM.png" id="4_xqisu"]
+
+[resource]
+resource_name = "M_RuneEmissive"
+albedo_texture = ExtResource("1_wex5p")
+orm_texture = ExtResource("4_xqisu")
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 5.0
+emission_texture = ExtResource("2_uiv8i")
+normal_enabled = true
+normal_texture = ExtResource("3_btlx7")
+ao_enabled = true

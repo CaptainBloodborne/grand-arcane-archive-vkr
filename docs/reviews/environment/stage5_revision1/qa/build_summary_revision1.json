@@ -1,0 +1,223 @@
+{
+ "stage": 5,
+ "revision": 1,
+ "blender": "5.3.1",
+ "source_path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+ "source_sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98",
+ "output_path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5_revision1.blend",
+ "collection": "03 | Armillary mechanism (Stage 5)",
+ "counts": {
+  "collection_objects": 53,
+  "collection_meshes": 45,
+  "collection_empties": 8,
+  "new_shells": 4,
+  "new_cores": 4,
+  "new_meshes": 8,
+  "preserved_objects": 138
+ },
+ "preservation": {
+  "objects_compared": 138,
+  "objects_passed": 138,
+  "object_errors": [],
+  "material_errors": [],
+  "image_errors": [],
+  "pass": true
+ },
+ "elements": {
+  "Fire": {
+   "center_error_m": 0.0,
+   "shell_diameter_m": [
+    0.38,
+    0.38,
+    0.38
+   ],
+   "shell_claw_surface_gap_m": 9.9e-05,
+   "shell_arm_surface_gap_m": 0.000149,
+   "core_max_radius_m": 0.149399,
+   "core_shell_gap_m": 0.040439,
+   "shell_to_band_m": {
+    "Prime": 0.027565,
+    "Oblique": 0.372063,
+    "Ecliptic": 0.299185
+   },
+   "mount_engagement_overlaps": [
+    {
+     "object": "MN5 | Element | Fire claw setting",
+     "triangles": 148
+    },
+    {
+     "object": "MN5 | Element | Fire mount shoe",
+     "triangles": 71
+    },
+    {
+     "object": "MN5 | Element | Fire mount arm",
+     "triangles": 83
+    }
+   ],
+   "forbidden_overlaps": []
+  },
+  "Frost": {
+   "center_error_m": 0.0,
+   "shell_diameter_m": [
+    0.38,
+    0.38,
+    0.38
+   ],
+   "shell_claw_surface_gap_m": 0.0001,
+   "shell_arm_surface_gap_m": 0.000149,
+   "core_max_radius_m": 0.153307,
+   "core_shell_gap_m": 0.036498,
+   "shell_to_band_m": {
+    "Prime": 0.027565,
+    "Oblique": 0.372063,
+    "Ecliptic": 0.299185
+   },
+   "mount_engagement_overlaps": [
+    {
+     "object": "MN5 | Element | Frost claw setting",
+     "triangles": 146
+    },
+    {
+     "object": "MN5 | Element | Frost mount shoe",
+     "triangles": 71
+    },
+    {
+     "object": "MN5 | Element | Frost mount arm",
+     "triangles": 86
+    }
+   ],
+   "forbidden_overlaps": []
+  },
+  "Nature": {
+   "center_error_m": 0.0,
+   "shell_diameter_m": [
+    0.38,
+    0.38,
+    0.38
+   ],
+   "shell_claw_surface_gap_m": 9.9e-05,
+   "shell_arm_surface_gap_m": 0.353944,
+   "core_max_radius_m": 0.16,
+   "core_shell_gap_m": 0.029658,
+   "shell_to_band_m": {
+    "Prime": 0.406291,
+    "Oblique": 0.026282,
+    "Ecliptic": 1.217384
+   },
+   "mount_engagement_overlaps": [
+    {
+     "object": "MN5 | Element | Nature claw setting",
+     "triangles": 148
+    }
+   ],
+   "forbidden_overlaps": []
+  },
+  "Arcane": {
+   "center_error_m": 0.0,
+   "shell_diameter_m": [
+    0.38,
+    0.38,
+    0.38
+   ],
+   "shell_claw_surface_gap_m": 9.9e-05,
+   "shell_arm_surface_gap_m": 0.353944,
+   "core_max_radius_m": 0.151397,
+   "core_shell_gap_m": 0.03819,
+   "shell_to_band_m": {
+    "Prime": 0.406291,
+    "Oblique": 0.026282,
+    "Ecliptic": 1.217384
+   },
+   "mount_engagement_overlaps": [
+    {
+     "object": "MN5 | Element | Arcane claw setting",
+     "triangles": 148
+    }
+   ],
+   "forbidden_overlaps": []
+  }
+ },
+ "core_max_radius_m": {
+  "Fire": 0.14939935719955066,
+  "Frost": 0.15330671316361,
+  "Nature": 0.16000000525498753,
+  "Arcane": 0.15139733300219071
+ },
+ "materials": {
+  "glass": "MN5R | Containment glass",
+  "energy": [
+   "MN5R | Arcane accent",
+   "MN5R | Arcane core",
+   "MN5R | Arcane filament",
+   "MN5R | Arcane node",
+   "MN5R | Fire ember",
+   "MN5R | Fire ember dark",
+   "MN5R | Fire flame",
+   "MN5R | Fire flame hot",
+   "MN5R | Fire molten heart",
+   "MN5R | Frost crystal",
+   "MN5R | Frost dust",
+   "MN5R | Frost mist",
+   "MN5R | Frost shard",
+   "MN5R | Frost star heart",
+   "MN5R | Nature heart",
+   "MN5R | Nature leaf",
+   "MN5R | Nature seed",
+   "MN5R | Nature spore",
+   "MN5R | Nature vine"
+  ]
+ },
+ "checks": [
+  {
+   "check": "preservation.fingerprints",
+   "pass": true,
+   "detail": "{'objects_compared': 138, 'objects_passed': 138, 'object_errors': [], 'material_errors': [], 'image_errors': [], 'pass': True}"
+  },
+  {
+   "check": "old_bodies.removed",
+   "pass": true,
+   "detail": "{'objects': ['MN5 | Element | Fire mineral body', 'MN5 | Element | Frost mineral body', 'MN5 | Element | Nature mineral body', 'MN5 | Element | Arcane mineral body'], 'materials': ['MN5 | Fire carnelian', 'MN5 | Frost quartz', 'MN5 | Nature jade', 'MN5 | Arcane fluorite'], 'images': ['fire_carnelian_basecolor.png', 'fire_carnelian_roughness.png', 'fire_carnelian_normal.png', 'frost_quartz_basecolor.png', 'frost_quartz_roughness.png', 'frost_quartz_normal.png', 'nature_jade_basecolor.png', 'nature_jade_roughness.png', 'nature_jade_normal.png', 'arcane_fluorite_basecolor.png', 'arcane_fluorite_roughness.png', 'arcane_fluorite_normal.png']}"
+  },
+  {
+   "check": "mesh.topology_normals_uvs",
+   "pass": true,
+   "detail": "{'meshes': 8}"
+  },
+  {
+   "check": "elements.identity_geometry_clearance",
+   "pass": true,
+   "detail": "{'Fire': {'center_error_m': 0.0, 'shell_diameter_m': [0.38, 0.38, 0.38], 'shell_claw_surface_gap_m': 9.9e-05, 'shell_arm_surface_gap_m': 0.000149, 'core_max_radius_m': 0.149399, 'core_shell_gap_m': 0.040439, 'shell_to_band_m': {'Prime': 0.027565, 'Oblique': 0.372063, 'Ecliptic': 0.299185}, 'mount_engagement_overlaps': [{'object': 'MN5 | Element | Fire claw setting', 'triangles': 148}, {'object': 'MN5 | Element | Fire mount shoe', 'triangles': 71}, {'object': 'MN5 | Element | Fire mount arm', 'triangles': 83}], 'forbidden_overlaps': []}, 'Frost': {'center_error_m': 0.0, 'shell_diameter_m': [0.38, 0.38, 0.38], 'shell_claw_surface_gap_m': 0.0001, 'shell_arm_surface_gap_m': 0.000149, 'core_max_radius_m': 0.153307, 'core_shell_gap_m': 0.036498, 'shell_to_band_m': {'Prime': 0.027565, 'Oblique': 0.372063, 'Ecliptic': 0.299185}, 'mount_engagement_overlaps': [{'object': 'MN5 | Element | Frost claw setting', 'triangles': 146}, {'object': 'MN5 | Element | Frost mount shoe', 'triangles': 71}, {'object': 'MN5 | Element | Frost mount arm', 'triangles': 86}], 'forbidden_overlaps': []}, 'Nature': {'center_error_m': 0.0, 'shell_diameter_m': [0.38, 0.38, 0.38], 'shell_claw_surface_gap_m': 9.9e-05, 'shell_arm_surface_gap_m': 0.353944, 'core_max_radius_m': 0.16, 'core_shell_gap_m': 0.029658, 'shell_to_band_m': {'Prime': 0.406291, 'Oblique': 0.026282, 'Ecliptic': 1.217384}, 'mount_engagement_overlaps': [{'object': 'MN5 | Element | Nature claw setting', 'triangles': 148}], 'forbidden_overlaps': []}, 'Arcane': {'center_error_m': 0.0, 'shell_diameter_m': [0.38, 0.38, 0.38], 'shell_claw_surface_gap_m': 9.9e-05, 'shell_arm_surface_gap_m': 0.353944, 'core_max_radius_m': 0.151397, 'core_shell_gap_m': 0.03819, 'shell_to_band_m': {'Prime': 0.406291, 'Oblique': 0.026282, 'Ecliptic': 1.217384}, 'mount_engagement_overlaps': [{'object': 'MN5 | Element | Arcane claw setting', 'triangles': 148}], 'forbidden_overlaps': []}}"
+  },
+  {
+   "check": "orbs.static_emission_policy",
+   "pass": true,
+   "detail": "{'cores': 4, 'shells': 4}"
+  },
+  {
+   "check": "materials.glass",
+   "pass": true,
+   "detail": "{'material': 'MN5R | Containment glass'}"
+  },
+  {
+   "check": "materials.energy",
+   "pass": true,
+   "detail": "{'materials': 19}"
+  },
+  {
+   "check": "materials.identity_palette",
+   "pass": true,
+   "detail": "{'Fire': <bpy id property array [3]>, 'Frost': <bpy id property array [3]>, 'Nature': <bpy id property array [3]>, 'Arcane': <bpy id property array [3]>}"
+  },
+  {
+   "check": "scene.lighting_unchanged",
+   "pass": true,
+   "detail": "{'lights': 5}"
+  }
+ ],
+ "warnings": [],
+ "limits": [
+  "The glass shell is a single thin-walled surface, not a modelled wall thickness.",
+  "Emission is static and hidden from diffuse/shadow rays; it is a presentation choice, not exported game lighting.",
+  "Headless geometry checks do not establish visual quality or human acceptance."
+ ]
+}

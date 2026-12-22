@@ -1,0 +1,536 @@
+{
+  "asset": "Cuirass of the Ninth Vigil",
+  "scale_factors": [
+    1.0142856907101545,
+    1.0068568505379394,
+    1.0426160635253492
+  ],
+  "offset": [
+    -0.0,
+    0.007969706565246468,
+    -0.03835968047603175
+  ],
+  "bbox_min": [
+    -0.3700000047683716,
+    -0.3400000035762787,
+    0.0
+  ],
+  "bbox_max": [
+    0.3700000047683716,
+    0.0,
+    0.8600000143051147
+  ],
+  "dimensions_m": [
+    0.7400000095367432,
+    0.3400000035762787,
+    0.8600000143051147
+  ],
+  "triangles": {
+    "lod0": 43574,
+    "lod1": 17236,
+    "lod2": 4727
+  },
+  "lod_glb": [
+    "staging/items/arcane_cuirass/arcane_cuirass.glb",
+    "staging/items/arcane_cuirass/arcane_cuirass_lod1.glb",
+    "staging/items/arcane_cuirass/arcane_cuirass_lod2.glb"
+  ],
+  "materials": [
+    "M_BlackenedSteel",
+    "M_BrassTrim",
+    "M_Amethyst",
+    "M_RuneEmissive"
+  ],
+  "glb": {
+    "version": 2,
+    "bytes": 14202468,
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "extensions_used": [
+      "KHR_materials_emissive_strength"
+    ],
+    "nodes": 1,
+    "meshes": 1,
+    "primitives": 4,
+    "materials": [
+      {
+        "name": "M_BlackenedSteel",
+        "double_sided": false,
+        "base_color_texture": true,
+        "metallic_roughness_texture": true,
+        "normal_texture": true,
+        "emissive_texture": false,
+        "emissive_strength": null,
+        "emissive_factor": null
+      },
+      {
+        "name": "M_BrassTrim",
+        "double_sided": false,
+        "base_color_texture": true,
+        "metallic_roughness_texture": true,
+        "normal_texture": true,
+        "emissive_texture": false,
+        "emissive_strength": null,
+        "emissive_factor": null
+      },
+      {
+        "name": "M_Amethyst",
+        "double_sided": false,
+        "base_color_texture": true,
+        "metallic_roughness_texture": true,
+        "normal_texture": true,
+        "emissive_texture": false,
+        "emissive_strength": null,
+        "emissive_factor": null
+      },
+      {
+        "name": "M_RuneEmissive",
+        "double_sided": false,
+        "base_color_texture": true,
+        "metallic_roughness_texture": true,
+        "normal_texture": true,
+        "emissive_texture": true,
+        "emissive_strength": 5,
+        "emissive_factor": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "images": [
+      {
+        "name": "T_ArcaneCuirass_Armour_Normal",
+        "mime": "image/png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 4912315
+      },
+      {
+        "name": "T_ArcaneCuirass_Armour_BaseColor",
+        "mime": "image/png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 1887566
+      },
+      {
+        "name": "T_ArcaneCuirass_Armour_ORM",
+        "mime": "image/png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 3453847
+      },
+      {
+        "name": "T_ArcaneCuirass_Crystal_Normal",
+        "mime": "image/png",
+        "width": 512,
+        "height": 512,
+        "bytes": 605558
+      },
+      {
+        "name": "T_ArcaneCuirass_Crystal_BaseColor",
+        "mime": "image/png",
+        "width": 512,
+        "height": 512,
+        "bytes": 449571
+      },
+      {
+        "name": "T_ArcaneCuirass_Crystal_ORM",
+        "mime": "image/png",
+        "width": 512,
+        "height": 512,
+        "bytes": 235051
+      },
+      {
+        "name": "T_ArcaneCuirass_Armour_Emissive",
+        "mime": "image/png",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 488088
+      }
+    ],
+    "position_accessors": [
+      {
+        "min": [
+          -0.3669722378253937,
+          0.0004546394047793001,
+          0.008256611414253712
+        ],
+        "max": [
+          0.36697226762771606,
+          0.8594155311584473,
+          0.33150291442871094
+        ]
+      },
+      {
+        "min": [
+          -0.3700000047683716,
+          0,
+          0.0050498549826443195
+        ],
+        "max": [
+          0.3700000047683716,
+          0.8600000143051147,
+          0.3400000035762787
+        ]
+      },
+      {
+        "min": [
+          -0.3372090458869934,
+          0.3274151682853699,
+          0
+        ],
+        "max": [
+          0.3387889564037323,
+          0.785133957862854,
+          0.17795424163341522
+        ]
+      },
+      {
+        "min": [
+          -0.15885739028453827,
+          0.3067162334918976,
+          0.04312897473573685
+        ],
+        "max": [
+          0.16142934560775757,
+          0.6101453900337219,
+          0.098605677485466
+        ]
+      }
+    ]
+  },
+  "uv": {
+    "layout": "single 0-1 atlas for armour + brass + runes; separate 512 crystal atlas",
+    "overlap": {
+      "armour": {
+        "overlap_ratio": 0.00017180536513794253,
+        "covered_pixels": 291027,
+        "overlap_pixels": 50,
+        "rasterized_triangles": 32765,
+        "triangles": 43574,
+        "uv_bounds": [
+          0.0005318932817317545,
+          0.004228250123560429,
+          0.9872499704360962,
+          0.9846000075340271
+        ]
+      },
+      "backplate_mirror": {
+        "covered_pixels": 14840,
+        "overlap_pixels": 0,
+        "overlap_ratio": 0.0,
+        "note": "mirrored inner shell is explicitly allowed here"
+      },
+      "crystal": {
+        "overlap_ratio": 0.0,
+        "covered_pixels": 60791,
+        "overlap_pixels": 0,
+        "rasterized_triangles": 468,
+        "triangles": 43574,
+        "uv_bounds": [
+          0.04399999976158142,
+          0.046666666865348816,
+          0.9559999704360962,
+          0.6098666191101074
+        ]
+      },
+      "triangles": 43574
+    },
+    "note": "armour audit excludes the amethyst primitives (separate 512 crystal atlas) and carves out the backplate island, whose mirrored inner shell is the one allowed overlap",
+    "density_before": {
+      "Cuirass_Breastplate": 1020.0006941772289,
+      "Cuirass_Backplate": 611.1024217606232,
+      "Gorget_Collar": 883.3253724153277,
+      "Pauldron_R_Cop": 705.3869588102652,
+      "Pauldron_R_Lame_Upper": 699.8435902041967,
+      "Pauldron_R_Lame_Mid": 690.4156762902848,
+      "Pauldron_R_Lame_Lower": 681.3783299512556,
+      "Pauldron_L_Cop": 706.133307177627,
+      "Pauldron_L_Lame_Upper": 699.8310531459595,
+      "Pauldron_L_Lame_Mid": 690.4079624106223,
+      "Pauldron_L_Lame_Lower": 681.3654293931536,
+      "Fauld_Lame_01": 1016.733850414906,
+      "Fauld_Lame_02": 971.779344216864,
+      "Fauld_Lame_03": 882.7632391828436,
+      "Fauld_Lame_04": 777.0588339889645,
+      "Fauld_Lame_05": 716.3879053332817
+    },
+    "density_after": {
+      "Cuirass_Breastplate": 1013.88933262407,
+      "Cuirass_Backplate": 511.9999867853544,
+      "Gorget_Collar": 884.8961511598789,
+      "Pauldron_R_Cop": 511.99998612271827,
+      "Pauldron_R_Lame_Upper": 512.0000657251306,
+      "Pauldron_R_Lame_Mid": 512.0000012872614,
+      "Pauldron_R_Lame_Lower": 511.9999828757972,
+      "Pauldron_L_Cop": 511.99999616527356,
+      "Pauldron_L_Lame_Upper": 511.999987002212,
+      "Pauldron_L_Lame_Mid": 511.9999697486454,
+      "Pauldron_L_Lame_Lower": 512.0000101441091,
+      "Fauld_Lame_01": 512.00003178333,
+      "Fauld_Lame_02": 512.0000124009398,
+      "Fauld_Lame_03": 512.0000284568808,
+      "Fauld_Lame_04": 512.0000287023933,
+      "Fauld_Lame_05": 512.0000301778367
+    }
+  },
+  "textures": {
+    "armour_base": "staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_BaseColor.png",
+    "armour_orm": "staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_ORM.png",
+    "armour_normal": "staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_Normal.png",
+    "armour_emissive": "staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Armour_Emissive.png",
+    "crystal_base": "staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Crystal_BaseColor.png",
+    "crystal_orm": "staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Crystal_ORM.png",
+    "crystal_normal": "staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Crystal_Normal.png"
+  },
+  "design": {
+    "plate_thickness_mm_measured": [
+      2.2,
+      2.5,
+      2.6,
+      2.8
+    ],
+    "chamfer_mm_measured": [
+      1.0,
+      1.1
+    ],
+    "chamfer_segments": 2,
+    "fauld_lame_radial_gap_mm_nominal": 5.0,
+    "pauldron_lame_radial_gap_mm_nominal": 5.4,
+    "spike_tip_diameter_mm": 2.0,
+    "asymmetry": [
+      "Fauld_Lame_03 +2 deg Z",
+      "Gem_Pauldron_L 3 mm deeper"
+    ],
+    "hanger_loops": [
+      "Hanger_Loop_L",
+      "Hanger_Loop_R"
+    ],
+    "attach_wall": {
+      "blender": [
+        0.0,
+        -0.335999995470047,
+        0.8420000076293945
+      ],
+      "direction": "-Y (Blender back)"
+    }
+  },
+  "silhouette_5m": {
+    "iou": 0.9844834052128258,
+    "lod0_pixels": 21284,
+    "lod2_pixels": 21049
+  },
+  "orientation": {
+    "front_godot": "-Z",
+    "blender_breastplate_average_normal": [
+      -0.0406782291829586,
+      0.3994453549385071,
+      0.9158540964126587
+    ],
+    "attach_local_minus_z_blender": [
+      0.0,
+      -0.9999999403953552,
+      0.0
+    ]
+  },
+  "collision": {
+    "method": "decimated convex hull of all LOD0 vertices (ratio 0.06), rebuilt as a convex hull",
+    "vertex_count": 25,
+    "points_godot": [
+      [
+        -0.37012,
+        0.73541,
+        0.17836
+      ],
+      [
+        -0.3657,
+        0.55594,
+        0.14876
+      ],
+      [
+        -0.33498,
+        0.77719,
+        0.16071
+      ],
+      [
+        -0.3314,
+        0.5543,
+        0.29767
+      ],
+      [
+        -0.30924,
+        0.74163,
+        0.29121
+      ],
+      [
+        -0.30012,
+        0.78053,
+        0.25388
+      ],
+      [
+        -0.29239,
+        0.73781,
+        0.08355
+      ],
+      [
+        -0.2396,
+        0.03043,
+        0.19331
+      ],
+      [
+        -0.17093,
+        0.033,
+        0.30511
+      ],
+      [
+        -0.1682,
+        0.03309,
+        0.05102
+      ],
+      [
+        -0.00814,
+        0.86418,
+        0.26973
+      ],
+      [
+        -0.00025,
+        0.73297,
+        0.34202
+      ],
+      [
+        0.0057,
+        0.69049,
+        0.00042
+      ],
+      [
+        0.00618,
+        0.86531,
+        0.12089
+      ],
+      [
+        0.01071,
+        0.00112,
+        0.01184
+      ],
+      [
+        0.031,
+        0.0293,
+        0.33456
+      ],
+      [
+        0.17504,
+        0.02937,
+        0.05856
+      ],
+      [
+        0.17704,
+        0.02848,
+        0.29607
+      ],
+      [
+        0.24054,
+        0.02993,
+        0.19303
+      ],
+      [
+        0.28904,
+        0.75126,
+        0.09454
+      ],
+      [
+        0.30508,
+        0.76157,
+        0.28331
+      ],
+      [
+        0.3314,
+        0.55436,
+        0.29767
+      ],
+      [
+        0.34172,
+        0.77606,
+        0.15595
+      ],
+      [
+        0.35394,
+        0.56609,
+        0.1122
+      ],
+      [
+        0.36339,
+        0.73763,
+        0.21801
+      ]
+    ],
+    "bbox_min_godot": [
+      -0.37012,
+      0.00112,
+      0.00042
+    ],
+    "bbox_max_godot": [
+      0.36339,
+      0.86531,
+      0.34202
+    ],
+    "dimensions_godot": [
+      0.73351,
+      0.86419,
+      0.3416
+    ]
+  },
+  "source_hierarchy": {
+    "root": "ArcaneCuirass",
+    "mesh_count": 89,
+    "key_parts": [
+      "Chest_Gem",
+      "Cuirass_Backplate",
+      "Cuirass_Breastplate",
+      "Fauld_Lame_01",
+      "Fauld_Lame_02",
+      "Fauld_Lame_03",
+      "Fauld_Lame_04",
+      "Fauld_Lame_05",
+      "Gorget_Collar",
+      "Hanger_Loop_L",
+      "Hanger_Loop_R",
+      "Pauldron_L_Cop",
+      "Pauldron_R_Cop",
+      "Sternum_Medallion"
+    ],
+    "all_meshes_under_root": true
+  },
+  "uv_density_medallion_px_m": 952.5112904727323,
+  "checks": {
+    "dimensions_0_74_x_0_34_x_0_86": true,
+    "origin_front_spike_at_zero": true,
+    "front_faces_minus_z_godot": true,
+    "named_editable_hierarchy": true,
+    "lod0_le_45k": true,
+    "lod1_le_18k": true,
+    "lod2_le_5k": true,
+    "four_materials": true,
+    "four_draw_calls": true,
+    "emissive_strength_4_6": true,
+    "emissive_strength_extension": true,
+    "materials_single_sided": true,
+    "texture_sizes_2k_armour_512_crystal": true,
+    "plate_thickness_2_3mm": true,
+    "chamfers_0_8_1_5mm_2segments": true,
+    "flat_shaded_gem_facets": true,
+    "attach_wall_top_centre_backward": true,
+    "two_backplate_hanger_loops": true,
+    "asymmetry_fauld_lame_2deg": true,
+    "asymmetry_pauldron_gem_3mm": true,
+    "collision_hull_le_32_verts": true,
+    "uv_bounds_0_1": true,
+    "uv_non_overlap": true,
+    "uv_backplate_mirror_confined": true,
+    "uv_density_targets": true,
+    "lod2_silhouette_5m": true
+  },
+  "commands": {
+    "build": "blender --background --factory-startup --python tools/blender/build_arcane_cuirass.py",
+    "note": "BLEND saved before export/preview rig; source hierarchy is editable."
+  }
+}

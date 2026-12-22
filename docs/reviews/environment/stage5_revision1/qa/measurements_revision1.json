@@ -1,0 +1,569 @@
+{
+  "stage": 5,
+  "revision": 1,
+  "generated": "2026-12-13T18:48:12.808908+00:00",
+  "blend": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5_revision1.blend",
+    "sha256": "139b89f87968f150e3166fe5e296664c89051354dd0ef04a57c57c4e9ea6f658",
+    "bytes": 3453549
+  },
+  "source": {
+    "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+    "sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98"
+  },
+  "collection": "03 | Armillary mechanism (Stage 5)",
+  "counts": {
+    "collection_objects": 53,
+    "collection_meshes": 45,
+    "collection_empties": 8,
+    "new_shells": 4,
+    "new_cores": 4
+  },
+  "elements": {
+    "Fire": {
+      "center_world_m": [
+        -1.20245802,
+        -0.26036501,
+        4.68302202
+      ],
+      "center_error_m": 0.0,
+      "core_center_error_m": 0.0,
+      "parent": "MN5 | Element | Fire | Fixed pivot",
+      "core_parent": "MN5 | Element | Fire | Fixed pivot",
+      "fixed_pivot": "MN5 | Element | Fire | Fixed pivot",
+      "shell": {
+        "name": "MN5R | Element | Fire containment shell",
+        "type": "MESH",
+        "diameter_m": [
+          0.38000011,
+          0.38000017,
+          0.38000011
+        ],
+        "bbox": {
+          "min": [
+            -1.39245808,
+            -0.45036507,
+            4.49302197
+          ],
+          "max": [
+            -1.01245797,
+            -0.07036488,
+            4.87302208
+          ],
+          "size": [
+            0.38000011,
+            0.38000017,
+            0.38000011
+          ],
+          "center": [
+            -1.20245802,
+            -0.26036498,
+            4.68302202
+          ]
+        },
+        "materials": [
+          "MN5R | Containment glass"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": true,
+          "glossy": true,
+          "transmission": true,
+          "shadow": true
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 1986,
+          "polygons": 2048,
+          "triangles": 3968,
+          "mesh_hash": "a5f97b189d3422a59d6e99440ac4e58316ef6320e3c00357a29385272dbbc780"
+        }
+      },
+      "core": {
+        "name": "MN5R | Element | Fire elemental core",
+        "type": "MESH",
+        "max_radius_m": 0.14939943,
+        "materials": [
+          "MN5R | Fire molten heart",
+          "MN5R | Fire flame",
+          "MN5R | Fire flame hot",
+          "MN5R | Fire ember",
+          "MN5R | Fire ember dark"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": false,
+          "glossy": true,
+          "transmission": true,
+          "shadow": false
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 7968,
+          "polygons": 9215,
+          "triangles": 15560,
+          "mesh_hash": "65a6e6632ced891f3bad9e6c66e6ad06f7dc17e52770f7b3bcfcb55e6a04363e"
+        },
+        "custom": {
+          "stage": 5,
+          "revision": 1,
+          "part": "elemental_core",
+          "role": "contained_elemental_power",
+          "element": "Fire",
+          "center_world_m": [
+            -1.20245802,
+            -0.26036501,
+            4.68302202
+          ],
+          "max_radius_m": 0.149399,
+          "material_family": "contained_elemental_energy",
+          "emission_policy": "camera_transmission_glossy_only",
+          "static_emission": true,
+          "particle_system": false,
+          "animated_emission": false,
+          "structure_family": "fire",
+          "extra_geometry": null,
+          "core_scale": 1.0
+        }
+      },
+      "core_shell_gap_m": 0.04043886,
+      "shell_to_bands_m": {
+        "Prime": 0.027565,
+        "Oblique": 0.372063,
+        "Ecliptic": 0.299185
+      },
+      "mount_overlaps": {
+        "claw setting": 148,
+        "mount shoe": 71,
+        "mount arm": 83
+      },
+      "forbidden_overlaps": [],
+      "core_forbidden_overlaps": []
+    },
+    "Frost": {
+      "center_world_m": [
+        1.20245802,
+        0.26036501,
+        3.47697711
+      ],
+      "center_error_m": 0.0,
+      "core_center_error_m": 0.0,
+      "parent": "MN5 | Element | Frost | Fixed pivot",
+      "core_parent": "MN5 | Element | Frost | Fixed pivot",
+      "fixed_pivot": "MN5 | Element | Frost | Fixed pivot",
+      "shell": {
+        "name": "MN5R | Element | Frost containment shell",
+        "type": "MESH",
+        "diameter_m": [
+          0.38000011,
+          0.38000017,
+          0.38000011
+        ],
+        "bbox": {
+          "min": [
+            1.01245797,
+            0.07036495,
+            3.28697705
+          ],
+          "max": [
+            1.39245808,
+            0.45036513,
+            3.66697717
+          ],
+          "size": [
+            0.38000011,
+            0.38000017,
+            0.38000011
+          ],
+          "center": [
+            1.20245802,
+            0.26036504,
+            3.47697711
+          ]
+        },
+        "materials": [
+          "MN5R | Containment glass"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": true,
+          "glossy": true,
+          "transmission": true,
+          "shadow": true
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 1986,
+          "polygons": 2048,
+          "triangles": 3968,
+          "mesh_hash": "060cc3aa79863cb1f739b064e5a12cf769b75d25f929232d1567853a69aa7d82"
+        }
+      },
+      "core": {
+        "name": "MN5R | Element | Frost elemental core",
+        "type": "MESH",
+        "max_radius_m": 0.15330661,
+        "materials": [
+          "MN5R | Frost star heart",
+          "MN5R | Frost crystal",
+          "MN5R | Frost shard",
+          "MN5R | Frost dust",
+          "MN5R | Frost mist"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": false,
+          "glossy": true,
+          "transmission": true,
+          "shadow": false
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 2106,
+          "polygons": 3318,
+          "triangles": 3604,
+          "mesh_hash": "9e8a212be518893143dd7e6fb1a328b380d611e0d240581215296befb699d698"
+        },
+        "custom": {
+          "stage": 5,
+          "revision": 1,
+          "part": "elemental_core",
+          "role": "contained_elemental_power",
+          "element": "Frost",
+          "center_world_m": [
+            1.20245802,
+            0.26036501,
+            3.47697711
+          ],
+          "max_radius_m": 0.153307,
+          "material_family": "contained_elemental_energy",
+          "emission_policy": "camera_transmission_glossy_only",
+          "static_emission": true,
+          "particle_system": false,
+          "animated_emission": false,
+          "structure_family": "frost",
+          "extra_geometry": null,
+          "core_scale": 1.0
+        }
+      },
+      "core_shell_gap_m": 0.03649766,
+      "shell_to_bands_m": {
+        "Prime": 0.027565,
+        "Oblique": 0.372063,
+        "Ecliptic": 0.299185
+      },
+      "mount_overlaps": {
+        "claw setting": 146,
+        "mount shoe": 71,
+        "mount arm": 86
+      },
+      "forbidden_overlaps": [],
+      "core_forbidden_overlaps": []
+    },
+    "Nature": {
+      "center_world_m": [
+        -0.65175498,
+        0.62905002,
+        3.05197096
+      ],
+      "center_error_m": 0.0,
+      "core_center_error_m": 0.0,
+      "parent": "MN5 | Element | Nature | Fixed pivot",
+      "core_parent": "MN5 | Element | Nature | Fixed pivot",
+      "fixed_pivot": "MN5 | Element | Nature | Fixed pivot",
+      "shell": {
+        "name": "MN5R | Element | Nature containment shell",
+        "type": "MESH",
+        "diameter_m": [
+          0.38000008,
+          0.38000017,
+          0.38000011
+        ],
+        "bbox": {
+          "min": [
+            -0.84175503,
+            0.43904996,
+            2.8619709
+          ],
+          "max": [
+            -0.46175495,
+            0.81905013,
+            3.24197102
+          ],
+          "size": [
+            0.38000008,
+            0.38000017,
+            0.38000011
+          ],
+          "center": [
+            -0.65175498,
+            0.62905002,
+            3.05197096
+          ]
+        },
+        "materials": [
+          "MN5R | Containment glass"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": true,
+          "glossy": true,
+          "transmission": true,
+          "shadow": true
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 1986,
+          "polygons": 2048,
+          "triangles": 3968,
+          "mesh_hash": "e6b5e7280cbdc43b45b3b0d0a7206004fd4e02d8e5abbb576bf4482e7d55dac3"
+        }
+      },
+      "core": {
+        "name": "MN5R | Element | Nature elemental core",
+        "type": "MESH",
+        "max_radius_m": 0.16000003,
+        "materials": [
+          "MN5R | Nature leaf",
+          "MN5R | Nature seed",
+          "MN5R | Nature heart",
+          "MN5R | Nature vine",
+          "MN5R | Nature spore"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": false,
+          "glossy": true,
+          "transmission": true,
+          "shadow": false
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 4802,
+          "polygons": 7670,
+          "triangles": 9140,
+          "mesh_hash": "1b3ad44b9e558876f81f90b4469e66085bf7ceb8460b4a79074e61b25a9e9b68"
+        },
+        "custom": {
+          "stage": 5,
+          "revision": 1,
+          "part": "elemental_core",
+          "role": "contained_elemental_power",
+          "element": "Nature",
+          "center_world_m": [
+            -0.65175498,
+            0.62905002,
+            3.05197096
+          ],
+          "max_radius_m": 0.16,
+          "material_family": "contained_elemental_energy",
+          "emission_policy": "camera_transmission_glossy_only",
+          "static_emission": true,
+          "particle_system": false,
+          "animated_emission": false,
+          "structure_family": "nature",
+          "extra_geometry": 25,
+          "core_scale": 0.842384
+        }
+      },
+      "core_shell_gap_m": 0.02965828,
+      "shell_to_bands_m": {
+        "Prime": 0.406291,
+        "Oblique": 0.026282,
+        "Ecliptic": 1.217384
+      },
+      "mount_overlaps": {
+        "claw setting": 148,
+        "mount shoe": 0,
+        "mount arm": 0
+      },
+      "forbidden_overlaps": [],
+      "core_forbidden_overlaps": []
+    },
+    "Arcane": {
+      "center_world_m": [
+        0.65175498,
+        -0.62905002,
+        5.10802889
+      ],
+      "center_error_m": 0.0,
+      "core_center_error_m": 0.0,
+      "parent": "MN5 | Element | Arcane | Fixed pivot",
+      "core_parent": "MN5 | Element | Arcane | Fixed pivot",
+      "fixed_pivot": "MN5 | Element | Arcane | Fixed pivot",
+      "shell": {
+        "name": "MN5R | Element | Arcane containment shell",
+        "type": "MESH",
+        "diameter_m": [
+          0.38000014,
+          0.38000017,
+          0.38000011
+        ],
+        "bbox": {
+          "min": [
+            0.46175489,
+            -0.81905007,
+            4.91802883
+          ],
+          "max": [
+            0.84175503,
+            -0.4390499,
+            5.29802895
+          ],
+          "size": [
+            0.38000014,
+            0.38000017,
+            0.38000011
+          ],
+          "center": [
+            0.65175498,
+            -0.62905002,
+            5.10802889
+          ]
+        },
+        "materials": [
+          "MN5R | Containment glass"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": true,
+          "glossy": true,
+          "transmission": true,
+          "shadow": true
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 1986,
+          "polygons": 2048,
+          "triangles": 3968,
+          "mesh_hash": "a76ec870df7a9da8318bac10d46bf1dbb2e6d7422d2f4f96d0115d391b56a7f5"
+        }
+      },
+      "core": {
+        "name": "MN5R | Element | Arcane elemental core",
+        "type": "MESH",
+        "max_radius_m": 0.15139736,
+        "materials": [
+          "MN5R | Arcane core",
+          "MN5R | Arcane filament",
+          "MN5R | Arcane accent",
+          "MN5R | Arcane node"
+        ],
+        "ray_visibility": {
+          "camera": true,
+          "diffuse": false,
+          "glossy": true,
+          "transmission": true,
+          "shadow": false
+        },
+        "topology": {
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "loose_vertices": 0,
+          "degenerate_faces": 0
+        },
+        "animation": false,
+        "particles": false,
+        "mesh": {
+          "vertices": 3086,
+          "polygons": 4216,
+          "triangles": 5880,
+          "mesh_hash": "9dd05e56585a2e05aa80fb7638faa72bddf14d5caa6faaaca67c9a0dc8239202"
+        },
+        "custom": {
+          "stage": 5,
+          "revision": 1,
+          "part": "elemental_core",
+          "role": "contained_elemental_power",
+          "element": "Arcane",
+          "center_world_m": [
+            0.65175498,
+            -0.62905002,
+            5.10802889
+          ],
+          "max_radius_m": 0.151397,
+          "material_family": "contained_elemental_energy",
+          "emission_policy": "camera_transmission_glossy_only",
+          "static_emission": true,
+          "particle_system": false,
+          "animated_emission": false,
+          "structure_family": "arcane",
+          "extra_geometry": null,
+          "core_scale": 1.0
+        }
+      },
+      "core_shell_gap_m": 0.03819015,
+      "shell_to_bands_m": {
+        "Prime": 0.406291,
+        "Oblique": 0.026282,
+        "Ecliptic": 1.217384
+      },
+      "mount_overlaps": {
+        "claw setting": 148,
+        "mount shoe": 0,
+        "mount arm": 0
+      },
+      "forbidden_overlaps": [],
+      "core_forbidden_overlaps": []
+    }
+  },
+  "rings": {
+    "Prime": "MN5 | Ring | Prime band",
+    "Oblique": "MN5 | Ring | Oblique band",
+    "Ecliptic": "MN5 | Ring | Ecliptic band"
+  },
+  "limits": [
+    "Headless geometry and package checks cannot establish visual quality or human acceptance.",
+    "The glass is a single thin-walled surface, not a modelled wall thickness.",
+    "Emission is static and hidden from diffuse and shadow rays; it is a review-presentation choice, not exported game lighting."
+  ]
+}

@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/stage3/meridian_nexus_stage3.glb" id="1_visual"]
+[ext_resource type="Script" path="res://staging/environment/nexus/meridian_nexus_stage3_materials.gd" id="2_materials"]
+
+[node name="MeridianNexusStage3" type="Node3D"]
+script = ExtResource("2_materials")
+
+[node name="Visual" parent="." instance=ExtResource("1_visual")]

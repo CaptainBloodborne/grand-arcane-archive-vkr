@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dttvxxreaiiag"]
+
+[ext_resource type="PackedScene" path="res://scenes/fire_bottle.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/dragonfire_visual_adapter.gd" id="2_adapter"]
+
+[node name="FireBottle" instance=ExtResource("1_base")]
+
+[node name="DragonVisualAdapter" type="Node" parent="."]
+script = ExtResource("2_adapter")

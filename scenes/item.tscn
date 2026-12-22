@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://1quxo5ncmiqj"]
+
+[ext_resource type="Script" uid="uid://cqit6kqmwg8mq" path="res://scripts/item.gd" id="1_kh36y"]
+[ext_resource type="Material" uid="uid://b3h5e13244pwj" path="res://assets/production/shared/materials/highlight_material.tres" id="2_fijbg"]
+[ext_resource type="AudioStream" uid="uid://b1yx10h08jyld" path="res://assets/audio/bookPlace1.ogg" id="2_y0hms"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_we06s"]
+size = Vector3(0.05, 0.25, 0.18)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fijbg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_we06s"]
+size = Vector3(0.05, 0.25, 0.18)
+
+[node name="Item" type="RigidBody3D" unique_id=483511334]
+collision_layer = 4
+contact_monitor = true
+max_contacts_reported = 1
+script = ExtResource("1_kh36y")
+highlight_material = ExtResource("2_fijbg")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=63916294]
+mesh = SubResource("BoxMesh_we06s")
+surface_material_override/0 = SubResource("StandardMaterial3D_fijbg")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1561675249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0005006939, 0.0006554425, -0.0056389645)
+shape = SubResource("BoxShape3D_we06s")
+
+[node name="LandSound" type="AudioStreamPlayer3D" parent="." unique_id=1548365903]
+stream = ExtResource("2_y0hms")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

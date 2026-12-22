@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/production/architecture/meridian_bay/meridian_bay.glb" id="Body"]
+[ext_resource type="PackedScene" path="res://scenes/architecture/wall_pilaster.tscn" id="Post"]
+
+[node name="WallBay" type="Node3D"]
+editor_description = "4 m centers, +Z toward room. Each bay owns its -X post; cap the +X end of a run once."
+
+[node name="MeridianBody" parent="." instance=ExtResource("Body")]
+position = Vector3(0, 0, 0.002)
+
+[node name="LeftPilaster" parent="." instance=ExtResource("Post")]
+position = Vector3(-2, 0, 0)

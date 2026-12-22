@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/production/shared/materials/meridian_nexus/stage6/glass.gdshader" id="1_glass"]
+
+[resource]
+resource_name = "MN5R | Containment glass"
+shader = ExtResource("1_glass")

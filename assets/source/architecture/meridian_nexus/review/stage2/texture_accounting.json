@@ -1,0 +1,504 @@
+{
+  "schema": "meridian_nexus_stage2_texture_accounting_v1",
+  "source": "review/stage2/constellations.json",
+  "source_sha256": "e770488f8738b4d39f1a10e09fb5aa87894e09ad66707944ea26e9f770f0e705",
+  "seed": 271828,
+  "constellation_group_count": 8,
+  "constellation_star_count": 56,
+  "connection_count": 59,
+  "isolated_star_count": 42,
+  "textures": [
+    {
+      "path": "textures/stage2/globe_basecolor.png",
+      "width": 4096,
+      "height": 2048,
+      "channels": "RGB",
+      "colorspace": "sRGB",
+      "png_bytes": 4293337,
+      "sha256": "abb19244a798d57cf3860f5080ba320566f3c31773f08b1319e1aec18dfde5ea",
+      "estimated_rgba8_bytes": 33554432
+    },
+    {
+      "path": "textures/stage2/globe_roughness.png",
+      "width": 2048,
+      "height": 1024,
+      "channels": "R",
+      "colorspace": "Non-Color",
+      "png_bytes": 373816,
+      "sha256": "9db6f98f7d54aa582c727553f69c140d5daf6d5cb7f8c28f414f3762ecc76d07",
+      "estimated_rgba8_bytes": 8388608
+    },
+    {
+      "path": "textures/stage2/globe_metallic.png",
+      "width": 2048,
+      "height": 1024,
+      "channels": "R",
+      "colorspace": "Non-Color",
+      "png_bytes": 30941,
+      "sha256": "f19fd31518fce0048a759425315889a1b69473867f4d8ffb0031777816b854a2",
+      "estimated_rgba8_bytes": 8388608
+    },
+    {
+      "path": "textures/stage2/globe_normal.png",
+      "width": 2048,
+      "height": 1024,
+      "channels": "RGB",
+      "colorspace": "Non-Color",
+      "png_bytes": 440355,
+      "sha256": "69c66ef38e0137bd3a4d96f8073c9ad466e81715ba54fa86063d6a0ed948fcb5",
+      "estimated_rgba8_bytes": 8388608
+    },
+    {
+      "path": "textures/stage2/globe_emission_mask.png",
+      "width": 4096,
+      "height": 2048,
+      "channels": "RGB",
+      "colorspace": "sRGB",
+      "png_bytes": 256823,
+      "sha256": "c4169270cd69f2b780a5592ee92138fe2233955dc50d26553d17383f296392c1",
+      "estimated_rgba8_bytes": 33554432
+    }
+  ],
+  "estimated_texture_memory_bytes_rgba8": 92274688,
+  "estimated_texture_memory_mib_rgba8": 88.0,
+  "texel_density": {
+    "equirectangular_width": 4096,
+    "equirectangular_height": 2048,
+    "circumference_m": 5.906194,
+    "vertical_arc_m": 2.953097,
+    "px_per_m_equator": 693.509,
+    "mm_per_px_equator": 1.4419,
+    "mm_per_px_vertical": 1.4419,
+    "horizontal_stretch_at_lat_60": 2.0,
+    "cap_edge_latitude_deg": 84.812,
+    "horizontal_stretch_at_cap_edge": 11.059,
+    "supporting_map_resolution": [
+      2048,
+      1024
+    ],
+    "decision": "4096 x 2048 base/emission; 2048 x 1024 roughness/metallic/normal",
+    "rationale": "1.44 mm/px at the equator and 2.89 mm/px at 60 deg latitude; 4096 keeps the constellation linework readable at 5 m and close inspection without the 4x memory of 8192. The polar caps cover the top/bottom 5.2 deg where equirectangular stretch exceeds 10.9x."
+  },
+  "coverage": {
+    "coordinate_mask_fraction": 0.017745,
+    "constellation_line_fraction": 0.005719,
+    "constellation_star_fraction": 0.002652,
+    "ring_fraction": 0.000402,
+    "emission_fraction": 0.012573,
+    "scratch_fraction": 0.00109
+  },
+  "seam_rms_255": {
+    "base_color": 1.1896,
+    "emission": 0.1557,
+    "roughness": 2.1808,
+    "metallic": 0.1332,
+    "normal": 10.6108
+  },
+  "star_positions": [
+    [
+      "group_01",
+      "g01s0",
+      -48.0,
+      28.0,
+      15.5
+    ],
+    [
+      "group_01",
+      "g01s1",
+      -39.0,
+      38.0,
+      11.5
+    ],
+    [
+      "group_01",
+      "g01s2",
+      -31.0,
+      44.0,
+      19.5
+    ],
+    [
+      "group_01",
+      "g01s3",
+      -24.0,
+      36.0,
+      13.0
+    ],
+    [
+      "group_01",
+      "g01s4",
+      -30.0,
+      26.0,
+      10.5
+    ],
+    [
+      "group_01",
+      "g01s5",
+      -37.0,
+      22.0,
+      11.5
+    ],
+    [
+      "group_01",
+      "g01s6",
+      -35.0,
+      52.0,
+      8.0
+    ],
+    [
+      "group_02",
+      "g02s0",
+      38.0,
+      58.0,
+      13.0
+    ],
+    [
+      "group_02",
+      "g02s1",
+      44.0,
+      66.0,
+      10.5
+    ],
+    [
+      "group_02",
+      "g02s2",
+      56.0,
+      68.0,
+      18.0
+    ],
+    [
+      "group_02",
+      "g02s3",
+      63.0,
+      58.0,
+      11.5
+    ],
+    [
+      "group_02",
+      "g02s4",
+      58.0,
+      47.0,
+      15.5
+    ],
+    [
+      "group_02",
+      "g02s5",
+      46.0,
+      48.0,
+      10.5
+    ],
+    [
+      "group_02",
+      "g02s6",
+      50.0,
+      58.0,
+      8.0
+    ],
+    [
+      "group_03",
+      "g03s0",
+      2.0,
+      -14.0,
+      15.5
+    ],
+    [
+      "group_03",
+      "g03s1",
+      9.0,
+      -8.0,
+      10.5
+    ],
+    [
+      "group_03",
+      "g03s2",
+      20.0,
+      -8.0,
+      11.5
+    ],
+    [
+      "group_03",
+      "g03s3",
+      28.0,
+      -15.0,
+      19.5
+    ],
+    [
+      "group_03",
+      "g03s4",
+      24.0,
+      -27.0,
+      13.0
+    ],
+    [
+      "group_03",
+      "g03s5",
+      15.0,
+      -32.0,
+      10.5
+    ],
+    [
+      "group_03",
+      "g03s6",
+      7.0,
+      -28.0,
+      11.5
+    ],
+    [
+      "group_03",
+      "g03s7",
+      33.0,
+      -24.0,
+      8.0
+    ],
+    [
+      "group_04",
+      "g04s0",
+      -88.0,
+      -56.0,
+      11.5
+    ],
+    [
+      "group_04",
+      "g04s1",
+      -82.0,
+      -48.0,
+      15.5
+    ],
+    [
+      "group_04",
+      "g04s2",
+      -75.0,
+      -40.0,
+      10.5
+    ],
+    [
+      "group_04",
+      "g04s3",
+      -68.0,
+      -32.0,
+      17.0
+    ],
+    [
+      "group_04",
+      "g04s4",
+      -72.0,
+      -46.0,
+      11.5
+    ],
+    [
+      "group_04",
+      "g04s5",
+      -79.0,
+      -54.0,
+      9.0
+    ],
+    [
+      "group_04",
+      "g04s6",
+      -84.0,
+      -62.0,
+      8.0
+    ],
+    [
+      "group_05",
+      "g05s0",
+      108.0,
+      -30.0,
+      10.5
+    ],
+    [
+      "group_05",
+      "g05s1",
+      114.0,
+      -25.0,
+      9.0
+    ],
+    [
+      "group_05",
+      "g05s2",
+      122.0,
+      -27.0,
+      13.0
+    ],
+    [
+      "group_05",
+      "g05s3",
+      128.0,
+      -34.0,
+      10.5
+    ],
+    [
+      "group_05",
+      "g05s4",
+      126.0,
+      -43.0,
+      17.0
+    ],
+    [
+      "group_05",
+      "g05s5",
+      118.0,
+      -48.0,
+      9.0
+    ],
+    [
+      "group_05",
+      "g05s6",
+      110.0,
+      -44.0,
+      11.5
+    ],
+    [
+      "group_06",
+      "g06s0",
+      140.0,
+      22.0,
+      10.5
+    ],
+    [
+      "group_06",
+      "g06s1",
+      146.0,
+      28.0,
+      13.0
+    ],
+    [
+      "group_06",
+      "g06s2",
+      153.0,
+      30.0,
+      18.0
+    ],
+    [
+      "group_06",
+      "g06s3",
+      160.0,
+      26.0,
+      11.5
+    ],
+    [
+      "group_06",
+      "g06s4",
+      166.0,
+      19.0,
+      9.0
+    ],
+    [
+      "group_06",
+      "g06s5",
+      158.0,
+      13.0,
+      13.0
+    ],
+    [
+      "group_06",
+      "g06s6",
+      149.0,
+      12.0,
+      10.5
+    ],
+    [
+      "group_07",
+      "g07s0",
+      -140.0,
+      68.0,
+      9.0
+    ],
+    [
+      "group_07",
+      "g07s1",
+      -133.0,
+      72.0,
+      11.5
+    ],
+    [
+      "group_07",
+      "g07s2",
+      -124.0,
+      70.0,
+      17.0
+    ],
+    [
+      "group_07",
+      "g07s3",
+      -118.0,
+      62.0,
+      10.5
+    ],
+    [
+      "group_07",
+      "g07s4",
+      -122.0,
+      54.0,
+      13.0
+    ],
+    [
+      "group_07",
+      "g07s5",
+      -132.0,
+      55.0,
+      9.0
+    ],
+    [
+      "group_07",
+      "g07s6",
+      -128.0,
+      64.0,
+      8.0
+    ],
+    [
+      "group_08",
+      "g08s0",
+      -123.2,
+      -6.5,
+      10.5
+    ],
+    [
+      "group_08",
+      "g08s1",
+      -117.2,
+      -9.5,
+      13.0
+    ],
+    [
+      "group_08",
+      "g08s2",
+      -109.2,
+      -10.5,
+      18.0
+    ],
+    [
+      "group_08",
+      "g08s3",
+      -102.2,
+      -7.5,
+      9.0
+    ],
+    [
+      "group_08",
+      "g08s4",
+      -105.2,
+      -18.5,
+      10.5
+    ],
+    [
+      "group_08",
+      "g08s5",
+      -115.2,
+      -19.5,
+      8.0
+    ]
+  ],
+  "palette_srgb_hex": {
+    "meridian_blue": "#365B70",
+    "deep_slate": "#233E50",
+    "muted_azure": "#648594",
+    "antique_brass": "#B69A5D",
+    "pale_gold": "#D4BC85",
+    "starlight_ivory": "#E8DFC7"
+  },
+  "notes": [
+    "No names, text, runes or real-world zodiac figures are baked into the asset textures.",
+    "The emission mask is an editable constellation-only RGB mask; the static Blender material keeps Emission Strength at 0.0.",
+    "The base colour includes only mineral variation and authored cartography; no studio lighting is baked."
+  ]
+}

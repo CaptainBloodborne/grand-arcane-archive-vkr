@@ -1,0 +1,1376 @@
+{
+ "stage": 5,
+ "generated": "2026-12-13T16:46:48.693305+00:00",
+ "units": "metre",
+ "coordinate_system": {
+  "blender": "Z up, Y into the room, origin at foundation centre on the floor",
+  "godot": "Y up, -Z forward; Blender (x, y, z) maps to Godot (x, z, -y)",
+  "globe_center_m": [
+   0.0,
+   0.0,
+   4.08
+  ]
+ },
+ "source": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+  "sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343",
+  "expected_sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343",
+  "preserved": {
+   "objects_compared": 94,
+   "objects_passed": 94,
+   "object_errors": [],
+   "material_errors": [],
+   "image_errors": [],
+   "unused_images_not_saved": [
+    "Globe | Atlas | Base colour",
+    "Globe | Atlas | Emission mask",
+    "Globe | Atlas | Metallic",
+    "Globe | Atlas | Normal",
+    "Globe | Atlas | Roughness"
+   ],
+   "migrated_socket_values": [],
+   "pass": true
+  }
+ },
+ "output": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+  "sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98",
+  "bytes": 2338806
+ },
+ "armillary": {
+  "collection": "03 | Armillary mechanism (Stage 5)",
+  "mesh_count": 41,
+  "object_count": 49,
+  "envelope_bbox": {
+   "min": [
+    -1.41500008,
+    -1.13147688,
+    2.71000004
+   ],
+   "max": [
+    1.41500008,
+    1.13147688,
+    5.49499989
+   ],
+   "size": [
+    2.83000016,
+    2.26295376,
+    2.78499985
+   ],
+   "center": [
+    0.0,
+    0.0,
+    4.10249996
+   ]
+  },
+  "envelope_radius_m": 1.41500008,
+  "authority_radius_m": 1.558735,
+  "authority_z_m": [
+   2.665973,
+   5.5
+  ],
+  "rings": {
+   "prime": {
+    "band_object": "MN5 | Ring | Prime band",
+    "inner_radius_m": 1.325,
+    "outer_radius_m": 1.415,
+    "axial_half_thickness_m": 0.0428,
+    "axial_thickness_m": 0.0856,
+    "band_bbox": {
+     "min": [
+      -1.41499996,
+      -0.04280043,
+      2.78000021
+     ],
+     "max": [
+      1.41499996,
+      0.0428004,
+      5.49499989
+     ],
+     "size": [
+      2.82999992,
+      0.08560082,
+      2.71499968
+     ],
+     "center": [
+      0.0,
+      -2e-08,
+      4.13749981
+     ]
+    },
+    "pivot": "MN5 | Pivot | Prime ring (fixed)",
+    "world_center_m": [
+     0.0,
+     0.0,
+     4.07999992
+    ],
+    "plane_normal_world": [
+     0.0,
+     -1.0,
+     -3e-07
+    ],
+    "allowed_rotation_deg": 0.0,
+    "fixed": true
+   },
+   "oblique": {
+    "band_object": "MN5 | Ring | Oblique band",
+    "inner_radius_m": 1.086,
+    "outer_radius_m": 1.154,
+    "axial_half_thickness_m": 0.031,
+    "axial_thickness_m": 0.062,
+    "band_bbox": {
+     "min": [
+      -1.06037474,
+      -0.58657455,
+      2.95290518
+     ],
+     "max": [
+      1.06037474,
+      0.58657455,
+      5.20709467
+     ],
+     "size": [
+      2.12074947,
+      1.17314911,
+      2.25418949
+     ],
+     "center": [
+      0.0,
+      0.0,
+      4.07999992
+     ]
+    },
+    "pivot": "MN5 | Pivot | Oblique ring",
+    "world_center_m": [
+     0.0,
+     0.0,
+     4.07999992
+    ],
+    "plane_normal_world": [
+     -0.41985691,
+     -0.87461984,
+     -0.24240519
+    ],
+    "allowed_rotation_deg": 360.0,
+    "fixed": false
+   },
+   "ecliptic": {
+    "band_object": "MN5 | Ring | Ecliptic band",
+    "inner_radius_m": 1.206,
+    "outer_radius_m": 1.284,
+    "axial_half_thickness_m": 0.035,
+    "axial_thickness_m": 0.07,
+    "band_bbox": {
+     "min": [
+      -1.28068829,
+      -1.13147688,
+      3.39816117
+     ],
+     "max": [
+      1.28068829,
+      1.13147688,
+      4.76183844
+     ],
+     "size": [
+      2.56137657,
+      2.26295376,
+      1.36367726
+     ],
+     "center": [
+      0.0,
+      0.0,
+      4.07999992
+     ]
+    },
+    "pivot": "MN5 | Pivot | Ecliptic ring",
+    "world_center_m": [
+     0.0,
+     0.0,
+     4.07999992
+    ],
+    "plane_normal_world": [
+     -0.10388903,
+     0.49687999,
+     -0.8615784
+    ],
+    "allowed_rotation_deg": 360.0,
+    "fixed": false
+   }
+  },
+  "supports": {
+   "MN5 | Support | Pedestal bearing adapter": {
+    "bbox": {
+     "min": [
+      -0.185,
+      -0.185,
+      2.71000004
+     ],
+     "max": [
+      0.185,
+      0.185,
+      2.72799993
+     ],
+     "size": [
+      0.37,
+      0.37,
+      0.01799989
+     ],
+     "center": [
+      0.0,
+      0.0,
+      2.71899986
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "pedestal_bearing_adapter",
+     "role": "fixed_support",
+     "seat_z_m": 2.71,
+     "seat_radius_m": 0.185,
+     "existing_interface": "Pedestal | Bearing hub cap"
+    }
+   },
+   "MN5 | Support | Central tapered column": {
+    "bbox": {
+     "min": [
+      -0.186,
+      -0.186,
+      2.72799993
+     ],
+     "max": [
+      0.186,
+      0.186,
+      3.0
+     ],
+     "size": [
+      0.37200001,
+      0.37200001,
+      0.27200007
+     ],
+     "center": [
+      0.0,
+      0.0,
+      2.86399984
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "central_support_column",
+     "role": "fixed_support",
+     "base_z_m": 2.728,
+     "top_z_m": 3.0,
+     "height_m": 0.272,
+     "taper_base_radius_m": 0.17,
+     "taper_top_radius_m": 0.096
+    }
+   },
+   "MN5 | Support | Bearing yoke": {
+    "bbox": {
+     "min": [
+      -0.58500004,
+      -0.192,
+      2.72033119
+     ],
+     "max": [
+      0.58500004,
+      0.192,
+      2.8599999
+     ],
+     "size": [
+      1.17000008,
+      0.384,
+      0.1396687
+     ],
+     "center": [
+      0.0,
+      0.0,
+      2.79016542
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "bearing_yoke",
+     "role": "primary_ring_bottom_support",
+     "yoke_z_m": 2.77,
+     "ring_trim_z_m": 2.78,
+     "shoe_centers_m": [
+      -0.42,
+      0.42
+     ],
+     "existing_interface": "central tapered column"
+    }
+   },
+   "MN5 | Support | Lower polar bearing": {
+    "bbox": {
+     "min": [
+      -0.12800001,
+      -0.12800001,
+      2.96000004
+     ],
+     "max": [
+      0.12800001,
+      0.12800001,
+      3.04200006
+     ],
+     "size": [
+      0.25600001,
+      0.25600001,
+      0.08200002
+     ],
+     "center": [
+      0.0,
+      0.0,
+      3.00099993
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "lower_polar_bearing",
+     "role": "fixed_trunnion_bearing",
+     "bore_radius_m": 0.058,
+     "bearing_z_range_m": [
+      2.96,
+      3.04
+     ]
+    }
+   },
+   "MN5 | Support | South polar seat": {
+    "bbox": {
+     "min": [
+      -0.10455538,
+      -0.10455538,
+      3.05999994
+     ],
+     "max": [
+      0.10455538,
+      0.10455538,
+      3.11800003
+     ],
+     "size": [
+      0.20911075,
+      0.20911075,
+      0.05800009
+     ],
+     "center": [
+      0.0,
+      0.0,
+      3.08899999
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "south_polar_seat",
+     "role": "fixed_thrust_seat",
+     "bore_radius_m": 0.058,
+     "axial_gap_to_fitting_m": 0.002
+    }
+   },
+   "MN5 | Spindle | South trunnion": {
+    "bbox": {
+     "min": [
+      -0.055,
+      -0.055,
+      3.0
+     ],
+     "max": [
+      0.055,
+      0.055,
+      3.13599992
+     ],
+     "size": [
+      0.11,
+      0.11,
+      0.13599992
+     ],
+     "center": [
+      0.0,
+      0.0,
+      3.06799984
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "south_polar_trunnion",
+     "role": "fixed_polar_axle",
+     "radius_m": 0.055,
+     "length_m": 0.136,
+     "z_range_m": [
+      3.0,
+      3.136
+     ],
+     "fitting_bore_m": 0.0602,
+     "radial_clearance_m": 0.0052,
+     "collar": false
+    }
+   },
+   "MN5 | Spindle | North trunnion": {
+    "bbox": {
+     "min": [
+      -0.075,
+      -0.075,
+      5.02400017
+     ],
+     "max": [
+      0.075,
+      0.075,
+      5.41000032
+     ],
+     "size": [
+      0.15000001,
+      0.15000001,
+      0.38600016
+     ],
+     "center": [
+      0.0,
+      0.0,
+      5.21700001
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "north_polar_trunnion",
+     "role": "fixed_polar_axle",
+     "radius_m": 0.055,
+     "length_m": 0.386,
+     "z_range_m": [
+      5.024,
+      5.41
+     ],
+     "fitting_bore_m": 0.0602,
+     "radial_clearance_m": 0.0052,
+     "collar": true
+    }
+   },
+   "MN5 | Support | North polar seat": {
+    "bbox": {
+     "min": [
+      -0.10455538,
+      -0.10455538,
+      5.04199982
+     ],
+     "max": [
+      0.10455538,
+      0.10455538,
+      5.0999999
+     ],
+     "size": [
+      0.20911075,
+      0.20911075,
+      0.05800009
+     ],
+     "center": [
+      0.0,
+      0.0,
+      5.0710001
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "north_polar_seat",
+     "role": "fixed_thrust_seat",
+     "bore_radius_m": 0.058,
+     "axial_gap_to_fitting_m": 0.002
+    }
+   },
+   "MN5 | Support | Upper bearing bridge": {
+    "bbox": {
+     "min": [
+      -0.14,
+      -0.122,
+      5.31400013
+     ],
+     "max": [
+      0.14,
+      0.122,
+      5.48900032
+     ],
+     "size": [
+      0.28,
+      0.244,
+      0.17500019
+     ],
+     "center": [
+      0.0,
+      0.0,
+      5.40150023
+     ]
+    },
+    "custom_properties": {
+     "stage": 5,
+     "part": "upper_bearing_bridge",
+     "role": "primary_ring_top_support",
+     "bridge_z_m": 5.36,
+     "saddle_z_range_m": [
+      5.43,
+      5.495
+     ],
+     "saddle_span_m": 0.28,
+     "strap_spacing_m": 0.144,
+     "bearing_bore_m": 0.058,
+     "existing_interface": "Globe | North polar fitting"
+    }
+   }
+  },
+  "guides": {
+   "oblique": {
+    "bracket_object": "MN5 | Guide | Oblique roller brackets",
+    "bracket_bbox": {
+     "min": [
+      -0.67441171,
+      -0.05616479,
+      2.92523122
+     ],
+     "max": [
+      0.67441171,
+      0.05616479,
+      5.23476839
+     ],
+     "size": [
+      1.34882343,
+      0.11232959,
+      2.30953717
+     ],
+     "center": [
+      0.0,
+      0.0,
+      4.07999992
+     ]
+    },
+    "wheel_objects": [
+     "MN5 | Guide | Oblique roller wheel A",
+     "MN5 | Guide | Oblique roller wheel B"
+    ],
+    "wheel_radius_m": 0.014,
+    "wheel_width_m": 0.03,
+    "wheel_radial_center_m": {
+     "A": 1.16950018,
+     "B": 1.16950018
+    },
+    "wheel_to_band_clearance_m": 0.001622,
+    "fork_to_band_clearance_m": 0.002,
+    "bracket_to_prime_m": 0.0
+   },
+   "ecliptic": {
+    "bracket_object": "MN5 | Guide | Ecliptic roller brackets",
+    "bracket_bbox": {
+     "min": [
+      -1.32809234,
+      -0.04976747,
+      3.87187934
+     ],
+     "max": [
+      1.32809234,
+      0.04976743,
+      4.28812027
+     ],
+     "size": [
+      2.65618467,
+      0.0995349,
+      0.41624093
+     ],
+     "center": [
+      0.0,
+      -2e-08,
+      4.07999992
+     ]
+    },
+    "wheel_objects": [
+     "MN5 | Guide | Ecliptic roller wheel A",
+     "MN5 | Guide | Ecliptic roller wheel B"
+    ],
+    "wheel_radius_m": 0.014,
+    "wheel_width_m": 0.03,
+    "wheel_radial_center_m": {
+     "A": 1.29949997,
+     "B": 1.29949997
+    },
+    "wheel_to_band_clearance_m": 0.001771,
+    "fork_to_band_clearance_m": 0.002,
+    "bracket_to_prime_m": 0.000192
+   }
+  },
+  "clearances": {
+   "rings": {
+    "prime_to_oblique": 0.170414,
+    "prime_to_ecliptic": 0.040369,
+    "oblique_to_ecliptic": 0.051434
+   },
+   "gems_to_bands": {
+    "Fire": {
+     "prime_m": 0.033516,
+     "oblique_m": 0.378843,
+     "ecliptic_m": 0.30621
+    },
+    "Frost": {
+     "prime_m": 0.035538,
+     "oblique_m": 0.37939,
+     "ecliptic_m": 0.307169
+    },
+    "Nature": {
+     "prime_m": 0.410907,
+     "oblique_m": 0.036666,
+     "ecliptic_m": 1.225053
+    },
+    "Arcane": {
+     "prime_m": 0.411239,
+     "oblique_m": 0.031117,
+     "ecliptic_m": 1.224366
+    }
+   },
+   "mounts_to_moving_bands": {
+    "Fire": {
+     "claw setting": {
+      "oblique_m": 0.329482,
+      "ecliptic_m": 0.288992
+     },
+     "mount arm": {
+      "oblique_m": 0.127518,
+      "ecliptic_m": 0.196532
+     },
+     "mount shoe": {
+      "oblique_m": 0.332956,
+      "ecliptic_m": 0.313069
+     }
+    },
+    "Frost": {
+     "claw setting": {
+      "oblique_m": 0.329482,
+      "ecliptic_m": 0.288993
+     },
+     "mount arm": {
+      "oblique_m": 0.127518,
+      "ecliptic_m": 0.196532
+     },
+     "mount shoe": {
+      "oblique_m": 0.332956,
+      "ecliptic_m": 0.313069
+     }
+    },
+    "Nature": {
+     "claw setting": {
+      "oblique_m": 0.012012,
+      "ecliptic_m": 1.208376
+     },
+     "mount arm": {
+      "oblique_m": 0.458204,
+      "ecliptic_m": 0.801902
+     },
+     "mount shoe": {
+      "oblique_m": 0.454981,
+      "ecliptic_m": 1.04811
+     }
+    },
+    "Arcane": {
+     "claw setting": {
+      "oblique_m": 0.012012,
+      "ecliptic_m": 1.208375
+     },
+     "mount arm": {
+      "oblique_m": 0.458204,
+      "ecliptic_m": 0.801902
+     },
+     "mount shoe": {
+      "oblique_m": 0.454981,
+      "ecliptic_m": 1.04811
+     }
+    }
+   },
+   "globe_overlap_triangle_counts": {
+    "MN5 | Support | Pedestal bearing adapter": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Support | Central tapered column": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Support | Bearing yoke": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Support | Lower polar bearing": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Support | South polar seat": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Spindle | South trunnion": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Spindle | North trunnion": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Support | North polar seat": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    },
+    "MN5 | Support | Upper bearing bridge": {
+     "Globe | Celestial atlas body": 0,
+     "Globe | Equatorial band": 0,
+     "Globe | North polar fitting": 0,
+     "Globe | South polar fitting": 0
+    }
+   },
+   "trunnions": {
+    "MN5 | Spindle | South trunnion": {
+     "fitting": 0.005198,
+     "atlas_body": 0.004,
+     "atlas_overlap": 0
+    },
+    "MN5 | Spindle | North trunnion": {
+     "fitting": 0.005198,
+     "atlas_body": 0.004,
+     "atlas_overlap": 0
+    }
+   }
+  }
+ },
+ "elements": {
+  "Fire": {
+   "center_expected_m": [
+    -1.20245802,
+    -0.26036501,
+    4.68302202
+   ],
+   "center_measured_m": [
+    -1.20245802,
+    -0.26036501,
+    4.68302202
+   ],
+   "center_error_m": 0.0,
+   "radius_from_globe_center_m": 1.37015726,
+   "diameter_bbox_m": [
+    0.37,
+    0.37,
+    0.35211
+   ],
+   "material": "MN5 | Fire carnelian",
+   "setting_object": "MN5 | Element | Fire claw setting",
+   "shoe_object": "MN5 | Element | Fire mount shoe",
+   "arm_object": "MN5 | Element | Fire mount arm",
+   "arm_length_m": 0.287765,
+   "mount_angle_deg": 206.633361,
+   "mount_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "arm_root_world_m": [
+    -1.2022866,
+    -0.073,
+    4.68293619
+   ],
+   "arm_end_world_m": [
+    -1.10859919,
+    0.19499999,
+    4.63595247
+   ]
+  },
+  "Frost": {
+   "center_expected_m": [
+    1.20245802,
+    0.26036501,
+    3.47697711
+   ],
+   "center_measured_m": [
+    1.20245802,
+    0.26036501,
+    3.47697711
+   ],
+   "center_error_m": 0.0,
+   "radius_from_globe_center_m": 1.37015758,
+   "diameter_bbox_m": [
+    0.3663,
+    0.37,
+    0.363
+   ],
+   "material": "MN5 | Frost quartz",
+   "setting_object": "MN5 | Element | Frost claw setting",
+   "shoe_object": "MN5 | Element | Frost mount shoe",
+   "arm_object": "MN5 | Element | Frost mount arm",
+   "arm_length_m": 0.287765,
+   "mount_angle_deg": 26.633388,
+   "mount_axis_world": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "arm_root_world_m": [
+    1.20228636,
+    0.073,
+    3.47706318
+   ],
+   "arm_end_world_m": [
+    1.10859931,
+    -0.19499999,
+    3.52404642
+   ]
+  },
+  "Nature": {
+   "center_expected_m": [
+    -0.65175498,
+    0.62905002,
+    3.05197096
+   ],
+   "center_measured_m": [
+    -0.65175498,
+    0.62905002,
+    3.05197096
+   ],
+   "center_error_m": 0.0,
+   "radius_from_globe_center_m": 1.37015764,
+   "diameter_bbox_m": [
+    0.37,
+    0.3774,
+    0.35211
+   ],
+   "material": "MN5 | Nature jade",
+   "setting_object": "MN5 | Element | Nature claw setting",
+   "shoe_object": "MN5 | Element | Nature mount shoe",
+   "arm_object": "MN5 | Element | Nature mount arm",
+   "arm_length_m": 0.354979,
+   "mount_angle_deg": 122.374086,
+   "mount_axis_world": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "arm_root_world_m": [
+    -0.72017336,
+    0.073,
+    2.94405317
+   ],
+   "arm_end_world_m": [
+    -0.59553325,
+    -0.19499999,
+    3.14065075
+   ]
+  },
+  "Arcane": {
+   "center_expected_m": [
+    0.65175498,
+    -0.62905002,
+    5.10802889
+   ],
+   "center_measured_m": [
+    0.65175498,
+    -0.62905002,
+    5.10802889
+   ],
+   "center_error_m": 0.0,
+   "radius_from_globe_center_m": 1.37015764,
+   "diameter_bbox_m": [
+    0.3737,
+    0.37,
+    0.363
+   ],
+   "material": "MN5 | Arcane fluorite",
+   "setting_object": "MN5 | Element | Arcane claw setting",
+   "shoe_object": "MN5 | Element | Arcane mount shoe",
+   "arm_object": "MN5 | Element | Arcane mount arm",
+   "arm_length_m": 0.354979,
+   "mount_angle_deg": 302.374086,
+   "mount_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "arm_root_world_m": [
+    0.72017336,
+    -0.073,
+    5.21594667
+   ],
+   "arm_end_world_m": [
+    0.59553325,
+    0.19499999,
+    5.0193491
+   ]
+  }
+ },
+ "preserved": {
+  "foundation": {
+   "collection": "01 | Foundation",
+   "mesh_count": 4,
+   "bbox": {
+    "min": [
+     -1.75001538,
+     -1.75001538,
+     0.0
+    ],
+    "max": [
+     1.75001538,
+     1.75001538,
+     0.72000003
+    ],
+    "size": [
+     3.50003076,
+     3.50003076,
+     0.72000003
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.36000001
+    ]
+   }
+  },
+  "pedestal": {
+   "collection": "02 | Pedestal",
+   "mesh_count": 33,
+   "bbox": {
+    "min": [
+     -1.47997332,
+     -1.47997332,
+     0.72000003
+    ],
+    "max": [
+     1.47997332,
+     1.47997332,
+     2.71000004
+    ],
+    "size": [
+     2.95994663,
+     2.95994663,
+     1.99000001
+    ],
+    "center": [
+     0.0,
+     0.0,
+     1.71500003
+    ]
+   }
+  },
+  "globe": {
+   "collection": "03a | Celestial globe (Stage 2)",
+   "mesh_count": 4,
+   "bbox": {
+    "min": [
+     -0.9599995,
+     -0.9599995,
+     3.11999989
+    ],
+    "max": [
+     0.9599995,
+     0.9599995,
+     5.03999996
+    ],
+    "size": [
+     1.919999,
+     1.919999,
+     1.92000008
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "body_diameter_m": 1.88,
+   "centre_m": [
+    0.0,
+    0.0,
+    4.08
+   ],
+   "equatorial_band_z_m": [
+    4.055,
+    4.105
+   ],
+   "south_fitting_z_m": [
+    3.12,
+    3.16
+   ],
+   "north_fitting_z_m": [
+    5.0,
+    5.04
+   ],
+   "fitting_bore_radius_m": 0.0602,
+   "body_z_m": [
+    3.14,
+    5.02
+   ]
+  },
+  "mosaic": {
+   "collection": "04 | Context | Compass mosaic (temporary)",
+   "mesh_count": 11,
+   "bbox": {
+    "min": [
+     -3.5,
+     -3.5,
+     0.002
+    ],
+    "max": [
+     3.5,
+     3.5,
+     0.017
+    ],
+    "size": [
+     7.0,
+     7.0,
+     0.015
+    ],
+    "center": [
+     0.0,
+     0.0,
+     0.0095
+    ]
+   }
+  }
+ },
+ "motion": {
+  "globe": {
+   "pivot": "GlobePivot",
+   "axis": "LOCAL_Z",
+   "allowed_rotation_deg": 360.0,
+   "documented_clearance_m": 0.126
+  },
+  "prime_ring": {
+   "fixed": true,
+   "allowed_rotation_deg": 0.0
+  },
+  "oblique_ring": {
+   "allowed_rotation_deg": 360.0,
+   "axis": "LOCAL_Z"
+  },
+  "ecliptic_ring": {
+   "allowed_rotation_deg": 360.0,
+   "axis": "LOCAL_Z"
+  },
+  "guide_wheels": {
+   "allowed_rotation_deg": 360.0,
+   "axis": "LOCAL_Z",
+   "axle_clearance_m": 0.0005
+  }
+ },
+ "pbr": {
+  "maps": [
+   {
+    "file": "fire_carnelian_basecolor.png",
+    "material": "MN5 | Fire carnelian",
+    "role": "base_color",
+    "colorspace": "sRGB",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "d8b75f78de2675ee1c4dda391064b9d48d64b58ae0fd824ff3a4fea5b4eccadd",
+    "bytes": 149353,
+    "exists": true,
+    "actual_sha256": "d8b75f78de2675ee1c4dda391064b9d48d64b58ae0fd824ff3a4fea5b4eccadd",
+    "actual_bytes": 149353,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 149353
+    }
+   },
+   {
+    "file": "fire_carnelian_roughness.png",
+    "material": "MN5 | Fire carnelian",
+    "role": "roughness",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "d19066c0738c8e6c47d5b00d15d638a17950814890b51308dd934cfb54871cbf",
+    "bytes": 32400,
+    "exists": true,
+    "actual_sha256": "d19066c0738c8e6c47d5b00d15d638a17950814890b51308dd934cfb54871cbf",
+    "actual_bytes": 32400,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 32400
+    }
+   },
+   {
+    "file": "fire_carnelian_normal.png",
+    "material": "MN5 | Fire carnelian",
+    "role": "normal",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "b99ce0e1011f5c0f9c4a6467ba9ede0e1d5b8ed9ac6726854ecb38c6ee42d081",
+    "bytes": 122688,
+    "exists": true,
+    "actual_sha256": "b99ce0e1011f5c0f9c4a6467ba9ede0e1d5b8ed9ac6726854ecb38c6ee42d081",
+    "actual_bytes": 122688,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 122688
+    }
+   },
+   {
+    "file": "frost_quartz_basecolor.png",
+    "material": "MN5 | Frost quartz",
+    "role": "base_color",
+    "colorspace": "sRGB",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "015e0531b81fca9c61d6cdab275bd4cc3c559627a7652aedbdd14a2e31e5e6f5",
+    "bytes": 223349,
+    "exists": true,
+    "actual_sha256": "015e0531b81fca9c61d6cdab275bd4cc3c559627a7652aedbdd14a2e31e5e6f5",
+    "actual_bytes": 223349,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 223349
+    }
+   },
+   {
+    "file": "frost_quartz_roughness.png",
+    "material": "MN5 | Frost quartz",
+    "role": "roughness",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "ddafdac698eb35658ffa379b15e8668a5c548bbc61c0c798ae4cf20fa15a6038",
+    "bytes": 30328,
+    "exists": true,
+    "actual_sha256": "ddafdac698eb35658ffa379b15e8668a5c548bbc61c0c798ae4cf20fa15a6038",
+    "actual_bytes": 30328,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 30328
+    }
+   },
+   {
+    "file": "frost_quartz_normal.png",
+    "material": "MN5 | Frost quartz",
+    "role": "normal",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "2d7d96b7172778182f6e9b8d912c5ea778b8c7b3459883ae1ef121bf72508f76",
+    "bytes": 151034,
+    "exists": true,
+    "actual_sha256": "2d7d96b7172778182f6e9b8d912c5ea778b8c7b3459883ae1ef121bf72508f76",
+    "actual_bytes": 151034,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 151034
+    }
+   },
+   {
+    "file": "nature_jade_basecolor.png",
+    "material": "MN5 | Nature jade",
+    "role": "base_color",
+    "colorspace": "sRGB",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "f48f0964a4144b3763863dde90d27ddfce75bf60e77763b61512be075894a295",
+    "bytes": 140638,
+    "exists": true,
+    "actual_sha256": "f48f0964a4144b3763863dde90d27ddfce75bf60e77763b61512be075894a295",
+    "actual_bytes": 140638,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 140638
+    }
+   },
+   {
+    "file": "nature_jade_roughness.png",
+    "material": "MN5 | Nature jade",
+    "role": "roughness",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "99d8ebdbd7c3a863b7c48c856c2f822f812a937dd6f8222404905b0645673598",
+    "bytes": 37700,
+    "exists": true,
+    "actual_sha256": "99d8ebdbd7c3a863b7c48c856c2f822f812a937dd6f8222404905b0645673598",
+    "actual_bytes": 37700,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 37700
+    }
+   },
+   {
+    "file": "nature_jade_normal.png",
+    "material": "MN5 | Nature jade",
+    "role": "normal",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "2b82d88770a0a0add9aa5ff627c51f714e49066f4c6337053ece0b8e8c16e397",
+    "bytes": 122261,
+    "exists": true,
+    "actual_sha256": "2b82d88770a0a0add9aa5ff627c51f714e49066f4c6337053ece0b8e8c16e397",
+    "actual_bytes": 122261,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 122261
+    }
+   },
+   {
+    "file": "arcane_fluorite_basecolor.png",
+    "material": "MN5 | Arcane fluorite",
+    "role": "base_color",
+    "colorspace": "sRGB",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "b76682a7b3973df26e9407d1e2c7d74a45390c3b46d213be8643268164441d23",
+    "bytes": 156678,
+    "exists": true,
+    "actual_sha256": "b76682a7b3973df26e9407d1e2c7d74a45390c3b46d213be8643268164441d23",
+    "actual_bytes": 156678,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 156678
+    }
+   },
+   {
+    "file": "arcane_fluorite_roughness.png",
+    "material": "MN5 | Arcane fluorite",
+    "role": "roughness",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "751879adc307d73da4c2256e283bbf810017714b33185124b912321df93bc4b9",
+    "bytes": 28798,
+    "exists": true,
+    "actual_sha256": "751879adc307d73da4c2256e283bbf810017714b33185124b912321df93bc4b9",
+    "actual_bytes": 28798,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 28798
+    }
+   },
+   {
+    "file": "arcane_fluorite_normal.png",
+    "material": "MN5 | Arcane fluorite",
+    "role": "normal",
+    "colorspace": "Non-Color",
+    "resolution": [
+     512,
+     512
+    ],
+    "metallic": 0.0,
+    "sha256": "3338ba5d410aa3f61930f0a9f710d323cbc79cc051df13571b487db1149a7ae2",
+    "bytes": 103343,
+    "exists": true,
+    "actual_sha256": "3338ba5d410aa3f61930f0a9f710d323cbc79cc051df13571b487db1149a7ae2",
+    "actual_bytes": 103343,
+    "image": {
+     "size": [
+      512,
+      512
+     ],
+     "mode": "RGB",
+     "format": "PNG",
+     "bytes": 103343
+    }
+   }
+  ],
+  "strategy": {
+   "base_color": "sRGB PNG, UV-mapped",
+   "roughness": "Non-Color PNG, UV-mapped",
+   "normal": "OpenGL +Y tangent-space PNG, UV-mapped, strength 1.0",
+   "metallic": "constant 0.0",
+   "emission": "none",
+   "shader": "Principled BSDF only; no custom shader"
+  }
+ }
+}

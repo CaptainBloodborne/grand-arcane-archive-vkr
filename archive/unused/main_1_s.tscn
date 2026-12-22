@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://b4unexsq45cws"]
+
+[ext_resource type="Script" uid="uid://c4m4y1ii7gkhr" path="res://scripts/main.gd" id="1_ff31q"]
+[ext_resource type="Texture2D" uid="uid://cvq8m0kiikjcm" path="res://assets/textures/hinoki_planks_diff_2k.jpg" id="2_23nyl"]
+[ext_resource type="Texture2D" uid="uid://cqiq15a7om328" path="res://assets/textures/hinoki_planks_nor_gl_2k.jpg" id="3_78nth"]
+[ext_resource type="Texture2D" uid="uid://p2vh2h1lww4l" path="res://assets/textures/hinoki_planks_rough_2k.jpg" id="4_gsb42"]
+[ext_resource type="Material" uid="uid://bskfpd3ift38t" path="res://materials/brick_wall_material_3d.tres" id="5_2d26u"]
+[ext_resource type="PackedScene" uid="uid://dj6flsub4hsuq" path="res://scenes/player.tscn" id="6_0pawl"]
+[ext_resource type="PackedScene" uid="uid://v3lcyu1wvvxe" path="res://scenes/shelf.tscn" id="7_d4vet"]
+[ext_resource type="PackedScene" uid="uid://cdqepa0smiluk" path="res://scenes/book_table.tscn" id="8_a07wy"]
+[ext_resource type="Script" uid="uid://du6xdqginyajn" path="res://scripts/book_spawner.gd" id="9_x1udu"]
+[ext_resource type="PackedScene" uid="uid://1quxo5ncmiqj" path="res://scenes/book.tscn" id="10_381qn"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_26uyq"]
+albedo_texture = ExtResource("2_23nyl")
+roughness = 0.75
+roughness_texture = ExtResource("4_gsb42")
+normal_enabled = true
+normal_scale = 5.0
+normal_texture = ExtResource("3_78nth")
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0xm2m"]
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_0xm2m")
+
+[sub_resource type="Environment" id="Environment_7dm0k"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+tonemap_mode = 4
+ssao_enabled = true
+
+[node name="Main" type="Node3D" unique_id=1801487125]
+script = ExtResource("1_ff31q")
+end_scene = "uid://dkv8ydo7b46hw"
+
+[node name="Floor" type="CSGBox3D" parent="." unique_id=916975245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0012357235, -0.25, -0.11729491)
+use_collision = true
+collision_mask = 0
+size = Vector3(10, 0.5, 10)
+material = SubResource("StandardMaterial3D_26uyq")
+
+[node name="WallNorth" type="CSGBox3D" parent="." unique_id=76551182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -5)
+use_collision = true
+size = Vector3(10, 3, 0.5)
+material = ExtResource("5_2d26u")
+
+[node name="WallSouth" type="CSGBox3D" parent="." unique_id=2083327908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 5)
+use_collision = true
+size = Vector3(10, 3, 0.5)
+material = ExtResource("5_2d26u")
+
+[node name="WallEast" type="CSGBox3D" parent="." unique_id=1866435615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.5, 0)
+use_collision = true
+size = Vector3(0.5, 3, 10)
+material = ExtResource("5_2d26u")
+
+[node name="WallWest" type="CSGBox3D" parent="." unique_id=976745410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.5, 0)
+use_collision = true
+size = Vector3(0.5, 3, 10)
+material = ExtResource("5_2d26u")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2071862565]
+environment = SubResource("Environment_7dm0k")
+
+[node name="Player" parent="." unique_id=1441987830 instance=ExtResource("6_0pawl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7504795, 0)
+
+[node name="Shelf" parent="." unique_id=1214841465 instance=ExtResource("7_d4vet")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4.5)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=128965164]
+
+[node name="Crosshair" type="CenterContainer" parent="HUD" unique_id=1788694513]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect" type="ColorRect" parent="HUD/Crosshair" unique_id=1497470724]
+custom_minimum_size = Vector2(4, 4)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.44074616, 0.7719269, 0.2597238, 1)
+
+[node name="WinLabel" type="Label" parent="HUD" unique_id=331499958]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -67.5
+offset_top = -11.5
+offset_right = 67.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "Library is tide up!"
+horizontal_alignment = 1
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1264929023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15292192, 5.0588436, 0.940881)
+light_energy = 5.608
+shadow_enabled = true
+omni_range = 26.043257
+
+[node name="book_table" parent="." unique_id=2105427858 instance=ExtResource("8_a07wy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9559233, 0, 0)
+
+[node name="Books" type="Node3D" parent="book_table" unique_id=188525329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5971023, 0)
+script = ExtResource("9_x1udu")
+book_scene = ExtResource("10_381qn")
+books_per_color = 9

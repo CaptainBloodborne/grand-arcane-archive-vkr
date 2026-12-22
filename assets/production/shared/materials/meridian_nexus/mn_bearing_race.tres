@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "MN | Bearing race"
+albedo_color = Color(0.017642, 0.016807, 0.013702, 1)
+metallic = 0.78
+roughness = 0.36
+cull_mode = 2

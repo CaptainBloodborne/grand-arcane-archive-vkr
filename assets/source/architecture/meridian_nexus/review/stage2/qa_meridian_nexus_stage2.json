@@ -1,0 +1,948 @@
+{
+  "schema": "meridian_nexus_stage2_qa_v1",
+  "source": "meridian_nexus/meridian_nexus_stage2.blend",
+  "blender_version": "5.3.1",
+  "target_sha256": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d",
+  "target_size_bytes": 1785660,
+  "revision_hashes": {
+    "meridian_nexus_stage1.blend": "bfd78b30134c61b81e06ecd1bc452e99f08b48bf993d82602e749625937fa8fb",
+    "meridian_nexus_stage1_1.blend": "50a8c46a0314b2e2dcb9356db511ae3f553f9ca66dbac058dbef72fee71da0b6",
+    "meridian_nexus_stage1_2.blend": "5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd"
+  },
+  "counts": {
+    "objects": 109,
+    "types": {
+      "MESH": 79,
+      "EMPTY": 7,
+      "FONT": 10,
+      "CAMERA": 8,
+      "LIGHT": 5
+    },
+    "meshes": 79,
+    "materials": 18,
+    "images": 7,
+    "texts": 2,
+    "asset_meshes": 37,
+    "asset_triangles": 59104,
+    "asset_vertices": 30368,
+    "globe_meshes": 4,
+    "globe_triangles": 31712,
+    "scene_triangles": 109014,
+    "preserved_objects": 104
+  },
+  "globe": {
+    "body": {
+      "vertices": 12642,
+      "edges": 25440,
+      "polygons": 12800,
+      "triangles": 25280,
+      "fingerprint_triangles": 25280,
+      "mesh_hash": "c8b34e7002750d477e3790ca3b3edf4bfab1fba9adfe84fd3eb776a5d862dba5"
+    },
+    "band": {
+      "vertices": 1536,
+      "edges": 2784,
+      "polygons": 1392,
+      "triangles": 2784,
+      "fingerprint_triangles": 2784,
+      "mesh_hash": "b7e651d20b7a6fc54ba4423ea323a50434078fd4dccb468031d3f8f58173354b"
+    },
+    "north_cap": {
+      "vertices": 960,
+      "edges": 1824,
+      "polygons": 912,
+      "triangles": 1824,
+      "fingerprint_triangles": 1824,
+      "mesh_hash": "d895bb144867194cd5d052273fbc4a9b3569d2ed215a704a5ee36866e08f01f9"
+    },
+    "south_cap": {
+      "vertices": 960,
+      "edges": 1824,
+      "polygons": 912,
+      "triangles": 1824,
+      "fingerprint_triangles": 1824,
+      "mesh_hash": "0e988afd23591998f2830f0bb3b9868248c82190808ac5f29c4c47c35d3196d5"
+    },
+    "pivot_world": [
+      0.0,
+      0.0,
+      4.07999992
+    ],
+    "band_bbox": {
+      "min": [
+        -0.9599995,
+        -0.9599995,
+        4.05499983
+      ],
+      "max": [
+        0.9599995,
+        0.9599995,
+        4.10500002
+      ],
+      "size": [
+        1.919999,
+        1.919999,
+        0.05000019
+      ],
+      "center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    "north_bbox": {
+      "min": [
+        -0.085,
+        -0.085,
+        5.0
+      ],
+      "max": [
+        0.085,
+        0.085,
+        5.03999996
+      ],
+      "size": [
+        0.17,
+        0.17,
+        0.03999996
+      ],
+      "center": [
+        0.0,
+        0.0,
+        5.01999998
+      ]
+    },
+    "south_bbox": {
+      "min": [
+        -0.085,
+        -0.085,
+        3.11999989
+      ],
+      "max": [
+        0.085,
+        0.085,
+        3.15999985
+      ],
+      "size": [
+        0.17,
+        0.17,
+        0.03999996
+      ],
+      "center": [
+        0.0,
+        0.0,
+        3.13999987
+      ]
+    }
+  },
+  "textures": {
+    "rows": [
+      {
+        "path": "textures/stage2/globe_basecolor.png",
+        "width": 4096,
+        "height": 2048,
+        "channels": "RGB",
+        "colorspace": "sRGB",
+        "png_bytes": 4293337,
+        "sha256": "abb19244a798d57cf3860f5080ba320566f3c31773f08b1319e1aec18dfde5ea",
+        "estimated_rgba8_bytes": 33554432
+      },
+      {
+        "path": "textures/stage2/globe_roughness.png",
+        "width": 2048,
+        "height": 1024,
+        "channels": "R",
+        "colorspace": "Non-Color",
+        "png_bytes": 373816,
+        "sha256": "9db6f98f7d54aa582c727553f69c140d5daf6d5cb7f8c28f414f3762ecc76d07",
+        "estimated_rgba8_bytes": 8388608
+      },
+      {
+        "path": "textures/stage2/globe_metallic.png",
+        "width": 2048,
+        "height": 1024,
+        "channels": "R",
+        "colorspace": "Non-Color",
+        "png_bytes": 30941,
+        "sha256": "f19fd31518fce0048a759425315889a1b69473867f4d8ffb0031777816b854a2",
+        "estimated_rgba8_bytes": 8388608
+      },
+      {
+        "path": "textures/stage2/globe_normal.png",
+        "width": 2048,
+        "height": 1024,
+        "channels": "RGB",
+        "colorspace": "Non-Color",
+        "png_bytes": 440355,
+        "sha256": "69c66ef38e0137bd3a4d96f8073c9ad466e81715ba54fa86063d6a0ed948fcb5",
+        "estimated_rgba8_bytes": 8388608
+      },
+      {
+        "path": "textures/stage2/globe_emission_mask.png",
+        "width": 4096,
+        "height": 2048,
+        "channels": "RGB",
+        "colorspace": "sRGB",
+        "png_bytes": 256823,
+        "sha256": "c4169270cd69f2b780a5592ee92138fe2233955dc50d26553d17383f296392c1",
+        "estimated_rgba8_bytes": 33554432
+      }
+    ],
+    "estimated_texture_memory_mib_rgba8": 88.0,
+    "seam_rms_255": {
+      "base_color": 1.1896,
+      "emission": 0.1557,
+      "roughness": 2.1808,
+      "metallic": 0.1332,
+      "normal": 10.6108
+    },
+    "coverage": {
+      "coordinate_mask_fraction": 0.017745,
+      "constellation_line_fraction": 0.005719,
+      "constellation_star_fraction": 0.002652,
+      "ring_fraction": 0.000402,
+      "emission_fraction": 0.012573,
+      "scratch_fraction": 0.00109
+    },
+    "texel_density": {
+      "equirectangular_width": 4096,
+      "equirectangular_height": 2048,
+      "circumference_m": 5.906194,
+      "vertical_arc_m": 2.953097,
+      "px_per_m_equator": 693.509,
+      "mm_per_px_equator": 1.4419,
+      "mm_per_px_vertical": 1.4419,
+      "horizontal_stretch_at_lat_60": 2.0,
+      "cap_edge_latitude_deg": 84.812,
+      "horizontal_stretch_at_cap_edge": 11.059,
+      "supporting_map_resolution": [
+        2048,
+        1024
+      ],
+      "decision": "4096 x 2048 base/emission; 2048 x 1024 roughness/metallic/normal",
+      "rationale": "1.44 mm/px at the equator and 2.89 mm/px at 60 deg latitude; 4096 keeps the constellation linework readable at 5 m and close inspection without the 4x memory of 8192. The polar caps cover the top/bottom 5.2 deg where equirectangular stretch exceeds 10.9x."
+    }
+  },
+  "pivot_study": [
+    {
+      "angle_deg": 0,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        0.0,
+        -0.94,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 45,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        0.66468036,
+        -0.66468036,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.93999997,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 90,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        0.94,
+        4e-08,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 135,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        0.66468036,
+        0.66468036,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.93999997,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 180,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        -8e-08,
+        0.94,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 225,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        -0.6646803,
+        0.66468042,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.93999998,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 270,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        -0.94,
+        -1e-08,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 315,
+      "pivot_center_world": [
+        0.0,
+        0.0,
+        4.07999992
+      ],
+      "surface_point_world": [
+        -0.66468048,
+        -0.66468024,
+        4.07999992
+      ],
+      "surface_radius_from_center_m": 0.93999998,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "QA runs against the Stage 2 target file",
+      "pass": true,
+      "detail": "meridian_nexus_stage2.blend"
+    },
+    {
+      "check": "Stage 1, 1.1 and 1.2 revision hashes are unchanged",
+      "pass": true,
+      "detail": {
+        "meridian_nexus_stage1.blend": "bfd78b30134c61b81e06ecd1bc452e99f08b48bf993d82602e749625937fa8fb",
+        "meridian_nexus_stage1_1.blend": "50a8c46a0314b2e2dcb9356db511ae3f553f9ca66dbac058dbef72fee71da0b6",
+        "meridian_nexus_stage1_2.blend": "5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd"
+      }
+    },
+    {
+      "check": "Stage 2 build report records a passing build",
+      "pass": true,
+      "detail": "37 build checks; passed=True"
+    },
+    {
+      "check": "saved Stage 2 file matches the build report hash",
+      "pass": true,
+      "detail": "sha256 d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d; bytes 1785660"
+    },
+    {
+      "check": "captured Stage 1.2 fingerprint still names the accepted source hash",
+      "pass": true,
+      "detail": "5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd"
+    },
+    {
+      "check": "review scene contains the expected 109 objects",
+      "pass": true,
+      "detail": "109 objects; types {'MESH': 79, 'EMPTY': 7, 'FONT': 10, 'CAMERA': 8, 'LIGHT': 5}"
+    },
+    {
+      "check": "asset scene retains the 39 preserved lower-assembly objects",
+      "pass": true,
+      "detail": "39 objects; 37 meshes"
+    },
+    {
+      "check": "globe collection holds one pivot and four independent meshes",
+      "pass": true,
+      "detail": "objects ['Globe | Celestial atlas body', 'Globe | Equatorial band', 'Globe | North polar fitting', 'Globe | South polar fitting', 'GlobePivot']"
+    },
+    {
+      "check": "globe mesh datablocks are unique and independently editable",
+      "pass": true,
+      "detail": {
+        "Globe | Celestial atlas body": 1,
+        "Globe | Equatorial band": 1,
+        "Globe | North polar fitting": 1,
+        "Globe | South polar fitting": 1
+      }
+    },
+    {
+      "check": "the four placeholder objects are gone and the globe names are authoritative",
+      "pass": true,
+      "detail": "globe meshes ['Globe | Celestial atlas body', 'Globe | Equatorial band', 'Globe | North polar fitting', 'Globe | South polar fitting']"
+    },
+    {
+      "check": "asset scene accounting matches the preserved Stage 1.2 lower assembly",
+      "pass": true,
+      "detail": "37 meshes; 59104 triangles; 30368 vertices"
+    },
+    {
+      "check": "globe body preserves the 1.880 m diameter and centre",
+      "pass": true,
+      "detail": "bbox [1.88, 1.88, 1.88000011]; centre [0.0, 0.0, 4.07999992]"
+    },
+    {
+      "check": "globe vertices lie on the 0.940 m sphere",
+      "pass": true,
+      "detail": "maximum radius error 0.000000051 m"
+    },
+    {
+      "check": "equatorial band is horizontal at the globe centre and preserves its envelope",
+      "pass": true,
+      "detail": "bbox [1.919999, 1.919999, 0.05000019]; centre [0.0, 0.0, 4.07999992]"
+    },
+    {
+      "check": "polar fittings preserve the 0.170 x 0.170 x 0.040 m envelopes",
+      "pass": true,
+      "detail": "north [0.17, 0.17, 0.03999996] [0.0, 0.0, 5.01999998]; south [0.17, 0.17, 0.03999996] [0.0, 0.0, 3.13999987]"
+    },
+    {
+      "check": "GlobePivot sits at the sphere centre without changing world placement",
+      "pass": true,
+      "detail": "world (0.0, 0.0, 4.07999992); rotation (0.0, 0.0, 0.0); parent Armillary | origin"
+    },
+    {
+      "check": "globe, band and caps are independent children of GlobePivot",
+      "pass": true,
+      "detail": {
+        "Globe | Celestial atlas body": "GlobePivot",
+        "Globe | Equatorial band": "GlobePivot",
+        "Globe | North polar fitting": "GlobePivot",
+        "Globe | South polar fitting": "GlobePivot"
+      }
+    },
+    {
+      "check": "globe collection is a child of the Meridian Nexus asset hierarchy",
+      "pass": true,
+      "detail": "03a | Celestial globe (Stage 2)"
+    },
+    {
+      "check": "foundation, pedestal, spindle and mosaic envelopes are preserved",
+      "pass": true,
+      "detail": "foundation [3.50003076, 3.50003076, 0.72000003]; pedestal top 2.7100; spindle [0.12, 0.12, 2.8499999]; mosaic [7.0, 7.0, 0.015]"
+    },
+    {
+      "check": "polar fittings preserve the 0.060 m spindle clearance",
+      "pass": true,
+      "detail": "minimum hole radius 0.06020000 m (clearance 0.00020000 m)"
+    },
+    {
+      "check": "new band and caps do not intersect the preserved armillary mechanism",
+      "pass": true,
+      "detail": "overlaps none"
+    },
+    {
+      "check": "globe body intersects only the historic spindle by design",
+      "pass": true,
+      "detail": "intentional overlaps [('Armillary | Spindle', 720)]"
+    },
+    {
+      "check": "polar fitting-to-globe intersections are intentional pole cover only",
+      "pass": true,
+      "detail": "cap/body overlaps [('north', 1120), ('south', 1114)]"
+    },
+    {
+      "check": "globe body is watertight, outward-facing and free of degenerate faces",
+      "pass": true,
+      "detail": "volume 3.4769076047 m3; topology {'boundary_edges': 0, 'nonmanifold_edges': 0, 'loose_edges': 0, 'degenerate_faces': 0}"
+    },
+    {
+      "check": "equatorial band is watertight, outward-facing and free of degenerate faces",
+      "pass": true,
+      "detail": "volume 0.0081886616 m3; topology {'boundary_edges': 0, 'nonmanifold_edges': 0, 'loose_edges': 0, 'degenerate_faces': 0}"
+    },
+    {
+      "check": "north polar fitting is watertight, outward-facing and free of degenerate faces",
+      "pass": true,
+      "detail": "volume 0.0004322635 m3; topology {'boundary_edges': 0, 'nonmanifold_edges': 0, 'loose_edges': 0, 'degenerate_faces': 0}"
+    },
+    {
+      "check": "south polar fitting is watertight, outward-facing and free of degenerate faces",
+      "pass": true,
+      "detail": "volume 0.0004322611 m3; topology {'boundary_edges': 0, 'nonmanifold_edges': 0, 'loose_edges': 0, 'degenerate_faces': 0}"
+    },
+    {
+      "check": "globe body keeps the authored 160 x 80 topology",
+      "pass": true,
+      "detail": "{'vertices': 12642, 'polygons': 12800, 'triangles': 25280}"
+    },
+    {
+      "check": "band and polar fitting triangle counts are the authored counts",
+      "pass": true,
+      "detail": "band 2784; north 1824; south 1824"
+    },
+    {
+      "check": "globe body has one full equirectangular UV layer",
+      "pass": true,
+      "detail": [
+        [
+          "UVMap"
+        ],
+        [
+          "UVMap"
+        ],
+        [
+          "UVMap"
+        ],
+        [
+          "UVMap"
+        ]
+      ]
+    },
+    {
+      "check": "globe UVs cover the full 0..1 equatorial range",
+      "pass": true,
+      "detail": "u 0.00000000..1.00000000; v 0.00000000..1.00000000"
+    },
+    {
+      "check": "no globe face spans more than half the atlas in u",
+      "pass": true,
+      "detail": "large-u faces []"
+    },
+    {
+      "check": "globe UV seam is continuous at +Y",
+      "pass": true,
+      "detail": "316 seam loops; y range (0.036904, 0.94); x range (-0.0, -0.0)"
+    },
+    {
+      "check": "static globe material keeps the emission mask but zero emission strength",
+      "pass": true,
+      "detail": "emission 0.00000000; specular 0.2000; links {'base': True, 'roughness': True, 'metallic': True, 'normal': True, 'emission': True}"
+    },
+    {
+      "check": "globe material uses the restrained satin specular level",
+      "pass": true,
+      "detail": "specular 0.200000; coat 0.000000"
+    },
+    {
+      "check": "globe material is assigned only to the globe body",
+      "pass": true,
+      "detail": "users 1; body materials ['MAT | Globe | Meridian Celestial Atlas']"
+    },
+    {
+      "check": "five atlas images are loaded from relative paths with correct colour spaces",
+      "pass": true,
+      "detail": {
+        "Globe | Atlas | Base colour": {
+          "size": [
+            4096,
+            2048
+          ],
+          "colorspace": "sRGB",
+          "filepath": "//textures/stage2/globe_basecolor.png",
+          "sha256": "abb19244a798d57cf3860f5080ba320566f3c31773f08b1319e1aec18dfde5ea"
+        },
+        "Globe | Atlas | Emission mask": {
+          "size": [
+            4096,
+            2048
+          ],
+          "colorspace": "sRGB",
+          "filepath": "//textures/stage2/globe_emission_mask.png",
+          "sha256": "c4169270cd69f2b780a5592ee92138fe2233955dc50d26553d17383f296392c1"
+        },
+        "Globe | Atlas | Metallic": {
+          "size": [
+            2048,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "filepath": "//textures/stage2/globe_metallic.png",
+          "sha256": "f19fd31518fce0048a759425315889a1b69473867f4d8ffb0031777816b854a2"
+        },
+        "Globe | Atlas | Normal": {
+          "size": [
+            2048,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "filepath": "//textures/stage2/globe_normal.png",
+          "sha256": "69c66ef38e0137bd3a4d96f8073c9ad466e81715ba54fa86063d6a0ed948fcb5"
+        },
+        "Globe | Atlas | Roughness": {
+          "size": [
+            2048,
+            1024
+          ],
+          "colorspace": "Non-Color",
+          "filepath": "//textures/stage2/globe_roughness.png",
+          "sha256": "9db6f98f7d54aa582c727553f69c140d5daf6d5cb7f8c28f414f3762ecc76d07"
+        }
+      }
+    },
+    {
+      "check": "atlas texture nodes use linear filtering and repeat extension",
+      "pass": true,
+      "detail": {
+        "Atlas Base colour": [
+          "Linear",
+          "REPEAT"
+        ],
+        "Atlas Roughness": [
+          "Linear",
+          "REPEAT"
+        ],
+        "Atlas Metallic": [
+          "Linear",
+          "REPEAT"
+        ],
+        "Atlas Normal": [
+          "Linear",
+          "REPEAT"
+        ],
+        "Atlas Emission mask": [
+          "Linear",
+          "REPEAT"
+        ]
+      }
+    },
+    {
+      "check": "atlas texture files match the accounting hashes and are not duplicated",
+      "pass": true,
+      "detail": "five unique files; total PNG bytes 5395272"
+    },
+    {
+      "check": "texture resolution decision is the documented 4096 x 2048 evaluate-first set",
+      "pass": true,
+      "detail": "memory 88.0 MiB; texel density 1.4419"
+    },
+    {
+      "check": "atlas seam continuity is within the authored thresholds",
+      "pass": true,
+      "detail": {
+        "base_color": 1.1896,
+        "emission": 0.1557,
+        "roughness": 2.1808,
+        "metallic": 0.1332,
+        "normal": 10.6108
+      }
+    },
+    {
+      "check": "atlas coverage preserves negative space and a subordinate graticule",
+      "pass": true,
+      "detail": {
+        "coordinate_mask_fraction": 0.017745,
+        "constellation_line_fraction": 0.005719,
+        "constellation_star_fraction": 0.002652,
+        "ring_fraction": 0.000402,
+        "emission_fraction": 0.012573,
+        "scratch_fraction": 0.00109
+      }
+    },
+    {
+      "check": "atlas palette records the approved Meridian hex values",
+      "pass": true,
+      "detail": {
+        "meridian_blue": "#365B70",
+        "deep_slate": "#233E50",
+        "muted_azure": "#648594",
+        "antique_brass": "#B69A5D",
+        "pale_gold": "#D4BC85",
+        "starlight_ivory": "#E8DFC7"
+      }
+    },
+    {
+      "check": "editable constellation and atlas manifest text blocks are embedded",
+      "pass": true,
+      "detail": {
+        "STAGE2_CONSTELLATIONS": 14330,
+        "STAGE2_ATLAS_MANIFEST": 3206
+      }
+    },
+    {
+      "check": "editable constellation source is complete, separated and embedded",
+      "pass": true,
+      "detail": {
+        "groups": 8,
+        "stars": 56,
+        "connections": 59,
+        "isolated": 42,
+        "minimum_group_separation_deg": 45.861,
+        "hemispheres": [
+          "equatorial",
+          "north",
+          "south"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "check": "embedded atlas manifest parses and matches the texture accounting",
+      "pass": true,
+      "detail": "manifest ok"
+    },
+    {
+      "check": "all preserved Stage 1.2 objects match the captured fingerprint",
+      "pass": true,
+      "detail": "preserved 104 objects; errors none"
+    },
+    {
+      "check": "all Stage 1.2 material definitions remain unchanged",
+      "pass": true,
+      "detail": "materials 17; errors none"
+    },
+    {
+      "check": "shared brass and bronze node trees are unchanged and reused by the fittings",
+      "pass": true,
+      "detail": {
+        "brass_users": 26,
+        "bronze_users": 27,
+        "band": [
+          "MN | Antique brass",
+          "MN | Aged bronze"
+        ],
+        "north": [
+          "MN | Antique brass",
+          "MN | Aged bronze"
+        ]
+      }
+    },
+    {
+      "check": "lapis provenance material is preserved only on the Stage 1.2 material board",
+      "pass": true,
+      "detail": "lapis objects ['Board | Swatch.006']; globe body ['MAT | Globe | Meridian Celestial Atlas']"
+    },
+    {
+      "check": "review cameras and lights match the preserved Stage 1.2 setup",
+      "pass": true,
+      "detail": "15 review objects; errors none"
+    },
+    {
+      "check": "preserved review render settings are unchanged",
+      "pass": true,
+      "detail": {
+        "engine": "CYCLES",
+        "resolution": [
+          1200,
+          1200,
+          100
+        ],
+        "fps": 24,
+        "frames": [
+          1,
+          250
+        ],
+        "film_transparent": false,
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "samples": 48,
+        "denoising": true,
+        "device": "CPU",
+        "max_bounces": 6
+      }
+    },
+    {
+      "check": "temporary 360 degree pivot study keeps centre, radius and equator stationary",
+      "pass": true,
+      "detail": {
+        "angles": [
+          0,
+          45,
+          90,
+          135,
+          180,
+          225,
+          270,
+          315
+        ],
+        "centers": [
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ]
+        ],
+        "restored_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "check": "globe assembly triangle budget matches the build accounting",
+      "pass": true,
+      "detail": "globe 31712 triangles; scene 109014 triangles"
+    },
+    {
+      "check": "material count is the expected 18 with one new globe material",
+      "pass": true,
+      "detail": "materials 18"
+    },
+    {
+      "check": "image datablocks are limited to the five atlas maps plus render buffers",
+      "pass": true,
+      "detail": [
+        [
+          "Globe | Atlas | Base colour",
+          [
+            4096,
+            2048
+          ]
+        ],
+        [
+          "Globe | Atlas | Emission mask",
+          [
+            4096,
+            2048
+          ]
+        ],
+        [
+          "Globe | Atlas | Metallic",
+          [
+            2048,
+            1024
+          ]
+        ],
+        [
+          "Globe | Atlas | Normal",
+          [
+            2048,
+            1024
+          ]
+        ],
+        [
+          "Globe | Atlas | Roughness",
+          [
+            2048,
+            1024
+          ]
+        ],
+        [
+          "Render Result",
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          "Viewer Node",
+          [
+            256,
+            256
+          ]
+        ]
+      ]
+    }
+  ],
+  "passed": true,
+  "failures": [],
+  "runtime_notes": [
+    "No GLB or production material conversion is part of Stage 2.",
+    "Five PNG maps decompress to 88.0 MiB RGBA8 if uploaded uncompressed; PNG payload is about 5.2 MiB.",
+    "The 4096 x 2048 base/emission maps are appropriate for desktop review; a mobile runtime would downscale to 2048 x 1024 (about 22 MiB RGBA8) or use KTX2.",
+    "The static material uses Emission Strength 0.0; runtime magical illumination must enable the separate mask deliberately.",
+    "Globe assembly is 31,712 triangles in four meshes; the lower asset scene is 59104 triangles and the whole review scene is 109014 triangles."
+  ]
+}

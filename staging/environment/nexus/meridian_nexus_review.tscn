@@ -1,0 +1,64 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://staging/environment/nexus/meridian_nexus_review.gd" id="Review"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/receiving_hall_seven_stations.tscn" id="Hall"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/meridian_nexus.tscn" id="Nexus"]
+
+[sub_resource type="StandardMaterial3D" id="PillarStone"]
+albedo_color = Color(0.39, 0.37, 0.34, 1)
+
+[sub_resource type="StandardMaterial3D" id="DisplayProxy"]
+albedo_color = Color(0.31, 0.26, 0.22, 1)
+
+[node name="MeridianNexusReview" type="Node3D"]
+script = ExtResource("Review")
+
+[node name="Hall" parent="." instance=ExtResource("Hall")]
+
+[node name="Table" parent="Hall" index="5"]
+visible = false
+process_mode = 4
+
+[node name="MeridianNexus" parent="." instance=ExtResource("Nexus")]
+
+[node name="Pillars" type="Node3D" parent="."]
+
+[node name="West" type="CSGBox3D" parent="Pillars"]
+position = Vector3(-8, 4.75, 0)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="East" type="CSGBox3D" parent="Pillars"]
+position = Vector3(8, 4.75, 0)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="Southwest" type="CSGBox3D" parent="Pillars"]
+position = Vector3(-8, 4.75, 8)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="Southeast" type="CSGBox3D" parent="Pillars"]
+position = Vector3(8, 4.75, 8)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="Displays" type="Node3D" parent="."]
+
+[node name="West" type="CSGBox3D" parent="Displays"]
+position = Vector3(-3, 0.5, 0.25)
+size = Vector3(1.3, 1, 1.3)
+material = SubResource("DisplayProxy")
+use_collision = true
+
+[node name="East" type="CSGBox3D" parent="Displays"]
+position = Vector3(3, 0.5, 0.25)
+size = Vector3(1.3, 1, 1.3)
+material = SubResource("DisplayProxy")
+use_collision = true
+
+[editable path="Hall"]

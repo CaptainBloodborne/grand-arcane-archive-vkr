@@ -1,0 +1,407 @@
+{
+  "bounds_min_m": [
+    -0.124857,
+    -0.050129,
+    0.0
+  ],
+  "bounds_max_m": [
+    0.1225,
+    0.0452,
+    0.34
+  ],
+  "overall_dims_m": [
+    0.247357,
+    0.095329,
+    0.34
+  ],
+  "nominal_case_m": {
+    "height": 0.34,
+    "cover_width": 0.245,
+    "spine_thickness": 0.09
+  },
+  "badge_diameter_m": 0.092,
+  "spine_badge_diameter_m": 0.044,
+  "badge_bounding_square_m2": 0.008464,
+  "cover_face_m2": 0.0833,
+  "badge_bounding_coverage_pct": 10.161,
+  "triangles": 21398,
+  "vertices": 18846,
+  "materials": [
+    "Meridian | Old brass",
+    "Meridian | Verdigris enamel",
+    "Tome | Aged paper",
+    "Tome | Antique gold",
+    "Tome | Ivory gilt",
+    "Tome | Page shadow",
+    "Tome | Violet leather"
+  ],
+  "material_count": 7,
+  "object_count": 33,
+  "per_object": {
+    "Base_Cover_Back": {
+      "tris": 188,
+      "verts": 96,
+      "dims": [
+        0.236,
+        0.0045,
+        0.34
+      ]
+    },
+    "Base_Cover_Front": {
+      "tris": 188,
+      "verts": 96,
+      "dims": [
+        0.236,
+        0.0045,
+        0.34
+      ]
+    },
+    "Base_PageBlock": {
+      "tris": 188,
+      "verts": 96,
+      "dims": [
+        0.23,
+        0.08,
+        0.331
+      ]
+    },
+    "Base_PageLines_ForeEdge": {
+      "tris": 190,
+      "verts": 380,
+      "dims": [
+        0.0,
+        0.0744,
+        0.32468
+      ]
+    },
+    "Base_Spine": {
+      "tris": 428,
+      "verts": 216,
+      "dims": [
+        0.009,
+        0.09,
+        0.337
+      ]
+    },
+    "Badge_Cover_Arcane_Compass": {
+      "tris": 444,
+      "verts": 224,
+      "dims": [
+        0.073127,
+        0.001095,
+        0.073127
+      ]
+    },
+    "Badge_Cover_Arcane_Jewel": {
+      "tris": 572,
+      "verts": 288,
+      "dims": [
+        0.012048,
+        0.002738,
+        0.012048
+      ]
+    },
+    "Badge_Cover_Arcane_Ring_Inner": {
+      "tris": 384,
+      "verts": 192,
+      "dims": [
+        0.079405,
+        0.002738,
+        0.079405
+      ]
+    },
+    "Badge_Cover_Arcane_Ring_Outer": {
+      "tris": 384,
+      "verts": 192,
+      "dims": [
+        0.092,
+        0.002738,
+        0.092
+      ]
+    },
+    "Badge_Spine_Arcane_Compass": {
+      "tris": 444,
+      "verts": 224,
+      "dims": [
+        0.000524,
+        0.034974,
+        0.034974
+      ]
+    },
+    "Badge_Spine_Arcane_Jewel": {
+      "tris": 572,
+      "verts": 288,
+      "dims": [
+        0.00131,
+        0.005762,
+        0.005762
+      ]
+    },
+    "Badge_Spine_Arcane_Ring_Inner": {
+      "tris": 384,
+      "verts": 192,
+      "dims": [
+        0.00131,
+        0.037976,
+        0.037976
+      ]
+    },
+    "Badge_Spine_Arcane_Ring_Outer": {
+      "tris": 384,
+      "verts": 192,
+      "dims": [
+        0.00131,
+        0.044,
+        0.044
+      ]
+    },
+    "Decor_Border_Inner": {
+      "tris": 128,
+      "verts": 64,
+      "dims": [
+        0.205887,
+        0.00096,
+        0.300887
+      ]
+    },
+    "Decor_Border_Outer": {
+      "tris": 128,
+      "verts": 64,
+      "dims": [
+        0.219125,
+        0.0023,
+        0.314125
+      ]
+    },
+    "Decor_Diamond_Bottom": {
+      "tris": 16,
+      "verts": 10,
+      "dims": [
+        0.008202,
+        0.0018,
+        0.010132
+      ]
+    },
+    "Decor_Diamond_Top": {
+      "tris": 16,
+      "verts": 10,
+      "dims": [
+        0.008202,
+        0.0018,
+        0.010132
+      ]
+    },
+    "Decor_Divider_Diamond": {
+      "tris": 16,
+      "verts": 10,
+      "dims": [
+        0.005715,
+        0.0016,
+        0.007621
+      ]
+    },
+    "Decor_Divider_Rule": {
+      "tris": 108,
+      "verts": 56,
+      "dims": [
+        0.032,
+        0.0012,
+        0.0006
+      ]
+    },
+    "Decor_Spine_Band_Lower": {
+      "tris": 300,
+      "verts": 152,
+      "dims": [
+        0.0076,
+        0.0904,
+        0.0135
+      ]
+    },
+    "Decor_Spine_Band_Lower_GoldRule_A": {
+      "tris": 108,
+      "verts": 56,
+      "dims": [
+        0.0007,
+        0.086,
+        0.0007
+      ]
+    },
+    "Decor_Spine_Band_Lower_GoldRule_B": {
+      "tris": 108,
+      "verts": 56,
+      "dims": [
+        0.0007,
+        0.086,
+        0.0007
+      ]
+    },
+    "Decor_Spine_Band_Upper": {
+      "tris": 300,
+      "verts": 152,
+      "dims": [
+        0.0076,
+        0.0904,
+        0.0135
+      ]
+    },
+    "Decor_Spine_Band_Upper_GoldRule_A": {
+      "tris": 108,
+      "verts": 56,
+      "dims": [
+        0.0007,
+        0.086,
+        0.0007
+      ]
+    },
+    "Decor_Spine_Band_Upper_GoldRule_B": {
+      "tris": 108,
+      "verts": 56,
+      "dims": [
+        0.0007,
+        0.086,
+        0.0007
+      ]
+    },
+    "Type_Cover_Author": {
+      "tris": 1944,
+      "verts": 1972,
+      "dims": [
+        0.095,
+        0.0006,
+        0.008452
+      ]
+    },
+    "Type_Cover_Collection": {
+      "tris": 3768,
+      "verts": 3820,
+      "dims": [
+        0.135,
+        0.0007,
+        0.005571
+      ]
+    },
+    "Type_Cover_Title": {
+      "tris": 3416,
+      "verts": 3456,
+      "dims": [
+        0.192,
+        0.00084,
+        0.012995
+      ]
+    },
+    "Type_Cover_Volume": {
+      "tris": 324,
+      "verts": 336,
+      "dims": [
+        0.024,
+        0.00076,
+        0.01494
+      ]
+    },
+    "Type_Cover_VolumeLabel": {
+      "tris": 964,
+      "verts": 984,
+      "dims": [
+        0.03,
+        0.00044,
+        0.00458
+      ]
+    },
+    "Type_Spine_Author": {
+      "tris": 1048,
+      "verts": 1068,
+      "dims": [
+        0.00052,
+        0.00554,
+        0.03
+      ]
+    },
+    "Type_Spine_Title": {
+      "tris": 3416,
+      "verts": 3456,
+      "dims": [
+        0.00064,
+        0.006185,
+        0.09
+      ]
+    },
+    "Type_Spine_Volume": {
+      "tris": 324,
+      "verts": 336,
+      "dims": [
+        0.00064,
+        0.02,
+        0.01245
+      ]
+    }
+  },
+  "badge_silhouette": {
+    "method": "orthographic Cycles alpha mask, alpha-sum area (1200x1500)",
+    "mask_path": "analysis/badge_cover_mask.png",
+    "mask_resolution": [
+      1200,
+      1500
+    ],
+    "metres_per_pixel": 0.00027,
+    "book_height_pixels": 1259.26,
+    "silhouette_pixels_alpha_sum": 23910.93,
+    "silhouette_pixels_at_50pct": 24357,
+    "silhouette_area_m2": 0.00174311,
+    "cover_face_area_m2": 0.0833,
+    "silhouette_coverage_pct": 2.093,
+    "silhouette_bbox_m": [
+      0.09207,
+      0.09207
+    ],
+    "nominal_badge_bbox_m": 0.092
+  },
+  "context": {
+    "bookshelf_source": "assets/source/architecture/functional_bookshelf_v2/finished/meridian_bookshelf.blend",
+    "compartment_middle_m": {
+      "width": 0.7,
+      "height": 0.46,
+      "clear_depth": 0.28,
+      "front_opening_y": -0.42,
+      "back_liner_front_y": -0.14
+    },
+    "compartment_top_m": {
+      "height": 0.48
+    },
+    "height_ratio_pct": {
+      "middle_row_0_46m": 73.91,
+      "top_row_0_48m": 70.83,
+      "existing_tripo_0_46m": 54.35,
+      "existing_tripo_0_48m": 52.08
+    },
+    "clearances_m": {
+      "face_out": {
+        "width_total": 0.4526,
+        "width_per_side": 0.2263,
+        "height_total": 0.12,
+        "height_top_row": 0.14,
+        "depth_total": 0.1847
+      },
+      "spine_out": {
+        "width_total": 0.6047,
+        "width_per_side": 0.3023,
+        "height_total": 0.12,
+        "height_top_row": 0.14,
+        "depth_total": 0.0326
+      }
+    },
+    "orientation_dims_m": {
+      "face_out_wdh": [
+        0.2474,
+        0.0953,
+        0.34
+      ],
+      "spine_out_wdh": [
+        0.0953,
+        0.2474,
+        0.34
+      ]
+    },
+    "notes": "Clear depth is the middle-row opening: front frame plane y=-0.42 to back liner front y=-0.14. Spine-out depth uses the full 0.2474 m cover width including the 2.36 mm spine-emblem relief; its critical depth margin is ~32.6 mm. Face-out depth includes the 5.13 mm cover-badge relief."
+  }
+}

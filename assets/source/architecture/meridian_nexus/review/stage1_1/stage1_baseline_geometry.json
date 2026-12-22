@@ -1,0 +1,761 @@
+{
+  "source_file": "assets/source/architecture/meridian_nexus/meridian_nexus_stage1.blend",
+  "source_size_bytes": 1670089,
+  "blender_version": "5.3.1",
+  "captured_utc": "2026-12-10T21:15:26.350002Z",
+  "purpose": "Immutable fingerprint of the Stage 1 source captured before the Stage 1.1 panel correction. Used to verify the foundation and all non-panel pedestal components are unchanged.",
+  "counts": {
+    "total_objects_in_file": 117,
+    "asset_mesh_objects": 46,
+    "asset_vertices": 40088,
+    "asset_triangles": 77376,
+    "asset_materials": 6,
+    "foundation_mesh_objects": 13,
+    "pedestal_mesh_objects": 33
+  },
+  "bounds": {
+    "foundation": {
+      "min": [
+        -1.750015,
+        -1.750015,
+        0.0
+      ],
+      "max": [
+        1.750015,
+        1.750015,
+        0.72
+      ],
+      "size": [
+        3.500031,
+        3.500031,
+        0.72
+      ]
+    },
+    "pedestal": {
+      "min": [
+        -1.479973,
+        -1.479973,
+        0.72
+      ],
+      "max": [
+        1.479973,
+        1.479973,
+        2.71
+      ],
+      "size": [
+        2.959947,
+        2.959947,
+        1.99
+      ]
+    }
+  },
+  "face_angles_deg": [
+    22.5,
+    67.5,
+    112.5,
+    157.5,
+    202.5,
+    247.5,
+    292.5,
+    337.5
+  ],
+  "stage1_field_angles": {
+    "Pedestal | Teal enamel panels": [
+      67.499999,
+      112.500003,
+      247.500001,
+      292.500003
+    ],
+    "Pedestal | Stone recessed panels": [
+      22.500003,
+      157.499999,
+      202.500005,
+      337.499999
+    ],
+    "Pedestal | Raised stone tablets": [
+      22.499998,
+      157.499993,
+      202.500007,
+      337.499993
+    ]
+  },
+  "panel_islands": {
+    "Pedestal | Teal enamel panels": [
+      {
+        "angle_deg": 67.499999,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      },
+      {
+        "angle_deg": 112.500003,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      },
+      {
+        "angle_deg": 247.500001,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      },
+      {
+        "angle_deg": 292.500003,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      }
+    ],
+    "Pedestal | Stone recessed panels": [
+      {
+        "angle_deg": 22.500003,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      },
+      {
+        "angle_deg": 157.499999,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      },
+      {
+        "angle_deg": 202.500005,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      },
+      {
+        "angle_deg": 337.499999,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.452,
+        "depth_m": 0.006,
+        "radial_min_m": 0.732972,
+        "radial_max_m": 0.738972,
+        "z_min_m": 1.245,
+        "z_max_m": 2.095
+      }
+    ],
+    "Pedestal | Raised stone tablets": [
+      {
+        "angle_deg": 22.499998,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.39,
+        "depth_m": 0.014,
+        "radial_min_m": 0.738972,
+        "radial_max_m": 0.752972,
+        "z_min_m": 1.32,
+        "z_max_m": 2.02
+      },
+      {
+        "angle_deg": 157.499993,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.39,
+        "depth_m": 0.014,
+        "radial_min_m": 0.738972,
+        "radial_max_m": 0.752972,
+        "z_min_m": 1.32,
+        "z_max_m": 2.02
+      },
+      {
+        "angle_deg": 202.500007,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.39,
+        "depth_m": 0.014,
+        "radial_min_m": 0.738972,
+        "radial_max_m": 0.752972,
+        "z_min_m": 1.32,
+        "z_max_m": 2.02
+      },
+      {
+        "angle_deg": 337.499993,
+        "verts": 56,
+        "tris": 108,
+        "width_m": 0.39,
+        "depth_m": 0.014,
+        "radial_min_m": 0.738972,
+        "radial_max_m": 0.752972,
+        "z_min_m": 1.32,
+        "z_max_m": 2.02
+      }
+    ]
+  },
+  "emblems": {
+    "Pedestal | Emblem bezel": {
+      "angle_deg": 67.5,
+      "world_bbox_center": [
+        0.283175,
+        0.683645,
+        1.67
+      ],
+      "mesh_sha": "ccb54402a9aaa2544c3e56cccf5145422b48c8d0b5cc6934cf8187fc2952eee1",
+      "world_sha": "048909e0e283b3cd0737460886d590b23049c60245a07434809d234acf8b3c58",
+      "vertices": 384,
+      "triangles": 768
+    },
+    "Pedestal | Emblem bezel.001": {
+      "angle_deg": 112.500002,
+      "world_bbox_center": [
+        -0.283175,
+        0.683645,
+        1.67
+      ],
+      "mesh_sha": "96c73b3f0f89920dc4fa83a36b256d0efdb8e13cef38a768214c237109fb3ec3",
+      "world_sha": "b442aeb2c5982fef78a1368a32e819069cc097c7335a4e25400d63148312ebde",
+      "vertices": 384,
+      "triangles": 768
+    },
+    "Pedestal | Emblem bezel.002": {
+      "angle_deg": 247.499996,
+      "world_bbox_center": [
+        -0.283175,
+        -0.683645,
+        1.67
+      ],
+      "mesh_sha": "950f26616b99cd3d9a64842a65eb791e31fb6a8aaab300fe2dcc15766c249dff",
+      "world_sha": "fcc80d10c5014521605b9760f74b0eac3bcb45da9a3b37a1ef32f1413dcb56c8",
+      "vertices": 384,
+      "triangles": 768
+    },
+    "Pedestal | Emblem bezel.003": {
+      "angle_deg": 292.500002,
+      "world_bbox_center": [
+        0.283175,
+        -0.683645,
+        1.67
+      ],
+      "mesh_sha": "b2ffc6070504c7de8202201ae61ad45fb1516f36bc8bd7f33f3afae5f9515f85",
+      "world_sha": "b76c1f1f84caa84b624e1e7827aaf4fe64deadaf709c0760ad97f15b648bf186",
+      "vertices": 384,
+      "triangles": 768
+    },
+    "Pedestal | Meridian emblem": {
+      "angle_deg": 67.500001,
+      "world_bbox_center": [
+        0.282461,
+        0.681921,
+        1.67
+      ],
+      "mesh_sha": "a13752725823bc6fa2d15bf8f91f8f5bb740b6e9214e37acfc5c5b37b25a6a80",
+      "world_sha": "09e15c30a764516a58dd3374f95e73e937c21bf76ef5825c628135d00d9adde5",
+      "vertices": 1632,
+      "triangles": 3004
+    },
+    "Pedestal | Meridian emblem.001": {
+      "angle_deg": 112.499999,
+      "world_bbox_center": [
+        -0.282461,
+        0.681921,
+        1.67
+      ],
+      "mesh_sha": "e7c00899d94d501a6b1862d630d6bbe25d29e1cc7e14262f864349038bb578f2",
+      "world_sha": "5491e2eef03d6bb93e1ed81aaee2b47e9dae11d2aa28a1e5bff63fe6e1c87864",
+      "vertices": 1632,
+      "triangles": 3004
+    },
+    "Pedestal | Meridian emblem.002": {
+      "angle_deg": 247.5,
+      "world_bbox_center": [
+        -0.282461,
+        -0.681921,
+        1.67
+      ],
+      "mesh_sha": "7541eb042e122207c010464478eb6788ee563937798a564cec93ed5fbd0851e4",
+      "world_sha": "d116c0dbbb354ac52fa037a1831fa0b6e6ba6dbf270abcf0ee4b3bbaedd10df1",
+      "vertices": 1632,
+      "triangles": 3004
+    },
+    "Pedestal | Meridian emblem.003": {
+      "angle_deg": 292.499999,
+      "world_bbox_center": [
+        0.282461,
+        -0.681921,
+        1.67
+      ],
+      "mesh_sha": "0304363a10f70930a86a6585917e07d979572f6cf33af2b7e4cc7040bd1c9b87",
+      "world_sha": "cc2a816b93db916ef373d6b898adcef86da3902dd795b2ae1c4ca3c770e37d45",
+      "vertices": 1632,
+      "triangles": 3004
+    }
+  },
+  "ribs": {
+    "vertical_islands": 8,
+    "foot_gussets": 8,
+    "total_islands": 16,
+    "vertical_angles": [
+      44.999941,
+      89.999945,
+      134.999946,
+      179.999945,
+      224.999943,
+      269.999945,
+      314.999946,
+      359.999945
+    ]
+  },
+  "border_groups": {
+    "22.5": 4,
+    "67.5": 4,
+    "112.5": 4,
+    "157.5": 4,
+    "202.5": 4,
+    "247.5": 4,
+    "292.5": 4,
+    "337.5": 4
+  },
+  "mesh_fingerprints": {
+    "Foundation | Brass cornice band": {
+      "mesh_sha": "6f9012748ba9169004260030e600202f8767d167bae58f1085352f2a50b62285",
+      "world_sha": "010980d385206e5c6417baeeb778ccd84397760bbdf4955a74bd907eb924a0f2",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Foundation | Brass lower band": {
+      "mesh_sha": "021eaf2b5bc3ce0c342f9715b4ea9820390c9ef280098cd6df789162f53ca20a",
+      "world_sha": "789220d201683bf9f0007dbd5fdd0a47a0064633c22e3b03c08cbf61a5d9fc94",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Foundation | Brass panel borders": {
+      "mesh_sha": "223ed765ffde377e05911e9ffaba91eef4405b1a74432f5aaca9ead485bbd9ec",
+      "world_sha": "9e96a11f4ca168c1c4fcb25038d0daa61799b825a6c2e230b479d00a64f1dac5",
+      "vertices": 896,
+      "triangles": 1728,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Foundation | Bronze plaques": {
+      "mesh_sha": "9010b13ef1e2d664fb6e019cad95673701511f785357d2442826abc976158334",
+      "world_sha": "54f3b337d12e32a7d6dc83a39707d75bc75e64d2a79289dce128958bde8e909e",
+      "vertices": 224,
+      "triangles": 432,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Foundation | Compass recess backings": {
+      "mesh_sha": "f6a035c3f4a754d3313253ac6fea7881f6772a3704bbc0cd5124126ac725e991",
+      "world_sha": "5da4004c7122ec307589585ed9e9b18ce9f2d4d9e09538ebd313ccb70f4283bc",
+      "vertices": 768,
+      "triangles": 1520,
+      "materials": [
+        "MN | Limestone recess"
+      ]
+    },
+    "Foundation | Compass relief": {
+      "mesh_sha": "963ab340e5df497bbc38bc34f97b2ce3522692a50b4f5d00ecb86f7250103e49",
+      "world_sha": "65ff01a3f394a35c6b266c7585685e01adf7376d0adb0c0b67f3da6a2dda7713",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Foundation | Compass relief.001": {
+      "mesh_sha": "1428c5d36017d1b9d8389f67588834853264d321f22212830575e40af56b6b0f",
+      "world_sha": "22c54027ad7c9b617112352ef39bef424de5fbb91ffc2f704d0de464cb1c50fc",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Foundation | Compass relief.002": {
+      "mesh_sha": "1833ba49cb81bb51365a650328a8fdacc1907ce9c851b8eca3cdd0c8abb28b2f",
+      "world_sha": "27a21412ee233bc29a0eff3d4d896eff3cb074fdf5085d5d3e1ae5567c388d24",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Foundation | Compass relief.003": {
+      "mesh_sha": "331a0a6b3a14d3c91a42e12420264d4b9d93847204e1b279dc0bd1e5a20f3e7f",
+      "world_sha": "f83cc2cf5ad502af112704c55b6d32769da2c2a58ee2928e62027a0f2861a025",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Foundation | Octagonal plinth": {
+      "mesh_sha": "ffcde518b57e5bf65890b3d5a5fd0f1aef866a58820e9022c80ebcb9e9107aaf",
+      "world_sha": "6204f63fffecc1d5821d1aaf0049f072e08f96199c6070c240a159dd33d7c6ff",
+      "vertices": 1952,
+      "triangles": 3900,
+      "materials": [
+        "MN | Limestone"
+      ]
+    },
+    "Foundation | Raised panel tablets": {
+      "mesh_sha": "7c1d5c9d399b6816660bb5a83c79a051d8c0d74d77d610d29355cbe15fcaf339",
+      "world_sha": "619a75ed7bd419c33ccebb740bf50f7f0ff424c1abb6551490154261c3bd5d60",
+      "vertices": 224,
+      "triangles": 432,
+      "materials": [
+        "MN | Limestone"
+      ]
+    },
+    "Foundation | Recessed panels": {
+      "mesh_sha": "6bdc471b596db3a58f8dc2295f75c79ebfa549d524b44a87bf1c53ca09ced3d8",
+      "world_sha": "6fcb371c9cebfda8840eec8bd22133f7086420cf2c30434f2ff285f19b4715e6",
+      "vertices": 224,
+      "triangles": 432,
+      "materials": [
+        "MN | Limestone recess"
+      ]
+    },
+    "Foundation | Top bronze keys": {
+      "mesh_sha": "e5ae7b74791c2d2334bcc50d6c1b3eb72e9d2fdc46fc3785eab5a3fc6c63aa97",
+      "world_sha": "2ec55503fd23697e372360e6a6256f327f15d74bf735a22308c1bbb2e570028b",
+      "vertices": 448,
+      "triangles": 864,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Abacus": {
+      "mesh_sha": "53279936cbec7215282a361a07fc17a78098eac3aef90efae278025c6859dbda",
+      "world_sha": "d71afb1abe9928a99c00d3f61ec8445108f9cfd4328c6a8108f58f2f8b19b176",
+      "vertices": 224,
+      "triangles": 444,
+      "materials": [
+        "MN | Limestone"
+      ]
+    },
+    "Pedestal | Abacus brass fillet": {
+      "mesh_sha": "fe85ce3b6dcf09dc377f7ea7c32b8f6f7cd28df856e1e9144a561ff7993e82a7",
+      "world_sha": "5403d416970fb93c26a35ce31f7eaf3105220af40befafa5e38a1df3338f02d0",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Abacus bronze knops": {
+      "mesh_sha": "3897a9ff335ab6b46beb196a29455a3deaaf78783d788bdee58d375fb02af499",
+      "world_sha": "4f69c309718932765797c72f81936d8bf152f2a94bcedf4add7f91f30f9aab77",
+      "vertices": 912,
+      "triangles": 1792,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Bearing bolts": {
+      "mesh_sha": "5dc05dc9ec3937ab3efd208708b609781169b81fcf54a7c60939ae8c9148b2ab",
+      "world_sha": "86c36a9f038abd77dc32a07509b020925c7a01e6820ce3f93989e20078f9623d",
+      "vertices": 448,
+      "triangles": 864,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Bearing dais": {
+      "mesh_sha": "329249eecf7a6a25d12aa3741a5d1b4e031d423b5be8fe1d57bf21ceb362ffeb",
+      "world_sha": "fb6cbf122517f82d803d28c0a2f860f52c9680088dc02c5e71266c475a953645",
+      "vertices": 448,
+      "triangles": 892,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Bearing degree ticks": {
+      "mesh_sha": "a5a9c34a6f9a39d0654e9a1d57fdeac1ecdd7dfe0d2f69b50c0a2eaa5fccc5f4",
+      "world_sha": "8d6eb6bc11369b52c2485d2c574dfdf92d60f44d52f9971db17aff9a34f497ac",
+      "vertices": 1344,
+      "triangles": 2592,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Bearing hub": {
+      "mesh_sha": "865cc75b0ccb9a1d41cd45c8b2170231915a9c9855e2045e84c546ae75542476",
+      "world_sha": "5d82f09d027b974b5cf06b66af1c4c2f671dc1cc177a646171bf55383f73d910",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Bearing hub cap": {
+      "mesh_sha": "004a0016dd3a003aa2cdf2b032fd22c3a3d9790f2e20964d7e6309701674206f",
+      "world_sha": "b48e8aa82bd9af23e38cd845436060e5c784e715d9d4afbe65358a456f321504",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Bearing outer lip": {
+      "mesh_sha": "3ae16e37d147c42eb41ea7b2d51d3b69ea0fcc61a6644e11e3c8e3990e094166",
+      "world_sha": "610efdf6d0d11ca9b9f5ce75e7cbc3b5d05447ed0290d854e120c111ee567b8f",
+      "vertices": 768,
+      "triangles": 1536,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Bearing outer ring": {
+      "mesh_sha": "c86ab8f17216f01e6b6aba79e73f15e8200b09a366d0d9804c3501e800eb8458",
+      "world_sha": "05ba7ff6768e6f5949987a01f62de8548123e3ae97f0e742a1219724fbb50aa6",
+      "vertices": 768,
+      "triangles": 1536,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Bearing race": {
+      "mesh_sha": "5298b857d437729159e2edf0d9ea3b150ec2e882963f897f1d3dc56067ffcb28",
+      "world_sha": "9cb0222b552b24e7390d8569aca0c36721348df930307d203f7768a889393882",
+      "vertices": 768,
+      "triangles": 1536,
+      "materials": [
+        "MN | Bearing race"
+      ]
+    },
+    "Pedestal | Bearing spokes": {
+      "mesh_sha": "433f0a541e0bfb9bfddd3d109f226d4911cd41412b58d94bd56e8bf64b2bbf77",
+      "world_sha": "4fb1b7d7f44c5179909baf176755e5751edf67036df32ac498a85ea8688bd45c",
+      "vertices": 448,
+      "triangles": 864,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Brass panel borders": {
+      "mesh_sha": "49c5d1c4f15960151867915fcc207420728ad15f34983fc4c6a3125b45023259",
+      "world_sha": "92e937f908ba9d3da162ff7cedbf2144e09deed4089ff4bf3611416126505572",
+      "vertices": 1792,
+      "triangles": 3456,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Bronze collars": {
+      "mesh_sha": "041d4a881e17445fb343a02ef0f257a35bd58725918c5162975c7dde91e18007",
+      "world_sha": "e29bd9fa30f3a855f0eab002738149a32e64cc9b695b8f771f84e816bb310f2d",
+      "vertices": 416,
+      "triangles": 824,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Bronze reinforcing ribs": {
+      "mesh_sha": "4be580b08844bc53b5384ebeb655c93641eb2e816514de27a8910ee99a1e366d",
+      "world_sha": "669011073ccbcf355204ea5409e5da42e1518e852f9a7dc72aaa2e944c24abb9",
+      "vertices": 5000,
+      "triangles": 9936,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Capital bell": {
+      "mesh_sha": "243e5b14e92a53681ade3b360da5980d94fb822e253865663c745fc32675a1a4",
+      "world_sha": "2c9845654eff312ddbe6d86fa81e4ea1d1a99c0a11d91fd122cddf3fc66716fe",
+      "vertices": 320,
+      "triangles": 636,
+      "materials": [
+        "MN | Limestone"
+      ]
+    },
+    "Pedestal | Capital bronze brackets": {
+      "mesh_sha": "e89f1357d1c2a29b1733ad83320a310596a466cb455b30832dc118e9c48212e8",
+      "world_sha": "47548abc8a2bc479ea9e1dd99d2dad051e87c4f305f43f9fbbc63b4b517c292a",
+      "vertices": 1480,
+      "triangles": 2928,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Collar bolts": {
+      "mesh_sha": "e9a017c4a5f663354ca0488fcf2638555293a43977fc711dd84dd807f15e315b",
+      "world_sha": "5fca92e922be7fcf48be8434f20172634bc007cc5b5d382f4157d585b1dcd78f",
+      "vertices": 1344,
+      "triangles": 2624,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Emblem bezel": {
+      "mesh_sha": "ccb54402a9aaa2544c3e56cccf5145422b48c8d0b5cc6934cf8187fc2952eee1",
+      "world_sha": "048909e0e283b3cd0737460886d590b23049c60245a07434809d234acf8b3c58",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Emblem bezel.001": {
+      "mesh_sha": "96c73b3f0f89920dc4fa83a36b256d0efdb8e13cef38a768214c237109fb3ec3",
+      "world_sha": "b442aeb2c5982fef78a1368a32e819069cc097c7335a4e25400d63148312ebde",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Emblem bezel.002": {
+      "mesh_sha": "950f26616b99cd3d9a64842a65eb791e31fb6a8aaab300fe2dcc15766c249dff",
+      "world_sha": "fcc80d10c5014521605b9760f74b0eac3bcb45da9a3b37a1ef32f1413dcb56c8",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Emblem bezel.003": {
+      "mesh_sha": "b2ffc6070504c7de8202201ae61ad45fb1516f36bc8bd7f33f3afae5f9515f85",
+      "world_sha": "b76c1f1f84caa84b624e1e7827aaf4fe64deadaf709c0760ad97f15b648bf186",
+      "vertices": 384,
+      "triangles": 768,
+      "materials": [
+        "MN | Aged bronze"
+      ]
+    },
+    "Pedestal | Faceted stone core": {
+      "mesh_sha": "ccf5458939abbf030469719b7a2df2a1783d9d46d9e3259d70b8e24b5515c6d4",
+      "world_sha": "0714df1473fa3f170b9ad90cdcd26e10f3f6bf4613245c5aaeeb04a227147753",
+      "vertices": 1280,
+      "triangles": 2556,
+      "materials": [
+        "MN | Limestone"
+      ]
+    },
+    "Pedestal | Foot brass band lower": {
+      "mesh_sha": "3f1c93d635a4a457f2dd3d0cc3b9fe94ec4dc076451f06bfaa2a3e43e899c50d",
+      "world_sha": "ce0fe98fda8af8e7001a33a9a6a09ffa5c4795ad64c651e1d5ae4ddb45f645c1",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Foot brass band upper": {
+      "mesh_sha": "5d60dca6b77b0928a687f7abb68c17ece507a7cf6a332d539d22416384e72d46",
+      "world_sha": "37c13bd4367228663b941befcb6a483750326b77feb0ec6c4d7278b77adfa10e",
+      "vertices": 224,
+      "triangles": 448,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Meridian emblem": {
+      "mesh_sha": "a13752725823bc6fa2d15bf8f91f8f5bb740b6e9214e37acfc5c5b37b25a6a80",
+      "world_sha": "09e15c30a764516a58dd3374f95e73e937c21bf76ef5825c628135d00d9adde5",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Meridian emblem.001": {
+      "mesh_sha": "e7c00899d94d501a6b1862d630d6bbe25d29e1cc7e14262f864349038bb578f2",
+      "world_sha": "5491e2eef03d6bb93e1ed81aaee2b47e9dae11d2aa28a1e5bff63fe6e1c87864",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Meridian emblem.002": {
+      "mesh_sha": "7541eb042e122207c010464478eb6788ee563937798a564cec93ed5fbd0851e4",
+      "world_sha": "d116c0dbbb354ac52fa037a1831fa0b6e6ba6dbf270abcf0ee4b3bbaedd10df1",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Meridian emblem.003": {
+      "mesh_sha": "0304363a10f70930a86a6585917e07d979572f6cf33af2b7e4cc7040bd1c9b87",
+      "world_sha": "cc2a816b93db916ef373d6b898adcef86da3902dd795b2ae1c4ca3c770e37d45",
+      "vertices": 1632,
+      "triangles": 3004,
+      "materials": [
+        "MN | Antique brass"
+      ]
+    },
+    "Pedestal | Raised stone tablets": {
+      "mesh_sha": "e96e193279493ac3c79fc0b3d3090780f918e31385a842f2c0c00963f155a222",
+      "world_sha": "757fcc603dd245ffd3428c7f71e5dac558a675df99fda34c7c9a69d7ae71fb63",
+      "vertices": 224,
+      "triangles": 432,
+      "materials": [
+        "MN | Limestone"
+      ]
+    },
+    "Pedestal | Splayed foot": {
+      "mesh_sha": "14b9f78d641a90cf2817414b67095e472c469da6e036026f455f3fd54ec10a25",
+      "world_sha": "18f4d2523b5b6b40ece9bc82682c6605e6d18ee35e3750afb6bd43ec43d209be",
+      "vertices": 440,
+      "triangles": 876,
+      "materials": [
+        "MN | Limestone"
+      ]
+    },
+    "Pedestal | Stone recessed panels": {
+      "mesh_sha": "ef82c72fa3988514fe1646af9a305a83a7ee62412de500c8ee86145461e87562",
+      "world_sha": "7b814ebcecd14735cd898455a4b12543ee3e05dfdc72be7a651e1707313648e9",
+      "vertices": 224,
+      "triangles": 432,
+      "materials": [
+        "MN | Limestone recess"
+      ]
+    },
+    "Pedestal | Teal enamel panels": {
+      "mesh_sha": "a1496631f5b5ad0ea4979ba86175e2a525d0ffacce90a7cdb5999787e55b4266",
+      "world_sha": "0834a7ffa8a6bfbef1508a1e9587b21377eae8bcd2fdca2485e7cd8886f4f92c",
+      "vertices": 224,
+      "triangles": 432,
+      "materials": [
+        "MN | Meridian teal"
+      ]
+    }
+  }
+}

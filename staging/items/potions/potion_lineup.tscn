@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://staging/items/potions/potion_fire.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://staging/items/potions/potion_frost.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://staging/items/potions/potion_nature.tscn" id="3"]
+
+[sub_resource type="StandardMaterial3D" id="Wood"]
+albedo_color = Color(0.085, 0.044, 0.028, 1)
+roughness = 0.7
+
+[sub_resource type="BoxMesh" id="Table"]
+size = Vector3(2, 0.04, 1.2)
+material = SubResource("Wood")
+
+[sub_resource type="Environment" id="Environment"]
+background_mode = 1
+background_color = Color(0.055, 0.045, 0.065, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.7, 0.75, 0.9, 1)
+ambient_light_energy = 0.45
+tonemap_mode = 4
+ssao_enabled = true
+
+[node name="PotionLineup" type="Node3D"]
+
+[node name="Fire" parent="." instance=ExtResource("1")]
+position = Vector3(-0.22, 0.13, 0)
+
+[node name="Frost" parent="." instance=ExtResource("2")]
+position = Vector3(0, 0.13, 0)
+
+[node name="Nature" parent="." instance=ExtResource("3")]
+position = Vector3(0.22, 0.13, 0)
+
+[node name="DisplaySurface" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.02, 0)
+mesh = SubResource("Table")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment")
+
+[node name="WarmKey" type="OmniLight3D" parent="."]
+position = Vector3(-0.5, 0.8, 0.7)
+light_color = Color(1, 0.86, 0.67, 1)
+light_energy = 1.2
+omni_range = 3.0
+shadow_enabled = true
+
+[node name="CoolFill" type="OmniLight3D" parent="."]
+position = Vector3(0.7, 0.5, 0.1)
+light_color = Color(0.65, 0.8, 1, 1)
+light_energy = 0.8
+omni_range = 2.0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 0.40, 1)
+rotation = Vector3(-0.245, 0, 0)
+current = true
+fov = 42.0
+near = 0.01

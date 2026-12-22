@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c9dfemblemhall001"]
+
+[ext_resource type="PackedScene" uid="uid://b8ou7xlx8da2t" path="res://scenes/main.tscn" id="1_main"]
+[ext_resource type="PackedScene" uid="uid://c9dfemblembottle1" path="res://staging/items/dragonfire_elixir/dragonfire_bottle_review.tscn" id="2_bottle"]
+
+[node name="Main" instance=ExtResource("1_main")]
+
+[node name="FireStock" parent="." index="20"]
+item_scene = ExtResource("2_bottle")

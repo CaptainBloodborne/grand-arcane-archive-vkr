@@ -1,0 +1,57 @@
+{
+  "stage": 5,
+  "revision": 1,
+  "before": true,
+  "test": false,
+  "blend": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+  "scene": "Meridian Nexus | Review",
+  "view_count": 2,
+  "records": [
+    {
+      "id": "B01",
+      "file": "review/stage5_revision1/qa/before/before_armillary_three_quarter.png",
+      "label": "BEFORE | ARMILLARY THREE-QUARTER",
+      "camera": "TMP | Revision 1 | before_armillary_three_quarter",
+      "camera_location": [
+        4.7,
+        -5.8,
+        5.7
+      ],
+      "camera_rotation_euler": [
+        1.366076,
+        0.0,
+        0.681017
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "92da3fbd18a14ccc4f082693936726dfc066eb0a0e4679f978fc76a392a4021e"
+    },
+    {
+      "id": "B02",
+      "file": "review/stage5_revision1/qa/before/before_element_fire.png",
+      "label": "BEFORE | FIRE MINERAL BODY",
+      "camera": "TMP | Revision 1 | element fire",
+      "camera_location": [
+        -2.691334,
+        -1.416916,
+        4.918904
+      ],
+      "camera_rotation_euler": [
+        1.446327,
+        0.0,
+        -0.910366
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "84dcbcbf02abe3b078ad9010a6249d48ea701f5c35c38ef412b0581cff82f258"
+    }
+  ]
+}

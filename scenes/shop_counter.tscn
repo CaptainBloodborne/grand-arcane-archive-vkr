@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/production/shared/materials/timber_beam.tres" id="1_beam"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wood_furniture.tres" id="2_wood"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_top_main"]
+material = ExtResource("1_beam")
+size = Vector3(2.6, 0.08, 0.7)
+
+[sub_resource type="BoxMesh" id="BoxMesh_body_main"]
+material = ExtResource("2_wood")
+size = Vector3(2.5, 0.96, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_top_return"]
+material = ExtResource("1_beam")
+size = Vector3(0.7, 0.08, 1.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_body_return"]
+material = ExtResource("2_wood")
+size = Vector3(0.6, 0.96, 1.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_main"]
+size = Vector3(2.6, 1.05, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_return"]
+size = Vector3(0.7, 1.05, 1.6)
+
+[node name="ShopCounter" type="StaticBody3D"]
+
+[node name="TopMain" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+mesh = SubResource("BoxMesh_top_main")
+
+[node name="BodyMain" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0)
+mesh = SubResource("BoxMesh_body_main")
+
+[node name="CollisionMain" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+shape = SubResource("BoxShape3D_main")
+
+[node name="TopReturn" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, 1.0, -1.05)
+mesh = SubResource("BoxMesh_top_return")
+
+[node name="BodyReturn" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, 0.48, -1.05)
+mesh = SubResource("BoxMesh_body_return")
+
+[node name="CollisionReturn" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, 0.52, -1.05)
+shape = SubResource("BoxShape3D_return")

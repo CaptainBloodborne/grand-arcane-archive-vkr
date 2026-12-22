@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://dgb5tqt2tm6wl"]
+
+[ext_resource type="PackedScene" path="res://staging/containers/weapon_rack/rack_with_face.tscn" id="rack"]
+[ext_resource type="Script" path="res://staging/containers/weapon_rack/plaque_comparison.gd" id="cycle"]
+
+[sub_resource type="Environment" id="studio"]
+background_mode = 1
+background_color = Color(0.09, 0.075, 0.06, 1)
+ambient_light_source = 2
+ambient_light_color = Color(1, 0.96, 0.89, 1)
+ambient_light_energy = 0.7
+
+[node name="PlaqueComparison" type="Node3D"]
+script = ExtResource("cycle")
+
+[node name="Studio" type="WorldEnvironment" parent="."]
+environment = SubResource("studio")
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-32, 28, 0)
+light_energy = 1.3
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 1.6, 4)
+projection = 1
+size = 3.28
+far = 10.0
+
+[node name="Sword" parent="." instance=ExtResource("rack")]
+position = Vector3(-1.9, 0, 0)
+
+[node name="Sign" parent="Sword" index="4"]
+display_label = "Fire Swords"
+type_mark = 2
+school = 1
+
+[node name="Spear" parent="." instance=ExtResource("rack")]
+
+[node name="Sign" parent="Spear" index="4"]
+display_label = "Frost Spears"
+type_mark = 3
+school = 3
+
+[node name="Staff" parent="." instance=ExtResource("rack")]
+position = Vector3(1.9, 0, 0)
+
+[node name="Sign" parent="Staff" index="4"]
+display_label = "Nature Staves"
+type_mark = 4
+school = 2
+
+[node name="Swap" type="Timer" parent="."]
+wait_time = 4.0
+autostart = true
+
+[connection signal="timeout" from="Swap" to="." method="next_view"]
+
+[editable path="Sword"]
+[editable path="Spear"]
+[editable path="Staff"]

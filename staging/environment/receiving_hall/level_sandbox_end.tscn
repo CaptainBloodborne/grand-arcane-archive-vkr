@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/end.tscn" id="End"]
+
+[node name="LevelSandboxEnd" instance=ExtResource("End")]
+game_scene = "res://staging/environment/receiving_hall/level_sandbox.tscn"

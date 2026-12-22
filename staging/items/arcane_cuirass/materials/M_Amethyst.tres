@@ -1,0 +1,13 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Crystal_BaseColor.png" id="1_opwkb"]
+[ext_resource type="Texture2D" path="res://staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Crystal_Normal.png" id="2_ixgas"]
+[ext_resource type="Texture2D" path="res://staging/items/arcane_cuirass/textures/T_ArcaneCuirass_Crystal_ORM.png" id="3_hgxqc"]
+
+[resource]
+resource_name = "M_Amethyst"
+albedo_texture = ExtResource("1_opwkb")
+orm_texture = ExtResource("3_hgxqc")
+normal_enabled = true
+normal_texture = ExtResource("2_ixgas")
+ao_enabled = true

@@ -1,0 +1,356 @@
+{
+  "file": "assets/source/architecture/meridian_nexus/meridian_nexus_stage1.blend",
+  "file_size_bytes": 1670089,
+  "blender_version": "5.3.1",
+  "object_count": 117,
+  "material_count": 17,
+  "asset_object_count": 46,
+  "asset_triangle_count": 77376,
+  "asset_material_count": 6,
+  "bounds": {
+    "foundation": {
+      "min": [
+        -1.750015,
+        -1.750015,
+        0.0
+      ],
+      "max": [
+        1.750015,
+        1.750015,
+        0.72
+      ],
+      "size": [
+        3.500031,
+        3.500031,
+        0.72
+      ]
+    },
+    "pedestal": {
+      "min": [
+        -1.479973,
+        -1.479973,
+        0.72
+      ],
+      "max": [
+        1.479973,
+        1.479973,
+        2.71
+      ],
+      "size": [
+        2.959947,
+        2.959947,
+        1.99
+      ]
+    },
+    "armillary_context": {
+      "min": [
+        -1.493438,
+        -1.249229,
+        2.65
+      ],
+      "max": [
+        1.493438,
+        1.249229,
+        5.5
+      ],
+      "size": [
+        2.986876,
+        2.498459,
+        2.85
+      ]
+    },
+    "mosaic_context": {
+      "min": [
+        -3.5,
+        -3.5,
+        0.002
+      ],
+      "max": [
+        3.5,
+        3.5,
+        0.017
+      ],
+      "size": [
+        7.0,
+        7.0,
+        0.015
+      ]
+    },
+    "human_reference": {
+      "min": [
+        2.486416,
+        -2.4625,
+        0.0
+      ],
+      "max": [
+        3.213583,
+        -2.169229,
+        1.8
+      ],
+      "size": [
+        0.727167,
+        0.293271,
+        1.8
+      ]
+    },
+    "globe_context": {
+      "min": [
+        -0.94,
+        -0.94,
+        3.14
+      ],
+      "max": [
+        0.94,
+        0.94,
+        5.02
+      ],
+      "size": [
+        1.88,
+        1.88,
+        1.88
+      ]
+    }
+  },
+  "origins": {
+    "foundation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pedestal": [
+      0.0,
+      0.0,
+      0.72
+    ],
+    "armillary": [
+      0.0,
+      0.0,
+      2.65
+    ]
+  },
+  "attachments": {
+    "pedestal_base_minus_foundation_top_m": 0.0,
+    "bearing_top_minus_spindle_base_m": 0.06
+  },
+  "topology": {
+    "objects": 46,
+    "triangles": 77376,
+    "vertices": 40088,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "inward_components": 0,
+    "components": 714,
+    "objects_without_uv": 0,
+    "objects_with_uv_out_of_bounds": 0,
+    "objects_with_zero_uv_area": 0,
+    "objects_with_modifiers": 0,
+    "objects_with_empty_material_slot": 0,
+    "objects_with_bad_scale": 0
+  },
+  "uv_issues": [],
+  "mesh_issues": [],
+  "materials": [
+    {
+      "name": "MN | Aged bronze",
+      "has_principled": true,
+      "users": 26
+    },
+    {
+      "name": "MN | Antique brass",
+      "has_principled": true,
+      "users": 30
+    },
+    {
+      "name": "MN | Bearing race",
+      "has_principled": true,
+      "users": 2
+    },
+    {
+      "name": "MN | Limestone",
+      "has_principled": true,
+      "users": 12
+    },
+    {
+      "name": "MN | Limestone recess",
+      "has_principled": true,
+      "users": 4
+    },
+    {
+      "name": "MN | Meridian teal",
+      "has_principled": true,
+      "users": 2
+    }
+  ],
+  "intersections": {
+    "foundation_vs_pedestal": 176,
+    "foundation_vs_mosaic": 0,
+    "pedestal_vs_armillary": 248,
+    "pedestal_vs_mosaic": 0,
+    "armillary_vs_mosaic": 0
+  },
+  "checks": [
+    {
+      "check": "foundation footprint 3.500 x 3.500 m",
+      "pass": true,
+      "detail": "measured 3.500031 x 3.500031 m"
+    },
+    {
+      "check": "foundation elevation 0.000-0.720 m",
+      "pass": true,
+      "detail": "measured 0.000000-0.720000 m"
+    },
+    {
+      "check": "pedestal footprint 2.960 x 2.960 m",
+      "pass": true,
+      "detail": "measured 2.959947 x 2.959947 m"
+    },
+    {
+      "check": "pedestal elevation 0.720-2.710 m",
+      "pass": true,
+      "detail": "measured 0.720000-2.710000 m"
+    },
+    {
+      "check": "monument height 5.500 m",
+      "pass": true,
+      "detail": "highest temporary/asset point 5.500000 m; foundation+pedestal alone 2.710000 m"
+    },
+    {
+      "check": "armillary temporary envelope starts at 2.650 m",
+      "pass": true,
+      "detail": "measured 2.650000 m"
+    },
+    {
+      "check": "mosaic diameter 7.000 m",
+      "pass": true,
+      "detail": "measured 7.000000 x 7.000000 m"
+    },
+    {
+      "check": "human reference height 1.800 m",
+      "pass": true,
+      "detail": "measured 1.800000 m, x/y footprint 0.727 x 0.293 m"
+    },
+    {
+      "check": "temporary globe centre (0.000, 0.000, 4.080) m, diameter 1.880 m",
+      "pass": true,
+      "detail": "centre (0.000000, 0.000000, 4.080000), diameter 1.880000 m"
+    },
+    {
+      "check": "foundation origin at (0.000, 0.000, 0.000)",
+      "pass": true,
+      "detail": "measured [0.0, 0.0, 0.0]"
+    },
+    {
+      "check": "pedestal origin at (0.000, 0.000, 0.720)",
+      "pass": true,
+      "detail": "measured [0.0, 0.0, 0.72]"
+    },
+    {
+      "check": "armillary origin at (0.000, 0.000, 2.650)",
+      "pass": true,
+      "detail": "measured [0.0, 0.0, 2.65]"
+    },
+    {
+      "check": "pedestal seats on foundation at 0.720 m",
+      "pass": true,
+      "detail": "pedestal base minus foundation top = 0.000000 m"
+    },
+    {
+      "check": "armillary spindle seats 0.060 m into the bearing",
+      "pass": true,
+      "detail": "bearing top minus spindle base = 0.060000 m (intentional recessed attachment)"
+    },
+    {
+      "check": "asset meshes parented to their origin empties",
+      "pass": true,
+      "detail": "all 46 meshes parented"
+    },
+    {
+      "check": "asset mesh topology is closed, unique and non-degenerate",
+      "pass": true,
+      "detail": "degenerate=0 duplicate=0 boundary=0 non-manifold=0"
+    },
+    {
+      "check": "all connected mesh islands have outward normals",
+      "pass": true,
+      "detail": "714 islands checked, 0 inverted"
+    },
+    {
+      "check": "all asset meshes have usable UVs inside 0-1",
+      "pass": true,
+      "detail": "without UV=0 out-of-bounds=0 zero-area=0"
+    },
+    {
+      "check": "asset meshes have applied modifiers and unit scale",
+      "pass": true,
+      "detail": "with modifiers=0 bad scale=0"
+    },
+    {
+      "check": "all asset material slots resolve",
+      "pass": true,
+      "detail": "objects with empty slot=0"
+    },
+    {
+      "check": "foundation and pedestal contain only deliverable meshes",
+      "pass": true,
+      "detail": "foundation objects=14 pedestal objects=34"
+    },
+    {
+      "check": "deliverable collections are render-visible",
+      "pass": true,
+      "detail": "foundation hidden=False pedestal hidden=False"
+    },
+    {
+      "check": "deliverable materials use Principled shaders",
+      "pass": true,
+      "detail": "6 asset materials: MN | Aged bronze, MN | Antique brass, MN | Bearing race, MN | Limestone, MN | Limestone recess, MN | Meridian teal"
+    },
+    {
+      "check": "foundation / pedestal intersect",
+      "pass": true,
+      "detail": "176 triangle-pair intersections"
+    },
+    {
+      "check": "foundation / mosaic intersect",
+      "pass": true,
+      "detail": "0 triangle-pair intersections"
+    },
+    {
+      "check": "pedestal / armillary intersect",
+      "pass": true,
+      "detail": "248 triangle-pair intersections"
+    },
+    {
+      "check": "pedestal / mosaic intersect",
+      "pass": true,
+      "detail": "0 triangle-pair intersections"
+    },
+    {
+      "check": "armillary / mosaic intersect",
+      "pass": true,
+      "detail": "0 triangle-pair intersections"
+    },
+    {
+      "check": "asset and review scenes exist",
+      "pass": true,
+      "detail": "scenes: Meridian Nexus | Asset, Meridian Nexus | Review"
+    },
+    {
+      "check": "asset scene exposes foundation and pedestal only",
+      "pass": true,
+      "detail": "asset scene children: ['01 | Foundation', '02 | Pedestal']"
+    },
+    {
+      "check": "asset scene is metric with unit scale 1.0",
+      "pass": true,
+      "detail": "system=METRIC scale_length=1.0"
+    },
+    {
+      "check": "source compass collection is hidden",
+      "pass": true,
+      "detail": "hide_render=True hide_viewport=True"
+    }
+  ],
+  "passed": true
+}

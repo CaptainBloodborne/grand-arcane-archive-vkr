@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://staging/items/arcane_cuirass/arcane_cuirass_mesh.res" id="1_1pnft"]
+[ext_resource type="Material" path="res://staging/items/arcane_cuirass/materials/M_BlackenedSteel.tres" id="2_54a5k"]
+[ext_resource type="Material" path="res://staging/items/arcane_cuirass/materials/M_BrassTrim.tres" id="3_j2q6j"]
+[ext_resource type="Material" path="res://staging/items/arcane_cuirass/materials/M_Amethyst.tres" id="4_gu7qe"]
+[ext_resource type="Material" path="res://staging/items/arcane_cuirass/materials/M_RuneEmissive.tres" id="5_wvvtm"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7kvrh"]
+points = PackedVector3Array(-0.37012, 0.73541, 0.17836, -0.3657, 0.55594, 0.14876, -0.33498, 0.77719, 0.16071, -0.3314, 0.5543, 0.29767, -0.30924, 0.74163, 0.29121, -0.30012, 0.78053, 0.25388, -0.29239, 0.73781, 0.08355, -0.2396, 0.03043, 0.19331, -0.17093, 0.033, 0.30511, -0.1682, 0.03309, 0.05102, -0.00814, 0.86418, 0.26973, -0.00025, 0.73297, 0.34202, 0.0057, 0.69049, 0.00042, 0.00618, 0.86531, 0.12089, 0.01071, 0.00112, 0.01184, 0.031, 0.0293, 0.33456, 0.17504, 0.02937, 0.05856, 0.17704, 0.02848, 0.29607, 0.24054, 0.02993, 0.19303, 0.28904, 0.75126, 0.09454, 0.30508, 0.76157, 0.28331, 0.3314, 0.55436, 0.29767, 0.34172, 0.77606, 0.15595, 0.35394, 0.56609, 0.1122, 0.36339, 0.73763, 0.21801)
+
+[node name="ArcaneCuirass" type="Node3D" unique_id=1393772771]
+metadata/asset_name = "Cuirass of the Ninth Vigil"
+metadata/asset_version = "1.0"
+metadata/front_axis_godot = "-Z"
+metadata/up_axis_godot = "+Y"
+metadata/attach_wall = "top-centre back; marker local -Z points into the wall (+Z)"
+metadata/lod_paths = PackedStringArray("res://staging/items/arcane_cuirass/arcane_cuirass.glb", "res://staging/items/arcane_cuirass/arcane_cuirass_lod1.glb", "res://staging/items/arcane_cuirass/arcane_cuirass_lod2.glb")
+
+[node name="Visual" type="MeshInstance3D" parent="." unique_id=1283411349]
+mesh = ExtResource("1_1pnft")
+surface_material_override/0 = ExtResource("2_54a5k")
+surface_material_override/1 = ExtResource("3_j2q6j")
+surface_material_override/2 = ExtResource("4_gu7qe")
+surface_material_override/3 = ExtResource("5_wvvtm")
+
+[node name="Collision" type="StaticBody3D" parent="." unique_id=261283722]
+
+[node name="Hull" type="CollisionShape3D" parent="Collision" unique_id=1323582152]
+shape = SubResource("ConvexPolygonShape3D_7kvrh")
+
+[node name="ATTACH_wall" type="Marker3D" parent="." unique_id=1054437877]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.842, 0.336)
+metadata/points_into_wall = true
+metadata/forward_axis = "-Z"

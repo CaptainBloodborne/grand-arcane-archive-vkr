@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ShelfRule" format=3]
+
+[ext_resource type="Script" path="res://scripts/shelf_rule.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+property = 4
+custom_label = "Dragonfire Elixir"
+required_category = 1
+check_category = true
+required_element = 1
+check_element = true

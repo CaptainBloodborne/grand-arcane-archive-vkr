@@ -1,0 +1,589 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_pass2_file_manifest_v1",
+  "generated_utc": "2026-12-12T21:46:26.758938+00:00",
+  "file_count": 92,
+  "groups": {
+    "Stage 2 approved source (unchanged)": {
+      "count": 1,
+      "bytes": 1785660
+    },
+    "Pass 2 working copies": {
+      "count": 4,
+      "bytes": 7399740
+    },
+    "Pass 2 authoring, build, render and QA scripts": {
+      "count": 6,
+      "bytes": 157364
+    },
+    "Variant sources, atlases and review data": {
+      "count": 22,
+      "bytes": 5276706
+    },
+    "High-resolution Pass 2 renders": {
+      "count": 27,
+      "bytes": 87543257
+    },
+    "Pass 2 contact sheets": {
+      "count": 17,
+      "bytes": 113997178
+    },
+    "Pass 2 variant texture sets": {
+      "count": 15,
+      "bytes": 5134325
+    }
+  },
+  "files": [
+    {
+      "group": "Stage 2 approved source (unchanged)",
+      "path": "meridian_nexus_stage2.blend",
+      "bytes": 1785660,
+      "sha256": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d"
+    },
+    {
+      "group": "Pass 2 working copies",
+      "path": "meridian_nexus_stage2_refinement_pass2.blend",
+      "bytes": 1849935,
+      "sha256": "66210992b42cc79f5b57ee61e6fb67794c83b52cbb885e61bbfb2ea49cb36382"
+    },
+    {
+      "group": "Pass 2 working copies",
+      "path": "meridian_nexus_stage2_refinement_pass2_a_moderate.blend",
+      "bytes": 1849935,
+      "sha256": "f9c4d18fa05cac0e2765b577146116534b48246f668d9427594b8c58430f0924"
+    },
+    {
+      "group": "Pass 2 working copies",
+      "path": "meridian_nexus_stage2_refinement_pass2_b_balanced.blend",
+      "bytes": 1849935,
+      "sha256": "66210992b42cc79f5b57ee61e6fb67794c83b52cbb885e61bbfb2ea49cb36382"
+    },
+    {
+      "group": "Pass 2 working copies",
+      "path": "meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+      "bytes": 1849935,
+      "sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343"
+    },
+    {
+      "group": "Pass 2 authoring, build, render and QA scripts",
+      "path": "author_stage2_refinement_pass2_constellations.py",
+      "bytes": 21758,
+      "sha256": "cb1e80df1586453fef5407a0c9a211f9f3f012de87041ecc17de99ada53db4b5"
+    },
+    {
+      "group": "Pass 2 authoring, build, render and QA scripts",
+      "path": "build_celestial_atlas_stage2_refinement_pass2.py",
+      "bytes": 22925,
+      "sha256": "ed03991d6ec1971eccdf4af287bd60eb79d8d118c5f0bc18cc2830a08461e111"
+    },
+    {
+      "group": "Pass 2 authoring, build, render and QA scripts",
+      "path": "build_stage2_refinement_pass2_blend.py",
+      "bytes": 8130,
+      "sha256": "0f89118e6818cd39ad86fdbb97e4dbad521eaf14f5558848a5ae34656baa9704"
+    },
+    {
+      "group": "Pass 2 authoring, build, render and QA scripts",
+      "path": "render_review_stage2_refinement_pass2.py",
+      "bytes": 16640,
+      "sha256": "4be69ebc4139413b7569df958ba3a0f941b7ed6c7122d074ae0fc3ad64f69a5d"
+    },
+    {
+      "group": "Pass 2 authoring, build, render and QA scripts",
+      "path": "check_stage2_refinement_pass2.py",
+      "bytes": 61656,
+      "sha256": "cf2c0b36a76faa60d18ab303d8a7d0a5b85c7048fc94e5435b09b6ceb3c49bcf"
+    },
+    {
+      "group": "Pass 2 authoring, build, render and QA scripts",
+      "path": "validate_stage2_refinement_pass2_package.py",
+      "bytes": 26255,
+      "sha256": "e8a9242dfc1790fe516e600613aef224d8a4f10e9638cd6bff85096847fc4046"
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/TECHNICAL_REPORT.md",
+      "bytes": 15225,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/qa/meridian_nexus_stage2_refinement_pass2_a_moderate_qa.json",
+      "bytes": 28193,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/qa/meridian_nexus_stage2_refinement_pass2_b_balanced_qa.json",
+      "bytes": 28193,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/qa/meridian_nexus_stage2_refinement_pass2_c_maximum_qa.json",
+      "bytes": 28185,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/qa/meridian_nexus_stage2_refinement_pass2_qa.json",
+      "bytes": 28171,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/refinement_pass2_texture_summary.json",
+      "bytes": 92339,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/render_manifest.json",
+      "bytes": 3462,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_a_moderate/atlas_annotated.png",
+      "bytes": 377407,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_a_moderate/constellations.json",
+      "bytes": 37766,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_a_moderate/flattened_atlas.png",
+      "bytes": 816576,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_a_moderate/flattened_emission_mask.png",
+      "bytes": 331353,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_a_moderate/texture_accounting.json",
+      "bytes": 22395,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_b_balanced/atlas_annotated.png",
+      "bytes": 395458,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_b_balanced/constellations.json",
+      "bytes": 42220,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_b_balanced/flattened_atlas.png",
+      "bytes": 854769,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_b_balanced/flattened_emission_mask.png",
+      "bytes": 363704,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_b_balanced/texture_accounting.json",
+      "bytes": 24249,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_c_maximum/atlas_annotated.png",
+      "bytes": 414926,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_c_maximum/constellations.json",
+      "bytes": 46397,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_c_maximum/flattened_atlas.png",
+      "bytes": 898050,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_c_maximum/flattened_emission_mask.png",
+      "bytes": 401719,
+      "sha256": null
+    },
+    {
+      "group": "Variant sources, atlases and review data",
+      "path": "review/stage2_refinement_pass2/variant_c_maximum/texture_accounting.json",
+      "bytes": 25949,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/01_full_monument_three_quarter.png",
+      "bytes": 3777871,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/02_full_monument_front_orthographic.png",
+      "bytes": 3707094,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/03_globe_isolated_front.png",
+      "bytes": 3380803,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/04_globe_isolated_three_quarter.png",
+      "bytes": 3345208,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/05_globe_isolated_rear.png",
+      "bytes": 3383091,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/06_atlas_detail_closeup.png",
+      "bytes": 3501184,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/07_full_monument_5m.png",
+      "bytes": 3751805,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/08_globe_isolated_left_three_quarter.png",
+      "bytes": 3441013,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_a_moderate/09_flattened_atlas.png",
+      "bytes": 816576,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/01_full_monument_three_quarter.png",
+      "bytes": 3779771,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/02_full_monument_front_orthographic.png",
+      "bytes": 3709988,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/03_globe_isolated_front.png",
+      "bytes": 3389380,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/04_globe_isolated_three_quarter.png",
+      "bytes": 3346554,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/05_globe_isolated_rear.png",
+      "bytes": 3382461,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/06_atlas_detail_closeup.png",
+      "bytes": 3522015,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/07_full_monument_5m.png",
+      "bytes": 3750816,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/08_globe_isolated_left_three_quarter.png",
+      "bytes": 3455208,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_b_balanced/09_flattened_atlas.png",
+      "bytes": 854769,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/01_full_monument_three_quarter.png",
+      "bytes": 3779099,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/02_full_monument_front_orthographic.png",
+      "bytes": 3710009,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/03_globe_isolated_front.png",
+      "bytes": 3394114,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/04_globe_isolated_three_quarter.png",
+      "bytes": 3357013,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/05_globe_isolated_rear.png",
+      "bytes": 3382337,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/06_atlas_detail_closeup.png",
+      "bytes": 3521314,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/07_full_monument_5m.png",
+      "bytes": 3751890,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/08_globe_isolated_left_three_quarter.png",
+      "bytes": 3453824,
+      "sha256": null
+    },
+    {
+      "group": "High-resolution Pass 2 renders",
+      "path": "review/stage2_refinement_pass2/renders/variant_c_maximum/09_flattened_atlas.png",
+      "bytes": 898050,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_01_full_monument_three_quarter.png",
+      "bytes": 2544178,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_02_full_monument_front_orthographic.png",
+      "bytes": 2637602,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_03_globe_isolated_front.png",
+      "bytes": 3005034,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_04_globe_isolated_three_quarter.png",
+      "bytes": 3050914,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_05_globe_isolated_rear.png",
+      "bytes": 2886271,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_06_atlas_detail_closeup.png",
+      "bytes": 3056888,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_07_full_monument_5m.png",
+      "bytes": 2514708,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_08_globe_isolated_left_three_quarter.png",
+      "bytes": 3023988,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/comparison_5m_with_c2.png",
+      "bytes": 2461784,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_atlas_comparison.png",
+      "bytes": 860471,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_variant_a_moderate.png",
+      "bytes": 14071535,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_variant_a_moderate_large.png",
+      "bytes": 11292755,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_variant_b_balanced.png",
+      "bytes": 14095349,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_variant_b_balanced_large.png",
+      "bytes": 11307448,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_variant_c_maximum.png",
+      "bytes": 14127540,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_variant_c_maximum_large.png",
+      "bytes": 11334367,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 contact sheets",
+      "path": "review/stage2_refinement_pass2/contact_sheets/contact_sheet_variant_comparison.png",
+      "bytes": 11726346,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_a_moderate/globe_basecolor.png",
+      "bytes": 816576,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_a_moderate/globe_emission_mask.png",
+      "bytes": 331353,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_a_moderate/globe_metallic.png",
+      "bytes": 37706,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_a_moderate/globe_normal.png",
+      "bytes": 282238,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_a_moderate/globe_roughness.png",
+      "bytes": 157022,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_b_balanced/globe_basecolor.png",
+      "bytes": 854769,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_b_balanced/globe_emission_mask.png",
+      "bytes": 363704,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_b_balanced/globe_metallic.png",
+      "bytes": 41425,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_b_balanced/globe_normal.png",
+      "bytes": 287926,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_b_balanced/globe_roughness.png",
+      "bytes": 159273,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_c_maximum/globe_basecolor.png",
+      "bytes": 898050,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_c_maximum/globe_emission_mask.png",
+      "bytes": 401719,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_c_maximum/globe_metallic.png",
+      "bytes": 46155,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_c_maximum/globe_normal.png",
+      "bytes": 294484,
+      "sha256": null
+    },
+    {
+      "group": "Pass 2 variant texture sets",
+      "path": "textures/stage2_refinement_pass2/variant_c_maximum/globe_roughness.png",
+      "bytes": 161925,
+      "sha256": null
+    }
+  ]
+}

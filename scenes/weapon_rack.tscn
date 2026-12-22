@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://posggmvj16i0"]
+
+[ext_resource type="PackedScene" path="res://assets/production/containers/weapon_rack/weapon_rack.glb" id="model"]
+[ext_resource type="FontFile" path="res://assets/production/containers/apothecary_190/LiberationSerif-Bold.ttf" id="font"]
+[ext_resource type="Script" path="res://scripts/shelf.gd" id="shelf"]
+[ext_resource type="Script" path="res://scripts/rack_face.gd" id="plaque"]
+[ext_resource type="PackedScene" path="res://scenes/slot.tscn" id="slot"]
+[ext_resource type="Resource" path="res://data/rules/rule_weapon.tres" id="rule"]
+
+[sub_resource type="BoxShape3D" id="Plinth"]
+size = Vector3(1.8, 0.285, 0.45)
+
+[sub_resource type="BoxShape3D" id="Post"]
+size = Vector3(0.136, 1.7, 0.33)
+
+[sub_resource type="BoxShape3D" id="Backing"]
+size = Vector3(1.44, 1.275, 0.21)
+
+[sub_resource type="BoxShape3D" id="Crown"]
+size = Vector3(1.44, 0.44, 0.312)
+
+[node name="WeaponRack" type="Node3D"]
+script = ExtResource("shelf")
+rule = ExtResource("rule")
+slot_size = 2
+
+[node name="RackModel" parent="." instance=ExtResource("model")]
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="Plinth" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 0.1425, 0)
+shape = SubResource("Plinth")
+
+[node name="PostL" type="CollisionShape3D" parent="Structure"]
+position = Vector3(-0.788, 1.135, 0)
+shape = SubResource("Post")
+
+[node name="PostR" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0.788, 1.135, 0)
+shape = SubResource("Post")
+
+[node name="Backing" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 0.9225, -0.05)
+shape = SubResource("Backing")
+
+[node name="Crown" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 1.78, 0.005)
+shape = SubResource("Crown")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot1" parent="Slots" instance=ExtResource("slot")]
+position = Vector3(0, 0.47, 0.111)
+snap_rotation_degrees = Vector3(0, 0, -90)
+size_class = 2
+neutral_preview = true
+
+[node name="Slot2" parent="Slots" instance=ExtResource("slot")]
+position = Vector3(0, 0.87, 0.111)
+snap_rotation_degrees = Vector3(0, 0, -90)
+size_class = 2
+neutral_preview = true
+
+[node name="Slot3" parent="Slots" instance=ExtResource("slot")]
+position = Vector3(0, 1.27, 0.111)
+snap_rotation_degrees = Vector3(0, 0, -90)
+size_class = 2
+neutral_preview = true
+
+[node name="PlaqueMount" type="Node3D" parent="."]
+position = Vector3(0, 1.732, 0.156)
+
+[node name="LeftIconMount" type="Node3D" parent="PlaqueMount"]
+
+[node name="RightIconMount" type="Node3D" parent="PlaqueMount"]
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 1.732, 0.1565)
+pixel_size = 0.00095
+modulate = Color(0.22353, 0.10588, 0.06275, 1)
+font = ExtResource("font")
+font_size = 96
+outline_size = 0
+text = "Weapons"
+script = ExtResource("plaque")

@@ -1,0 +1,37 @@
+{
+  "source_mesh_objects": 87,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "runtime_mesh_objects": 1,
+  "triangles": 17092,
+  "materials": [
+    "AC_DrawerRecess",
+    "AC_CarvedWarmWood",
+    "AC_Walnut",
+    "AC_AgedBrass",
+    "AC_AubergineInset"
+  ],
+  "shelf_top_heights_m": [
+    0.94,
+    1.44,
+    1.94
+  ],
+  "engine_validation": "pending",
+  "collision": "not included; gameplay wrapper pending",
+  "bounds_min": [
+    -1.2332805395126343,
+    -0.4039999842643738,
+    0.0
+  ],
+  "bounds_max": [
+    1.2332805395126343,
+    0.32499998807907104,
+    2.9230005741119385
+  ],
+  "dimensions_m": [
+    2.4665610790252686,
+    0.7289999723434448,
+    2.9230005741119385
+  ]
+}

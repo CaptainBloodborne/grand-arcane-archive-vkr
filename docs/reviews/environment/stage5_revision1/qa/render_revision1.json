@@ -1,0 +1,310 @@
+{
+  "stage": 5,
+  "revision": 1,
+  "before": false,
+  "test": false,
+  "blend": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5_revision1.blend",
+  "scene": "Meridian Nexus | Review",
+  "view_count": 13,
+  "records": [
+    {
+      "id": "01",
+      "file": "review/stage5_revision1/renders/01_element_fire.png",
+      "label": "ELEMENT CLOSE-UP | FIRE",
+      "camera": "TMP | Revision 1 | element fire",
+      "camera_location": [
+        -2.691334,
+        -1.416916,
+        4.918904
+      ],
+      "camera_rotation_euler": [
+        1.446327,
+        0.0,
+        -0.910366
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "c631e14d72be9caa1cb0a40261dcf656fdfa4816e4bf93843a560b3f570f16e9"
+    },
+    {
+      "id": "02",
+      "file": "review/stage5_revision1/renders/02_element_frost.png",
+      "label": "ELEMENT CLOSE-UP | FROST",
+      "camera": "TMP | Revision 1 | element frost",
+      "camera_location": [
+        2.503693,
+        1.59207,
+        3.855592
+      ],
+      "camera_rotation_euler": [
+        1.370183,
+        0.0,
+        2.367767
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "2661479e7b139adb7090a38953382a1716b1c18f72356b6dc732ef515d5ad9ef"
+    },
+    {
+      "id": "03",
+      "file": "review/stage5_revision1/renders/03_element_nature.png",
+      "label": "ELEMENT CLOSE-UP | NATURE",
+      "camera": "TMP | Revision 1 | element nature",
+      "camera_location": [
+        -2.339246,
+        1.07032,
+        3.193936
+      ],
+      "camera_rotation_euler": [
+        1.489585,
+        0.0,
+        -1.826564
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "918b227ff881cc6c34e47d4d23d246919d58a3e961fb9ba0817be2b7311d6fdc"
+    },
+    {
+      "id": "04",
+      "file": "review/stage5_revision1/renders/04_element_arcane.png",
+      "label": "ELEMENT CLOSE-UP | ARCANE",
+      "camera": "TMP | Revision 1 | element arcane",
+      "camera_location": [
+        1.331923,
+        -2.40144,
+        5.030541
+      ],
+      "camera_rotation_euler": [
+        1.611591,
+        -0.0,
+        0.366426
+      ],
+      "lens_mm": 85.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "c8cc7630bb82679ffea173b425997998f6795b8d5540efa204ce3f1735fa3653"
+    },
+    {
+      "id": "05",
+      "file": "review/stage5_revision1/renders/05_elements_group_south_east.png",
+      "label": "ELEMENTS | SOUTH-EAST GROUP",
+      "camera": "TMP | Revision 1 | 05_elements_group_south_east",
+      "camera_location": [
+        4.8,
+        -4.8,
+        5.4
+      ],
+      "camera_rotation_euler": [
+        1.395827,
+        -0.0,
+        0.785398
+      ],
+      "lens_mm": 50.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "3841f3869dccc2a8d7101b55289d23bbcccc08158381a752e977d5a8148d128a"
+    },
+    {
+      "id": "06",
+      "file": "review/stage5_revision1/renders/06_elements_group_north_west.png",
+      "label": "ELEMENTS | NORTH-WEST GROUP",
+      "camera": "TMP | Revision 1 | 06_elements_group_north_west",
+      "camera_location": [
+        -4.8,
+        4.8,
+        5.4
+      ],
+      "camera_rotation_euler": [
+        1.395827,
+        0.0,
+        -2.356194
+      ],
+      "lens_mm": 50.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "f2d5ac8af4d875a2a31a0aeeabe227e2a6627f683e2c8cfa0b5da61d8b1d6b75"
+    },
+    {
+      "id": "07",
+      "file": "review/stage5_revision1/renders/07_armillary_three_quarter.png",
+      "label": "ARMILLARY | THREE-QUARTER",
+      "camera": "TMP | Revision 1 | 07_armillary_three_quarter",
+      "camera_location": [
+        4.7,
+        -5.8,
+        5.7
+      ],
+      "camera_rotation_euler": [
+        1.366076,
+        0.0,
+        0.681017
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "7774105929d178facf51c1bd42083b464c8ea44769e81d80d5ceaa61747c7ddf"
+    },
+    {
+      "id": "08",
+      "file": "review/stage5_revision1/renders/08_armillary_front.png",
+      "label": "ARMILLARY | FRONT",
+      "camera": "TMP | Revision 1 | 08_armillary_front",
+      "camera_location": [
+        0.0,
+        -7.6,
+        4.35
+      ],
+      "camera_rotation_euler": [
+        1.551062,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 65.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "95cb6a19df44c55bdcfbee8e258012cc7dfe99248d9e68c7a6d8f74c5790bbe9"
+    },
+    {
+      "id": "09",
+      "file": "review/stage5_revision1/renders/09_armillary_rear.png",
+      "label": "ARMILLARY | REAR",
+      "camera": "TMP | Revision 1 | 09_armillary_rear",
+      "camera_location": [
+        0.0,
+        7.6,
+        4.35
+      ],
+      "camera_rotation_euler": [
+        1.551062,
+        0.0,
+        3.141593
+      ],
+      "lens_mm": 65.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "d47eb7406442203fbc15152416eb3299b43bba742e708f333f2f90fdae93a727"
+    },
+    {
+      "id": "10",
+      "file": "review/stage5_revision1/renders/10_armillary_mechanical_detail.png",
+      "label": "ARMILLARY | ELEMENT MOUNT INTEGRATION",
+      "camera": "TMP | Revision 1 | 10_armillary_mechanical_detail",
+      "camera_location": [
+        -2.65,
+        -1.55,
+        4.85
+      ],
+      "camera_rotation_euler": [
+        1.490178,
+        -0.0,
+        -0.763973
+      ],
+      "lens_mm": 100.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "873e6aff949e238cee5b77610aad79fe46bb42834b12298af5a4a3580fa536d9"
+    },
+    {
+      "id": "11",
+      "file": "review/stage5_revision1/renders/11_monument_front.png",
+      "label": "MONUMENT | FRONT",
+      "camera": "CAM | Front orthographic",
+      "camera_location": [
+        0.0,
+        -20.0,
+        2.75
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 55.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "c33c2e04bb7d8ca0d2d5d46a170bff8891293d387b7796f587b7aad02d6fd08f"
+    },
+    {
+      "id": "12",
+      "file": "review/stage5_revision1/renders/12_monument_three_quarter.png",
+      "label": "MONUMENT | THREE-QUARTER",
+      "camera": "CAM | Three-quarter",
+      "camera_location": [
+        -8.0,
+        -10.5,
+        4.8
+      ],
+      "camera_rotation_euler": [
+        1.405652,
+        -0.0,
+        -0.651077
+      ],
+      "lens_mm": 60.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "7b9509e60f5fc5ed7d3fc406ef51f10836202916a86e2843d0b4bd990ac75ddd"
+    },
+    {
+      "id": "13",
+      "file": "review/stage5_revision1/renders/13_hall_context.png",
+      "label": "MONUMENT | HALL CONTEXT",
+      "camera": "TMP | Revision 1 | 13_hall_context",
+      "camera_location": [
+        -4.8,
+        -6.4,
+        2.9
+      ],
+      "camera_rotation_euler": [
+        1.533314,
+        -0.0,
+        -0.643501
+      ],
+      "lens_mm": 30.0,
+      "resolution": [
+        1200,
+        1200
+      ],
+      "samples": 48,
+      "sha256": "3919731c331aaca3802d9cdb99f6b7c2db27c9cd0d77971bf931e0c768c34aef"
+    }
+  ]
+}

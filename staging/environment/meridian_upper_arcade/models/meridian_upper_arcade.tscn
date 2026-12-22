@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://staging/environment/meridian_upper_arcade/meridian_upper_arcade.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://staging/environment/meridian_upper_arcade/models/frame.glb" id="2_frame"]
+[ext_resource type="PackedScene" path="res://staging/environment/meridian_upper_arcade/models/glazed_insert.glb" id="3_glazed"]
+[ext_resource type="PackedScene" path="res://staging/environment/meridian_upper_arcade/models/blind_insert.glb" id="4_blind"]
+
+[node name="MeridianUpperArcade" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="Frame" parent="." instance=ExtResource("2_frame")]
+
+[node name="GlazedInsert" parent="." instance=ExtResource("3_glazed")]
+
+[node name="BlindInsert" parent="." instance=ExtResource("4_blind")]
+visible = false

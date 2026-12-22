@@ -1,0 +1,294 @@
+{
+  "asset": "Ember Blade - shape silhouette study",
+  "metadata": {
+    "name": "Ember Blade",
+    "school": "Arcane",
+    "rarity": "Uncommon"
+  },
+  "stage": "shape study, untextured, awaiting human visual approval",
+  "units": "metres",
+  "axes": {
+    "up": "+Z",
+    "front": "-Y",
+    "right": "+X",
+    "width_axis": "X",
+    "depth_axis": "Y",
+    "height_axis": "Z"
+  },
+  "inventory_placement_envelope_m": {
+    "width_x": 0.04,
+    "height_z": 0.55,
+    "depth_y": 0.08,
+    "note": "Game dimensions width x height x depth (4 x 55 x 8 cm). Placement metadata only; approved visual proportions preserved."
+  },
+  "visual_bounds_m": {
+    "min": [
+      -0.067526,
+      -0.0136,
+      -0.275
+    ],
+    "max": [
+      0.067526,
+      0.0136,
+      0.275
+    ],
+    "center": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "size_width_x": 0.135052,
+    "size_depth_y": 0.0272,
+    "size_height_z": 0.55
+  },
+  "collections": {
+    "asset": "Ember_Blade",
+    "children": [
+      "EB_Blade",
+      "EB_Hilt",
+      "EB_Emblem",
+      "EB_Ornament"
+    ],
+    "review_only": "EB_PreviewStudio"
+  },
+  "counts": {
+    "asset_mesh_objects": 16,
+    "triangles_evaluated": 25226,
+    "vertices_evaluated": 12853
+  },
+  "objects": [
+    {
+      "name": "Blade_Body",
+      "collection": "EB_Blade",
+      "parent": "EB_Root",
+      "role": "blade_steel",
+      "triangles": 4330,
+      "vertices": 2165
+    },
+    {
+      "name": "Blade_ContrastingInset",
+      "collection": "EB_Blade",
+      "parent": "EB_Root",
+      "role": "rarity_contrasting_inset",
+      "triangles": 608,
+      "vertices": 312
+    },
+    {
+      "name": "Hilt_Crossguard",
+      "collection": "EB_Hilt",
+      "parent": "EB_Root",
+      "role": "crossguard_body",
+      "triangles": 240,
+      "vertices": 122
+    },
+    {
+      "name": "Hilt_CrossguardTrim",
+      "collection": "EB_Hilt",
+      "parent": "EB_Root",
+      "role": "crossguard_trim",
+      "triangles": 1336,
+      "vertices": 708
+    },
+    {
+      "name": "Hilt_GripLeather",
+      "collection": "EB_Hilt",
+      "parent": "EB_Root",
+      "role": "grip_leather",
+      "triangles": 6480,
+      "vertices": 3244
+    },
+    {
+      "name": "Hilt_GripRings",
+      "collection": "EB_Hilt",
+      "parent": "EB_Root",
+      "role": "grip_ferrules",
+      "triangles": 1080,
+      "vertices": 546
+    },
+    {
+      "name": "Hilt_Pommel",
+      "collection": "EB_Hilt",
+      "parent": "EB_Root",
+      "role": "pommel_body",
+      "triangles": 192,
+      "vertices": 98
+    },
+    {
+      "name": "Hilt_PommelTrim",
+      "collection": "EB_Hilt",
+      "parent": "EB_Root",
+      "role": "pommel_trim",
+      "triangles": 656,
+      "vertices": 332
+    },
+    {
+      "name": "Emblem_BrokenGoldRing",
+      "collection": "EB_Emblem",
+      "parent": "EB_Root",
+      "role": "broken_gold_ring",
+      "triangles": 1072,
+      "vertices": 542
+    },
+    {
+      "name": "Emblem_FireRuby",
+      "collection": "EB_Emblem",
+      "parent": "EB_Root",
+      "role": "fire_element_ruby",
+      "triangles": 140,
+      "vertices": 72
+    },
+    {
+      "name": "Emblem_IvoryDot",
+      "collection": "EB_Emblem",
+      "parent": "EB_Root",
+      "role": "ivory_dot",
+      "triangles": 560,
+      "vertices": 282
+    },
+    {
+      "name": "Emblem_IvoryDotBezel",
+      "collection": "EB_Emblem",
+      "parent": "EB_Root",
+      "role": "ivory_dot_bezel",
+      "triangles": 288,
+      "vertices": 144
+    },
+    {
+      "name": "Ornament_RarityBorder",
+      "collection": "EB_Ornament",
+      "parent": "EB_Root",
+      "role": "rarity_fine_border",
+      "triangles": 1032,
+      "vertices": 520
+    },
+    {
+      "name": "Ornament_CelestialGeometry",
+      "collection": "EB_Ornament",
+      "parent": "EB_Root",
+      "role": "celestial_geometry",
+      "triangles": 4304,
+      "vertices": 2240
+    },
+    {
+      "name": "Ornament_GlyphSunburst",
+      "collection": "EB_Ornament",
+      "parent": "EB_Root",
+      "role": "glyph_sunburst_geometry",
+      "triangles": 960,
+      "vertices": 520
+    },
+    {
+      "name": "Ornament_CentralGlyph",
+      "collection": "EB_Ornament",
+      "parent": "EB_Root",
+      "role": "forged_central_glyph",
+      "triangles": 1948,
+      "vertices": 1006
+    }
+  ],
+  "integrity": {
+    "Blade_Body": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Blade_ContrastingInset": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Hilt_Crossguard": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Hilt_CrossguardTrim": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Hilt_GripLeather": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Hilt_GripRings": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Hilt_Pommel": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Hilt_PommelTrim": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Emblem_BrokenGoldRing": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Emblem_FireRuby": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Emblem_IvoryDot": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Emblem_IvoryDotBezel": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Ornament_RarityBorder": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Ornament_CelestialGeometry": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Ornament_GlyphSunburst": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    },
+    "Ornament_CentralGlyph": {
+      "non_manifold_edges": 0,
+      "zero_area_faces": 0,
+      "closed_solid": true
+    }
+  },
+  "checks": {
+    "metric_metres": true,
+    "z_up_front_negative_y": true,
+    "collection_layers": true,
+    "no_magic_aura_objects": true,
+    "central_glyph_forged_to_blade": true,
+    "no_printed_text_objects": true,
+    "no_texture_nodes": true,
+    "no_external_images": true,
+    "no_working_mechanics": true,
+    "origin_centred_within_0p1mm": true,
+    "height_55cm": true,
+    "inventory_envelope_metadata": true,
+    "all_meshes_closed_manifold": true,
+    "zero_area_faces_none": true
+  },
+  "render_seconds": {
+    "front": 2.12,
+    "side": 1.72,
+    "back": 2.01,
+    "three_quarter": 12.26,
+    "detail": 2.3
+  }
+}

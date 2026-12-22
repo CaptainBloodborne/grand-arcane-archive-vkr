@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "carpet_gold_trim"
+albedo_color = Color(0.72, 0.58, 0.22, 1)
+metallic = 0.5
+roughness = 0.5

@@ -1,0 +1,154 @@
+{
+  "MN5R | Arcane accent": {
+    "rgb": [
+      0.45,
+      0.12,
+      1.0
+    ],
+    "strength": 1.6
+  },
+  "MN5R | Arcane core": {
+    "rgb": [
+      0.12,
+      0.01,
+      0.7
+    ],
+    "strength": 0.8
+  },
+  "MN5R | Arcane filament": {
+    "rgb": [
+      0.1,
+      0.01,
+      0.6
+    ],
+    "strength": 0.7
+  },
+  "MN5R | Arcane node": {
+    "rgb": [
+      0.45,
+      0.1,
+      1.0
+    ],
+    "strength": 1.5
+  },
+  "MN5R | Fire ember": {
+    "rgb": [
+      1.0,
+      0.62,
+      0.045
+    ],
+    "strength": 2.0
+  },
+  "MN5R | Fire ember dark": {
+    "rgb": [
+      0.6,
+      0.02,
+      0.0
+    ],
+    "strength": 0.6
+  },
+  "MN5R | Fire flame": {
+    "rgb": [
+      0.95,
+      0.06,
+      0.0
+    ],
+    "strength": 0.9
+  },
+  "MN5R | Fire flame hot": {
+    "rgb": [
+      1.0,
+      0.45,
+      0.01
+    ],
+    "strength": 1.6
+  },
+  "MN5R | Fire molten heart": {
+    "rgb": [
+      1.0,
+      0.48,
+      0.015
+    ],
+    "strength": 2.4
+  },
+  "MN5R | Frost crystal": {
+    "rgb": [
+      0.15,
+      0.55,
+      1.0
+    ],
+    "strength": 1.5
+  },
+  "MN5R | Frost dust": {
+    "rgb": [
+      0.7,
+      0.9,
+      1.0
+    ],
+    "strength": 1.8
+  },
+  "MN5R | Frost mist": {
+    "rgb": [
+      0.2,
+      0.45,
+      0.9
+    ],
+    "strength": 0.4
+  },
+  "MN5R | Frost shard": {
+    "rgb": [
+      0.08,
+      0.3,
+      0.9
+    ],
+    "strength": 0.9
+  },
+  "MN5R | Frost star heart": {
+    "rgb": [
+      0.55,
+      0.92,
+      1.0
+    ],
+    "strength": 2.0
+  },
+  "MN5R | Nature heart": {
+    "rgb": [
+      0.25,
+      1.0,
+      0.08
+    ],
+    "strength": 1.6
+  },
+  "MN5R | Nature leaf": {
+    "rgb": [
+      0.2,
+      0.9,
+      0.04
+    ],
+    "strength": 1.3
+  },
+  "MN5R | Nature seed": {
+    "rgb": [
+      0.06,
+      0.2,
+      0.01
+    ],
+    "strength": 0.35
+  },
+  "MN5R | Nature spore": {
+    "rgb": [
+      0.7,
+      1.0,
+      0.1
+    ],
+    "strength": 1.6
+  },
+  "MN5R | Nature vine": {
+    "rgb": [
+      0.06,
+      0.4,
+      0.02
+    ],
+    "strength": 0.7
+  }
+}

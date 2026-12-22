@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bskfpd3ift38t"]
+
+[ext_resource type="Texture2D" uid="uid://owig4wkctc7a" path="res://assets/production/shared/textures/patterned_brick_wall_03_diff_2k.jpg" id="1_h2iog"]
+[ext_resource type="Texture2D" uid="uid://d1e7w37ov5ry1" path="res://assets/production/shared/textures/patterned_brick_wall_03_nor_gl_2k.jpg" id="2_f054i"]
+[ext_resource type="Texture2D" uid="uid://1ny321c5366s" path="res://assets/production/shared/textures/patterned_brick_wall_03_rough_2k.jpg" id="3_dlhuf"]
+
+[resource]
+albedo_texture = ExtResource("1_h2iog")
+roughness_texture = ExtResource("3_dlhuf")
+normal_enabled = true
+normal_texture = ExtResource("2_f054i")

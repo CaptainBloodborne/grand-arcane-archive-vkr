@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "carpet_arcane"
+albedo_color = Color(0.42, 0.11, 0.13, 1)
+roughness = 0.9
+uv1_scale = Vector3(1, 1, 1)

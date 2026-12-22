@@ -1,0 +1,232 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://staging/environment/nexus/meridian_nexus_stage4_review.gd" id="Review"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/receiving_hall_seven_stations.tscn" id="Hall"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/meridian_nexus.tscn" id="Context"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/models/meridian_nexus_stage3.tscn" id="Monument"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/floor_stone_tiles.tres" id="Tile"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/dungeon_wall_stone.tres" id="CryptStone"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/dungeon_floor_slate.tres" id="Slate"]
+
+[sub_resource type="CylinderShape3D" id="FootLower"]
+height = 0.12
+radius = 1.4
+
+[sub_resource type="CylinderShape3D" id="FootUpper"]
+height = 0.265
+radius = 1.0
+
+[sub_resource type="CylinderShape3D" id="Core"]
+height = 1.115
+radius = 0.9
+
+[sub_resource type="CylinderShape3D" id="Capital"]
+height = 0.49
+radius = 1.23
+
+[sub_resource type="SphereShape3D" id="GlobeHull"]
+radius = 0.96
+
+[node name="MeridianNexusStage4Review" type="Node3D"]
+script = ExtResource("Review")
+
+[node name="Hall" parent="." instance=ExtResource("Hall")]
+
+[node name="Table" parent="Hall" index="5"]
+visible = false
+process_mode = 4
+
+[node name="Monument" parent="." instance=ExtResource("Monument")]
+
+[node name="Context" parent="." instance=ExtResource("Context")]
+
+[node name="PedestalCollision" type="StaticBody3D" parent="."]
+
+[node name="FootLower" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 0.78, 0)
+shape = SubResource("FootLower")
+
+[node name="FootUpper" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 0.9725, 0)
+shape = SubResource("FootUpper")
+
+[node name="Core" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 1.6625, 0)
+shape = SubResource("Core")
+
+[node name="Capital" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 2.465, 0)
+shape = SubResource("Capital")
+
+[node name="GlobeHull" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 4.08, 0)
+shape = SubResource("GlobeHull")
+
+[node name="Stage4Architecture" type="Node3D" parent="."]
+
+[node name="Floor" type="Node3D" parent="Stage4Architecture"]
+
+[node name="NorthFloorWest" type="CSGBox3D" parent="Stage4Architecture/Floor"]
+position = Vector3(-7.85, -0.1, -6.1)
+use_collision = true
+size = Vector3(12.3, 0.2, 13.8)
+material = ExtResource("Tile")
+
+[node name="NorthFloorEast" type="CSGBox3D" parent="Stage4Architecture/Floor"]
+position = Vector3(7.85, -0.1, -6.1)
+use_collision = true
+size = Vector3(12.3, 0.2, 13.8)
+material = ExtResource("Tile")
+
+[node name="NorthFloorSouth" type="CSGBox3D" parent="Stage4Architecture/Floor"]
+position = Vector3(0, -0.1, -4.525)
+use_collision = true
+size = Vector3(3.4, 0.2, 10.65)
+material = ExtResource("Tile")
+
+[node name="OldStairPatch" type="CSGBox3D" parent="Stage4Architecture/Floor"]
+position = Vector3(5.888965, -0.1, 2.4)
+use_collision = true
+size = Vector3(3.402342, 0.2, 3.2)
+material = ExtResource("Tile")
+
+[node name="CryptShell" type="Node3D" parent="Stage4Architecture"]
+
+[node name="WestWallSouth" type="CSGBox3D" parent="Stage4Architecture/CryptShell"]
+position = Vector3(-1.2, -1.7, -4.425)
+use_collision = true
+size = Vector3(0.2, 3, 10.45)
+material = ExtResource("CryptStone")
+
+[node name="WestWallReturn" type="CSGBox3D" parent="Stage4Architecture/CryptShell"]
+position = Vector3(-1.35, -1.7, -9.65)
+use_collision = true
+size = Vector3(0.5, 3, 0.2)
+material = ExtResource("CryptStone")
+
+[node name="BackWallEast" type="CSGBox3D" parent="Stage4Architecture/CryptShell"]
+position = Vector3(8.2, -1.7, -11.3)
+use_collision = true
+size = Vector3(9.8, 3, 0.2)
+material = ExtResource("CryptStone")
+
+[node name="BackWallHeader" type="CSGBox3D" parent="Stage4Architecture/CryptShell"]
+position = Vector3(2.5, -0.4, -11.3)
+use_collision = true
+size = Vector3(1.6, 0.4, 0.2)
+material = ExtResource("CryptStone")
+
+[node name="OldEntrySeal" type="CSGBox3D" parent="Stage4Architecture/CryptShell"]
+position = Vector3(5.898127, -1.7, 0.9)
+use_collision = true
+size = Vector3(3.408167, 3, 0.2)
+material = ExtResource("CryptStone")
+
+[node name="StairLink" type="Node3D" parent="Stage4Architecture"]
+
+[node name="LandingFloor" type="CSGBox3D" parent="Stage4Architecture/StairLink"]
+position = Vector3(0.9, -3.1, -12.85)
+use_collision = true
+size = Vector3(5.2, 0.2, 3.3)
+material = ExtResource("Slate")
+
+[node name="LandingNorthWall" type="CSGBox3D" parent="Stage4Architecture/StairLink"]
+position = Vector3(0.9, -1.7, -14.5)
+use_collision = true
+size = Vector3(5.2, 3, 0.2)
+material = ExtResource("CryptStone")
+
+[node name="LandingWestWall" type="CSGBox3D" parent="Stage4Architecture/StairLink"]
+position = Vector3(-1.6, -1.7, -13.675)
+use_collision = true
+size = Vector3(0.2, 3, 1.65)
+material = ExtResource("CryptStone")
+
+[node name="LandingEastWall" type="CSGBox3D" parent="Stage4Architecture/StairLink"]
+position = Vector3(3.4, -1.7, -12.95)
+use_collision = true
+size = Vector3(0.2, 3, 3.1)
+material = ExtResource("CryptStone")
+
+[node name="LandingCanopy" type="CSGBox3D" parent="Stage4Architecture/StairLink"]
+position = Vector3(0.9, -0.1, -13.75)
+use_collision = true
+size = Vector3(5.2, 0.2, 1.5)
+material = ExtResource("CryptStone")
+
+[node name="StairFillLight" type="OmniLight3D" parent="Stage4Architecture/StairLink"]
+position = Vector3(0, -0.45, -11.4)
+light_color = Color(1, 0.85, 0.66, 1)
+light_energy = 1.4
+shadow_enabled = true
+omni_range = 3.8
+
+[node name="LandingLight" type="OmniLight3D" parent="Stage4Architecture/StairLink"]
+position = Vector3(1.1, -1.15, -13.05)
+light_color = Color(1, 0.78, 0.52, 1)
+light_energy = 2.2
+omni_range = 5.5
+
+[node name="ReviewHUD" type="CanvasLayer" parent="."]
+
+[node name="Placard" type="ColorRect" parent="ReviewHUD"]
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -430.0
+offset_top = -154.0
+offset_right = -24.0
+offset_bottom = -24.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+color = Color(0.02, 0.022, 0.03, 0.62)
+
+[node name="Title" type="Label" parent="ReviewHUD"]
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -414.0
+offset_top = -144.0
+offset_right = -40.0
+offset_bottom = -96.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 0.94, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+text = "MERIDIAN NEXUS · STAGE 4
+GRAND HALL INTEGRATION"
+
+[node name="Controls" type="Label" parent="ReviewHUD"]
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -414.0
+offset_top = -88.0
+offset_right = -40.0
+offset_bottom = -54.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.86, 0.92, 0.95, 1)
+theme_override_font_sizes/font_size = 13
+text = "WASD walk · Click look · H hide placard"
+
+[node name="Note" type="Label" parent="ReviewHUD"]
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -414.0
+offset_top = -50.0
+offset_right = -40.0
+offset_bottom = -34.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.7, 0.72, 0.72, 1)
+theme_override_font_sizes/font_size = 11
+text = "Review only · approved Stage 3.1 asset unchanged"
+
+[editable path="Hall"]

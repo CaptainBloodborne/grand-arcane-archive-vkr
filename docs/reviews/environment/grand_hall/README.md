@@ -1,0 +1,29 @@
+# Playable Grand Hall · owner review
+
+[Contact sheet](contact.jpg) · 1920×1080 originals: entrance [editor](editor_entrance.png) / [runtime](runtime_entrance.png), gallery [editor](editor_gallery.png) / [runtime](runtime_gallery.png), [plan](runtime_floor.png), [north](runtime_north.png), [Apothecary](runtime_apothecary.png), [interaction HUD](interaction.png), [Meridian case](runtime_bookshelf.png). Matched views use the opened editor world and running scene in separate viewports without UI. Runtime adds stock and rule labels. Gallery obscures crypt in plan. Interaction shows one snapped item and one held.
+
+## Source and scope
+
+`feature/playable-grand-hall` from `main` 2052572. All requested paths present. Owner authorized frozen Stage 6.1 Final and cabinet/bookcase integration; owner approved merge with named potion rules. Cabinets 1–3 use `data/rules/rule_potion_{fire,nature,frost}.tres` (Dragonfire Elixir, Verdant Tonic, Winter Draught). Category and element govern scoring, not physical fit. `res://scenes/main.tscn` (`Main`, `uid://b8ou7xlx8da2t`) is the shared playable scene. `res://scenes/title.tscn` (`uid://d30yuj3pmxsjj`) starts project; Play and Play Again load main, reload restarts main, win opens `res://scenes/end.tscn` (`uid://dkv8ydo7b46hw`), Title returns to startup. Scripts, HUD, groups, rules, item art, player and spawn `(0,1.05,12)` unchanged. No sandbox or review controller.
+
+- Flattened identity Hall from `scenes/previews/meridian_nexus_stage6_1_final_review.tscn`; retained static `scenes/architecture/meridian_nexus_stage6_1_final.tscn`, compass, foundation and upper colliders, north crypt, patched floor and editable `staircase_wooden.tscn` overrides. Compared 314 nodes across seven static branches by path/class, transforms, visibility, mesh bounds and CSG size/collision. One intentional shape change: north ramp crest extends 6 cm into opening to avoid reproducible uphill capsule snag at Z −10.22. Visible stairs unchanged. One environment, nine active lights checked by position, energy, color, range and shadows, including three formerly inherited altar lights. Only middle vault glow enabled.
+- Production 11 definitions × 3 copies: 9 weapons, 9 potions, 9 tomes, 3 armor, 3 artifacts. 33 slots / 15 containers unchanged. Spawner moved from monument centre to foyer Z 8. Counter, deliveries and armory fit new footprint; weapons and two armor stands under gallery, third armor and three vaults inside crypt. Three `scenes/apothecary_190.tscn` instances face −X at X 13.7 instead of 16.7 (wall X 14, back clearance 0.10), Y 0, Z −6/0/6. No display-item overrides. `scenes/meridian_tome.tscn` cases face +Z at X −10/−6/−2, Y 3.125, Z −12.8. Six closed inserts per case, three active decks. No fixture or stock changes.
+- Integration dependencies included `scenes/architecture/{archive_banner,archive_shelf_insert,wall_bay,wall_pilaster}.tscn` and the Meridian bay, pilaster and bookshelf GLBs with their import sidecars. Current locations are listed in the [asset path map](../../../path-map.tsv). Older gameplay reviews predate this layout.
+
+## Checks · Godot 4.7.2
+
+Commands from root. `godot --headless --path . --import` exit 0. Normal launch `godot --path . --resolution 1920x1080 --quit-after 20` and direct launch with `--quit-after 100 res://scenes/main.tscn` exit 0. For table use `godot --headless --path . --fixed-fps 60` plus argument shown. All final exits 0. Diagnostics below are not clean shutdown claims.
+
+| Argument | Before | Final |
+|---|---|---|
+| `res://tests/smoke.tscn` | 55 SMOKE PASS | 55 SMOKE PASS |
+| `--script tests/check_potion_sorting.gd` | PASS | PASS |
+| `--script tests/check_apothecary.gd` | 480 PASS | 480 PASS |
+| `--script tools/check_meridian_nexus_stage6_1.gd -- --compact` | 67 PASS | 67 PASS |
+| `--script tools/check_expanded_layout.gd` | missing Main/SortingTable, invalid AABB/null, timeout 40 s (124); old test on new hall also timed out at removed FloorMainSlab | 3798/3798 after updating footprint, opening, wall, furniture, capsule and walk checks |
+| `--script tools/check_stair_routes.gd` | 3 failed on isolated old main from HEAD, measured retrospectively | 6/6 with current stair coordinates |
+| `--script tests/check_grand_hall.gd` | new | 327/327: all 11 definitions checked against each named cabinet twice, direct main, walk both sides, former opening, east aisle, gallery and crypt round trips, Title/Play, reload, two wins, retry, return, paths, counts, 45 passive markers, actual nine potion mesh bases, shelf targeting and reversible placement on all nine potion and nine tome rows |
+
+Fixed-step smoke shutdown: baseline 152 ObjectDB leaks / 2 resources in use, named-rule run 144/2; separate `godot --headless --path . res://tests/smoke.tscn` exit 0 SMOKE PASS, 68/2. Counts vary. Cabinet 74/2 before, 66/2 after; compact 6/2 both; stairs 66/2 both; layout 16/2 (intermittent Jolt job saturation warning also seen at baseline); combined 68/2. No assertion failures or script errors in final runs. Static project checker 890 files, zero errors, four stale paths in `_unused`. `git diff --check` clean.
+
+Windowed runs warned about RADV conformance. Editor capture exit 0 with two null current_window errors and shutdown leaks (2176 ObjectDB, five resources, canvas/texture/renderer/font RIDs); both editor images saved and inspected. Runtime capture exit 0. Route checks used button signals and reload event, not physical clicks; item checks staged real stock at interaction stances and used production player ray, not a continuous manual solve. Remaining containers filled directly after fit and rule checks. Fresh staged-tree export: first import reported unrecognized title UID before indexing; reimport clean and canonical test 327/327, exit 0. Please play manually for navigation, pile pickup, rapid actions, pause/restart and sign readability. Lighting and label polish deferred.

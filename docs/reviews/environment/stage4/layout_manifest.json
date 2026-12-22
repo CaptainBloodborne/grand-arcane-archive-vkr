@@ -1,0 +1,976 @@
+{
+  "captures": {
+    "clean_presentation": "gameplay HUD, review placard, scattered stock and station labels hidden; no temporary display pedestals or review pillars exist; the stair SEALED RELIQUARY sign remains",
+    "items": [
+      {
+        "camera": [
+          0.0,
+          1.700195,
+          10.0
+        ],
+        "file": "01_entrance.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.0,
+          2.7,
+          0.0
+        ],
+        "view": "main entrance toward the monument"
+      },
+      {
+        "camera": [
+          0.0,
+          1.700195,
+          5.0
+        ],
+        "file": "02_front_5m.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.0,
+          2.7,
+          0.0
+        ],
+        "view": "front-facing monument at 5 m"
+      },
+      {
+        "camera": [
+          -7.0,
+          1.700195,
+          0.0
+        ],
+        "file": "03_west_lateral.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.0,
+          2.5,
+          0.0
+        ],
+        "view": "west lateral viewpoint"
+      },
+      {
+        "camera": [
+          7.0,
+          1.700195,
+          0.0
+        ],
+        "file": "04_east_lateral.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.0,
+          2.5,
+          0.0
+        ],
+        "view": "east lateral viewpoint"
+      },
+      {
+        "camera": [
+          0.0,
+          4.825,
+          -8.9
+        ],
+        "file": "05_gallery.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.0,
+          3.2,
+          0.0
+        ],
+        "view": "gallery-level viewpoint"
+      },
+      {
+        "camera": [
+          0.0,
+          1.700195,
+          -7.0
+        ],
+        "file": "06_stair_approach.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.0,
+          1.5,
+          -10.0
+        ],
+        "view": "relocated stair approach from the hall"
+      },
+      {
+        "camera": [
+          2.8,
+          1.700195,
+          -8.6
+        ],
+        "file": "07_stair_oblique.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.0,
+          1.2,
+          -10.3
+        ],
+        "view": "relocated stair oblique approach from the east side of the hall"
+      },
+      {
+        "camera": [
+          2.55,
+          -1.3,
+          -13.9
+        ],
+        "file": "08_landing.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          0.5,
+          -2.55,
+          -11.7
+        ],
+        "view": "landing at the stair bottom, looking back along the flight"
+      },
+      {
+        "camera": [
+          2.5,
+          -1.3,
+          -9.6
+        ],
+        "file": "09_crypt_doorway.png",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "target": [
+          2.3,
+          -2.55,
+          -13.2
+        ],
+        "view": "crypt side of the new doorway toward the landing"
+      },
+      {
+        "camera": [
+          0.0,
+          16.0,
+          -0.7
+        ],
+        "file": "10_plan_hall.png",
+        "ortho_size": 29.4,
+        "resolution": [
+          1200,
+          1200
+        ],
+        "view": "hall floor plan; roof, gallery deck/rails, gallery stations and plan cutaway hidden"
+      },
+      {
+        "camera": [
+          5.7,
+          10.0,
+          -6.85
+        ],
+        "file": "11_plan_basement.png",
+        "ortho_size": 15.4,
+        "resolution": [
+          1200,
+          1200
+        ],
+        "view": "basement plan; hall above, plan cutaway and station lights hidden; Vault shell retained for scale"
+      },
+      {
+        "camera": [
+          0.8,
+          8.0,
+          -12.2
+        ],
+        "file": "12_plan_stair_detail.png",
+        "ortho_size": 7.4,
+        "resolution": [
+          1200,
+          1200
+        ],
+        "view": "stair/landing detail plan; plan cutaway hidden"
+      }
+    ],
+    "log": "res://review/stage4/logs/capture_stage4.log",
+    "render_sha256": {
+      "01_entrance.png": "0f0b19a3312252a0acaf5e125292182c41b6ac94236aa5946e9eb43c7e59e5be",
+      "02_front_5m.png": "d7ba36f8c82b9263bfdb16e09180b043a0a9e9baedbe88ee6a5c3b69f2c70c96",
+      "03_west_lateral.png": "fbb7c8038d1bdbc0d7263c8770fe28f6ddb2ac5deeb689d9c4be2adbf61f198c",
+      "04_east_lateral.png": "a357ca3290f4b004c564827b3c58e807d5924208b9f7d1411084b6248a288ca9",
+      "05_gallery.png": "ab2b32af00d36815c63ef737355ecef13e94b54359a3da8d31c23fdbf68a67d7",
+      "06_stair_approach.png": "037e7e18ea269570240303e7f59e07422b2835abb852816221dc1980a9119ba0",
+      "07_stair_oblique.png": "ce8bf5bbd656eecd8096a9fc1dc3725f2d698bb79121942429ffd2d4919d94d1",
+      "08_landing.png": "92e8445d168d218fd9ce7bf8609e73f8222ec45990cde3dd19e5d0bfc1c4fbed",
+      "09_crypt_doorway.png": "9f23b595208e8961a9670b7e85657fcc35f68308d70f25ae846d71a7a9abadf9",
+      "10_plan_hall.png": "719a432f3fb1c716027bf9f9e40fdc546e81ac732de33cdc41171822913e0d65",
+      "11_plan_basement.png": "db09a343451a3afb58e64b3a933b7372cc53118d27438f64a353856efb4f966d",
+      "12_plan_stair_detail.png": "71a98e7d508086b1f28dcd55c48a4248c257deded245d1c05878bad540ab2249"
+    },
+    "tool": "res://tools/capture_meridian_nexus_stage4.gd"
+  },
+  "circulation": {
+    "checker": "res://tools/check_meridian_nexus_stage4.gd",
+    "checker_log": "res://review/stage4/logs/check_stage4.log",
+    "checker_result": "102 checks, 0 failed",
+    "close_lateral_passes_x": [
+      -2.6,
+      2.6
+    ],
+    "monument_loop_quadrants": {
+      "east": true,
+      "north": true,
+      "south": true,
+      "west": true
+    },
+    "monument_loop_radius_m": 2.8,
+    "routes": [
+      "hall approach to the stair",
+      "stair descent to the landing",
+      "east turn on the landing",
+      "through the new doorway into the crypt",
+      "return to the landing and ascent to the hall",
+      "WoodStair ascent to the gallery and descent to the hall"
+    ]
+  },
+  "coordinate_system": "Godot world metres, Y up, north = -Z; X = 0 is the hall / monument centreline.",
+  "crypt_shell": {
+    "back_wall_east": {
+      "max": [
+        13.1,
+        -0.2,
+        -11.2
+      ],
+      "min": [
+        3.3,
+        -3.2,
+        -11.400001
+      ],
+      "size": [
+        9.800001,
+        3.0,
+        0.200001
+      ]
+    },
+    "back_wall_header": {
+      "max": [
+        3.3,
+        -0.2,
+        -11.2
+      ],
+      "min": [
+        1.7,
+        -0.6,
+        -11.400001
+      ],
+      "size": [
+        1.6,
+        0.4,
+        0.200001
+      ]
+    },
+    "doorway": {
+      "clear_height_m": 2.4,
+      "clear_y": [
+        -3.0,
+        -0.6
+      ],
+      "x": [
+        1.7,
+        3.3
+      ],
+      "z": [
+        -11.4,
+        -11.2
+      ]
+    },
+    "method": "Original crypt WestWall and BackWall hidden with collision disabled; replacement walls jog around the stair bay and open a 1.6 m doorway to the landing.",
+    "old_entry_seal": {
+      "max": [
+        7.602211,
+        -0.2,
+        1.0
+      ],
+      "min": [
+        4.194044,
+        -3.2,
+        0.8
+      ],
+      "size": [
+        3.408167,
+        3.0,
+        0.2
+      ]
+    },
+    "west_wall_return": {
+      "max": [
+        -1.1,
+        -0.2,
+        -9.549999
+      ],
+      "min": [
+        -1.6,
+        -3.2,
+        -9.75
+      ],
+      "size": [
+        0.5,
+        3.0,
+        0.200001
+      ]
+    },
+    "west_wall_south": {
+      "max": [
+        -1.1,
+        -0.2,
+        0.799999
+      ],
+      "min": [
+        -1.3,
+        -3.2,
+        -9.65
+      ],
+      "size": [
+        0.2,
+        3.0,
+        10.449999
+      ]
+    }
+  },
+  "floor": {
+    "method": "Original NorthFloor hidden with collision disabled; the north slab is rebuilt from three deterministic CSGBox3D slabs plus an old-slot patch.",
+    "opening": {
+      "nominal_size": [
+        3.4,
+        3.15
+      ],
+      "x": [
+        -1.7,
+        1.7
+      ],
+      "z": [
+        -13.0,
+        -9.85
+      ]
+    },
+    "opening_ray_hits": [
+      {
+        "hit": "StoneStair",
+        "x": 0.0,
+        "y": -0.35,
+        "z": -10.2
+      },
+      {
+        "hit": "StoneStair",
+        "x": 0.0,
+        "y": -1.55,
+        "z": -11.4
+      },
+      {
+        "hit": "StoneStair",
+        "x": 0.0,
+        "y": -2.75,
+        "z": -12.6
+      },
+      {
+        "hit": "StoneStair",
+        "x": -1.2,
+        "y": -1.15,
+        "z": -11.0
+      },
+      {
+        "hit": "StoneStair",
+        "x": 1.2,
+        "y": -2.15,
+        "z": -12.0
+      }
+    ],
+    "original_north_floor": {
+      "collision": false,
+      "visible": false
+    },
+    "slabs": {
+      "NorthFloorEast": {
+        "max": [
+          14.0,
+          0.0,
+          0.8
+        ],
+        "min": [
+          1.7,
+          -0.2,
+          -13.0
+        ],
+        "size": [
+          12.3,
+          0.2,
+          13.8
+        ]
+      },
+      "NorthFloorSouth": {
+        "max": [
+          1.7,
+          0.0,
+          0.799999
+        ],
+        "min": [
+          -1.7,
+          -0.2,
+          -9.85
+        ],
+        "size": [
+          3.4,
+          0.2,
+          10.65
+        ]
+      },
+      "NorthFloorWest": {
+        "max": [
+          -1.7,
+          0.0,
+          0.8
+        ],
+        "min": [
+          -14.0,
+          -0.2,
+          -13.0
+        ],
+        "size": [
+          12.3,
+          0.2,
+          13.8
+        ]
+      },
+      "OldStairPatch": {
+        "max": [
+          7.590136,
+          0.0,
+          4.0
+        ],
+        "min": [
+          4.187794,
+          -0.2,
+          0.8
+        ],
+        "size": [
+          3.402342,
+          0.2,
+          3.2
+        ]
+      }
+    }
+  },
+  "generated": "2026-12-13",
+  "hall": {
+    "architectural_source": "res://scenes/level_sandbox.tscn",
+    "ceiling_soffit_y": 9.5,
+    "floor_top_y": 0.0,
+    "gallery_deck_top_y": 3.125,
+    "gallery_deck_underside_y": 2.875,
+    "gallery_deck_z": [
+      -13.0,
+      -7.5
+    ],
+    "interior_size": [
+      28.0,
+      9.5,
+      26.0
+    ],
+    "north_wall_inner_face_z": -13.0
+  },
+  "hashes": {
+    "capture_tool": "eac153cb7635e04bb97a6f38e2001c748cee938ff0f133138440bef5706f9d84",
+    "checker": "131d2d8321f7305f6cdb89cceca4a77a06f22ce2a3d6b3653498da5a1ffa80c2",
+    "glb": "d71f819891f8cd5f89be68742ee30a083a8ac0f18a1b05f1477de10617e1f7a0",
+    "host_script": "0d9a6dee0d4924a5b0a9e8d749f66c538ff386993f780ff5644421ce167ef4b9",
+    "layout_exporter": "36965fa3de3c30d2695c57fd078a02fb61c89b9e04b287527c67dfb81587b9be",
+    "review_scene": "e8ddda29ee0a553ed6af05ddb2cb8709c4a367d36449010c2e12ca1e74cf1044",
+    "stage3_manifest": "0fafb636025c23198243e7da89e78a93cc670d5e2b5c088d410b5f46340c5d1a"
+  },
+  "host_script": "res://scripts/meridian_nexus_stage4_review.gd",
+  "landing": {
+    "canopy": {
+      "max": [
+        3.5,
+        0.0,
+        -13.0
+      ],
+      "min": [
+        -1.7,
+        -0.2,
+        -14.5
+      ],
+      "size": [
+        5.2,
+        0.2,
+        1.5
+      ]
+    },
+    "east_wall": {
+      "max": [
+        3.5,
+        -0.2,
+        -11.4
+      ],
+      "min": [
+        3.3,
+        -3.2,
+        -14.5
+      ],
+      "size": [
+        0.2,
+        3.0,
+        3.1
+      ]
+    },
+    "floor": {
+      "max": [
+        3.5,
+        -3.0,
+        -11.200001
+      ],
+      "min": [
+        -1.7,
+        -3.2,
+        -14.5
+      ],
+      "size": [
+        5.2,
+        0.2,
+        3.299999
+      ]
+    },
+    "floor_top_y": -3.0,
+    "lights": {
+      "LandingLight": {
+        "color": [
+          1.0,
+          0.78,
+          0.52
+        ],
+        "energy": 2.2,
+        "position": [
+          1.1,
+          -1.15,
+          -13.05
+        ],
+        "range": 5.5
+      },
+      "StairFillLight": {
+        "color": [
+          1.0,
+          0.85,
+          0.66
+        ],
+        "energy": 1.4,
+        "position": [
+          0.0,
+          -0.45,
+          -11.4
+        ],
+        "range": 3.8
+      },
+      "scope": "local review lights only; global HallLight and WorldEnvironment untouched"
+    },
+    "north_wall": {
+      "max": [
+        3.5,
+        -0.2,
+        -14.4
+      ],
+      "min": [
+        -1.7,
+        -3.2,
+        -14.6
+      ],
+      "size": [
+        5.2,
+        3.0,
+        0.200001
+      ]
+    },
+    "plan_cutaway_note": "The landing canopy and the crypt doorway header are hidden in plan captures only; both exist in the scene and in perspective captures. Gallery stations are hidden in the hall plan; only the Vault shell remains in the basement plan, with its emissive ring and light hidden.",
+    "west_wall": {
+      "max": [
+        -1.5,
+        -0.2,
+        -12.85
+      ],
+      "min": [
+        -1.7,
+        -3.2,
+        -14.5
+      ],
+      "size": [
+        0.2,
+        3.0,
+        1.65
+      ]
+    }
+  },
+  "limitations": [
+    "Human visual acceptance of Stage 4 is pending.",
+    "Production promotion is not authorized; the production Hall/Crypt/StoneStair remains unchanged.",
+    "The hall and stations are existing blockout architecture; this package does not redesign either.",
+    "The landing extends 1.5 m north of the hall footprint below ground level; its exterior treatment is unresolved.",
+    "Plan captures use a documented roof cutaway (landing canopy and doorway header hidden) to show the basement circulation.",
+    "StairFillLight and LandingLight are local review lights; final lighting design is pending.",
+    "The StoneStair is a steep 45-degree blockout flight; from the hall floor its treads are foreshortened and read as a stone face, while the flight is legible from the landing and in plan. Reducing the pitch or rebuilding the steps would be a separate geometry change."
+  ],
+  "monument": {
+    "asset": "res://assets/models/architecture/meridian_nexus/meridian_nexus_stage3.glb",
+    "collision": "single simplified PedestalCollision body; the GLB contains no physics bodies",
+    "materials": 7,
+    "medallion": {
+      "max": [
+        3.5,
+        0.012,
+        3.5
+      ],
+      "min": [
+        -3.5,
+        0.002,
+        -3.5
+      ],
+      "size": [
+        7.0,
+        0.01,
+        7.0
+      ]
+    },
+    "meshes": 41,
+    "placement": {
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "sorting_shelves": 0,
+    "surfaces": 43,
+    "triangles": 90816,
+    "visual_bounds": {
+      "max": [
+        1.750015,
+        5.04,
+        1.750015
+      ],
+      "min": [
+        -1.750015,
+        0.0,
+        -1.750015
+      ],
+      "size": [
+        3.500031,
+        5.04,
+        3.500031
+      ]
+    }
+  },
+  "preserved": {
+    "desk_removed": true,
+    "stations": [
+      {
+        "mesh_bounds": {
+          "max": [
+            -10.9,
+            1.28,
+            4.6
+          ],
+          "min": [
+            -12.1,
+            0.0,
+            3.4
+          ],
+          "size": [
+            1.200001,
+            1.28,
+            1.2
+          ]
+        },
+        "name": "FlameAltar",
+        "position": [
+          -11.5,
+          0.0,
+          4.0
+        ]
+      },
+      {
+        "mesh_bounds": {
+          "max": [
+            -11.2,
+            1.46,
+            -4.45
+          ],
+          "min": [
+            -11.8,
+            0.0,
+            -5.55
+          ],
+          "size": [
+            0.6,
+            1.46,
+            1.1
+          ]
+        },
+        "name": "ArmorStand",
+        "position": [
+          -11.5,
+          0.0,
+          -5.0
+        ]
+      },
+      {
+        "mesh_bounds": {
+          "max": [
+            -12.70585,
+            1.46,
+            -12.322713
+          ],
+          "min": [
+            -13.807233,
+            0.0,
+            -12.925254
+          ],
+          "size": [
+            1.101383,
+            1.46,
+            0.602541
+          ]
+        },
+        "name": "ArmorStand2",
+        "position": [
+          -13.256541,
+          0.0,
+          -12.623983
+        ]
+      },
+      {
+        "mesh_bounds": {
+          "max": [
+            12.1,
+            1.28,
+            7.1
+          ],
+          "min": [
+            10.9,
+            0.0,
+            5.9
+          ],
+          "size": [
+            1.200001,
+            1.28,
+            1.2
+          ]
+        },
+        "name": "PotionExhibit",
+        "position": [
+          11.5,
+          0.0,
+          6.5
+        ]
+      },
+      {
+        "mesh_bounds": {
+          "max": [
+            -8.36,
+            4.547,
+            -11.099999
+          ],
+          "min": [
+            -9.639999,
+            3.125,
+            -11.5
+          ],
+          "size": [
+            1.28,
+            1.422,
+            0.400001
+          ]
+        },
+        "name": "TomeShelf",
+        "position": [
+          -9.0,
+          3.125,
+          -11.5
+        ]
+      },
+      {
+        "mesh_bounds": {
+          "max": [
+            2.6,
+            4.225,
+            -10.9
+          ],
+          "min": [
+            1.4,
+            3.125,
+            -12.1
+          ],
+          "size": [
+            1.2,
+            1.1,
+            1.200001
+          ]
+        },
+        "name": "StaffExhibit",
+        "position": [
+          2.0,
+          3.125,
+          -11.5
+        ]
+      },
+      {
+        "mesh_bounds": {
+          "max": [
+            6.55,
+            -1.445,
+            -8.35
+          ],
+          "min": [
+            5.25,
+            -3.0,
+            -9.65
+          ],
+          "size": [
+            1.3,
+            1.555,
+            1.299999
+          ]
+        },
+        "name": "Vault",
+        "position": [
+          5.9,
+          -3.0,
+          -9.0
+        ]
+      }
+    ],
+    "wood_stair": {
+      "collision": true,
+      "root": [
+        9.0,
+        0.0,
+        -3.5
+      ],
+      "route": "hall -> gallery -> hall verified by the Stage 4 checker",
+      "visible_bounds": {
+        "max": [
+          10.594999,
+          4.060466,
+          -3.426117
+        ],
+        "min": [
+          7.405,
+          -0.214568,
+          -7.573883
+        ],
+        "size": [
+          3.189999,
+          4.275033,
+          4.147766
+        ]
+      }
+    }
+  },
+  "scene": "res://scenes/previews/meridian_nexus_stage4_review.tscn",
+  "schema": "grand-arcane-archive/meridian-nexus-stage4-layout/1",
+  "stage": 4,
+  "stage3_baseline": "res://review/stage3/export_manifest.json",
+  "stair": {
+    "arch_posts_y": 1.2,
+    "gallery_clearance_m": 0.25,
+    "lintel_top_y": 2.625,
+    "lintel_y": 2.4,
+    "portal_to_monument_m": 7.64,
+    "ramp_collision_width_m": 3.0,
+    "removed_north_guard": [
+      "ParapetNorth",
+      "ParapetNorth/CapNorth",
+      "NorthRimGuard"
+    ],
+    "root": [
+      0.0,
+      0.0,
+      -9.65
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "run_m": 3.05,
+    "shaft_length_m": 3.2,
+    "shaft_wall_x": [
+      -1.6,
+      1.6
+    ],
+    "sign": {
+      "text": "SEALED RELIQUARY",
+      "visual_top_y": 2.798
+    },
+    "source_scene": "res://scenes/staircase_stone.tscn",
+    "steps_bounds": {
+      "max": [
+        1.5,
+        -0.01,
+        -9.775
+      ],
+      "min": [
+        -1.5,
+        -2.99,
+        -12.825
+      ],
+      "size": [
+        3.0,
+        2.98,
+        3.05
+      ]
+    },
+    "to_vault_gap_m": 2.338,
+    "visible_bounds": {
+      "max": [
+        1.85,
+        2.625,
+        -9.389999
+      ],
+      "min": [
+        -1.85,
+        -3.0,
+        -12.961997
+      ],
+      "size": [
+        3.7,
+        5.625,
+        3.571998
+      ]
+    },
+    "visible_width_m": 3.0
+  },
+  "status": "IMPLEMENTED and technically VERIFIED in an isolated review scene; human visual acceptance PENDING; production promotion NOT AUTHORIZED."
+}

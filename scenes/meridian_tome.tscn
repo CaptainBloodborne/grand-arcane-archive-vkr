@@ -1,0 +1,127 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/shelf.gd" id="1_shelf"]
+[ext_resource type="PackedScene" path="res://scenes/slot.tscn" id="2_slot"]
+[ext_resource type="PackedScene" path="res://assets/production/containers/meridian_bookshelf/meridian_bookshelf.glb" id="3_case"]
+[ext_resource type="Resource" path="res://data/rules/rule_tome.tres" id="4_rule"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_case"]
+size = Vector3(2.38, 2.8, 0.44)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_enamel"]
+albedo_color = Color(0.09, 0.23, 0.25, 1)
+roughness = 0.45
+
+[sub_resource type="BoxMesh" id="BoxMesh_panel"]
+material = SubResource("StandardMaterial3D_enamel")
+size = Vector3(0.7, 0.46, 0.27)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_brass"]
+albedo_color = Color(0.75, 0.56, 0.29, 1)
+metallic = 0.65
+roughness = 0.38
+
+[sub_resource type="BoxMesh" id="BoxMesh_lozenge"]
+material = SubResource("StandardMaterial3D_brass")
+size = Vector3(0.09, 0.09, 0.008)
+
+[node name="MeridianTome" type="Node3D"]
+script = ExtResource("1_shelf")
+rule = ExtResource("4_rule")
+slot_size = 1
+
+[node name="Case" parent="." instance=ExtResource("3_case")]
+
+[node name="Compass jewel" parent="Case" index="23"]
+visible = false
+
+[node name="Eight-point arcane compass" parent="Case" index="27"]
+visible = false
+
+[node name="Swappable legend" parent="Case" index="87"]
+visible = false
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0.668, 2.215, 0.415)
+pixel_size = 0.0015
+modulate = Color(1, 0.95, 0.82, 1)
+font_size = 64
+outline_size = 3
+uppercase = true
+
+[node name="Inserts" type="Node3D" parent="."]
+
+[node name="LeftLower" type="MeshInstance3D" parent="Inserts"]
+position = Vector3(-0.75, 0.67, 0.275)
+mesh = SubResource("BoxMesh_panel")
+
+[node name="Lozenge" type="MeshInstance3D" parent="Inserts/LeftLower"]
+position = Vector3(0, 0, 0.139)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_lozenge")
+
+[node name="RightLower" type="MeshInstance3D" parent="Inserts"]
+position = Vector3(0.75, 0.67, 0.275)
+mesh = SubResource("BoxMesh_panel")
+
+[node name="Lozenge" type="MeshInstance3D" parent="Inserts/RightLower"]
+position = Vector3(0, 0, 0.139)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_lozenge")
+
+[node name="LeftMiddle" type="MeshInstance3D" parent="Inserts"]
+position = Vector3(-0.75, 1.17, 0.275)
+mesh = SubResource("BoxMesh_panel")
+
+[node name="Lozenge" type="MeshInstance3D" parent="Inserts/LeftMiddle"]
+position = Vector3(0, 0, 0.139)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_lozenge")
+
+[node name="RightMiddle" type="MeshInstance3D" parent="Inserts"]
+position = Vector3(0.75, 1.17, 0.275)
+mesh = SubResource("BoxMesh_panel")
+
+[node name="Lozenge" type="MeshInstance3D" parent="Inserts/RightMiddle"]
+position = Vector3(0, 0, 0.139)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_lozenge")
+
+[node name="LeftUpper" type="MeshInstance3D" parent="Inserts"]
+position = Vector3(-0.75, 1.68, 0.275)
+scale = Vector3(1, 1.0434783, 1)
+mesh = SubResource("BoxMesh_panel")
+
+[node name="Lozenge" type="MeshInstance3D" parent="Inserts/LeftUpper"]
+position = Vector3(0, 0, 0.139)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_lozenge")
+
+[node name="RightUpper" type="MeshInstance3D" parent="Inserts"]
+position = Vector3(0.75, 1.68, 0.275)
+scale = Vector3(1, 1.0434783, 1)
+mesh = SubResource("BoxMesh_panel")
+
+[node name="Lozenge" type="MeshInstance3D" parent="Inserts/RightUpper"]
+position = Vector3(0, 0, 0.139)
+rotation = Vector3(0, 0, 0.785398)
+mesh = SubResource("BoxMesh_lozenge")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+position = Vector3(0, 1.4, 0.22)
+shape = SubResource("BoxShape3D_case")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot1" parent="Slots" instance=ExtResource("2_slot")]
+position = Vector3(0, 0.44, 0.32)
+
+[node name="Slot2" parent="Slots" instance=ExtResource("2_slot")]
+position = Vector3(0, 0.94, 0.32)
+
+[node name="Slot3" parent="Slots" instance=ExtResource("2_slot")]
+position = Vector3(0, 1.44, 0.32)
+
+[editable path="Case"]

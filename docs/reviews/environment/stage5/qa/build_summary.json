@@ -1,0 +1,812 @@
+{
+ "stage": 5,
+ "blender": "5.3.1",
+ "source_path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+ "source_sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343",
+ "output_path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+ "collection": "03 | Armillary mechanism (Stage 5)",
+ "new_mesh_count": 41,
+ "new_meshes": [
+  {
+   "name": "MN5 | Element | Arcane claw setting",
+   "parent": "MN5 | Element | Arcane | Fixed pivot",
+   "verts": 1132,
+   "tris": 2172,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "2f85da1dbe78fa31e47565ccadc51002da67f5927cd07b66267101043ddb1be0"
+  },
+  {
+   "name": "MN5 | Element | Arcane mineral body",
+   "parent": "MN5 | Element | Arcane | Fixed pivot",
+   "verts": 162,
+   "tris": 320,
+   "materials": [
+    "MN5 | Arcane fluorite"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Arcane mount arm",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 80,
+   "tris": 148,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "8a9a268466ee7de840e5fa35898bda0606aa0081ba98b988221960f5f9ebc52f"
+  },
+  {
+   "name": "MN5 | Element | Arcane mount shoe",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 176,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "656991061e783f6f78a31649a6fbb52eb52530950ebd9f375433519e50396c3a"
+  },
+  {
+   "name": "MN5 | Element | Fire claw setting",
+   "parent": "MN5 | Element | Fire | Fixed pivot",
+   "verts": 1132,
+   "tris": 2172,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "2f85da1dbe78fa31e47565ccadc51002da67f5927cd07b66267101043ddb1be0"
+  },
+  {
+   "name": "MN5 | Element | Fire mineral body",
+   "parent": "MN5 | Element | Fire | Fixed pivot",
+   "verts": 162,
+   "tris": 320,
+   "materials": [
+    "MN5 | Fire carnelian"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Fire mount arm",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 80,
+   "tris": 148,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "4f991bff4f9651f44a6d29a5d8fe65b2c3d0b55bfba209da1fa67d57fb1effbc"
+  },
+  {
+   "name": "MN5 | Element | Fire mount shoe",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 176,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "9d42649f7f6ae5aa2c27985c614808afdc3c9d57c02902549d9298b3ea1f3997"
+  },
+  {
+   "name": "MN5 | Element | Frost claw setting",
+   "parent": "MN5 | Element | Frost | Fixed pivot",
+   "verts": 1132,
+   "tris": 2172,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "3fcba42bb400826e7bf19ce956b5730a5963338e58237fd3ccbf1bf29175333c"
+  },
+  {
+   "name": "MN5 | Element | Frost mineral body",
+   "parent": "MN5 | Element | Frost | Fixed pivot",
+   "verts": 162,
+   "tris": 320,
+   "materials": [
+    "MN5 | Frost quartz"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Frost mount arm",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 80,
+   "tris": 148,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "2f630b0c2b25d25ea75b35020897b8eddf32cf78554b0eaa0cdd326e49fa7aa8"
+  },
+  {
+   "name": "MN5 | Element | Frost mount shoe",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 176,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "66a3d8deb679e8c8d2993ac32b014b3c6ab31adc561cf50bad67359e60df178c"
+  },
+  {
+   "name": "MN5 | Element | Nature claw setting",
+   "parent": "MN5 | Element | Nature | Fixed pivot",
+   "verts": 1132,
+   "tris": 2172,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "3fcba42bb400826e7bf19ce956b5730a5963338e58237fd3ccbf1bf29175333c"
+  },
+  {
+   "name": "MN5 | Element | Nature mineral body",
+   "parent": "MN5 | Element | Nature | Fixed pivot",
+   "verts": 162,
+   "tris": 320,
+   "materials": [
+    "MN5 | Nature jade"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Nature mount arm",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 80,
+   "tris": 148,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "2d966648e3f1b1f7c7fce276710f6b523b9fa80624efcb9cc1ceaca88631d4b6"
+  },
+  {
+   "name": "MN5 | Element | Nature mount shoe",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 176,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "f64d7e37be12fe98aa19c24953fbe579a03de389e1bb4c41bc250338a12b077b"
+  },
+  {
+   "name": "MN5 | Guide | Ecliptic roller brackets",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 404,
+   "tris": 768,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "de76bac0d1cbdff3dd5ef492e8ea64c5df72dd9ff1057e16dd5662ce0ba7fba3"
+  },
+  {
+   "name": "MN5 | Guide | Ecliptic roller wheel A",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 192,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Guide | Ecliptic roller wheel B",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 192,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Guide | Oblique roller brackets",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 408,
+   "tris": 776,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "93daa9d4df4cd5c6fccad2cbe9e306c4086aa4eb0c8d2e96fd2f3ec1d2537d50"
+  },
+  {
+   "name": "MN5 | Guide | Oblique roller wheel A",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 192,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Guide | Oblique roller wheel B",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 192,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Ring | Ecliptic band",
+   "parent": "MN5 | Pivot | Ecliptic ring",
+   "verts": 1920,
+   "tris": 3840,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "483dabf7fe23751618f61874f9a7e5d9100ec56d0170a5c4506631b990d9651c"
+  },
+  {
+   "name": "MN5 | Ring | Ecliptic face keys",
+   "parent": "MN5 | Pivot | Ecliptic ring",
+   "verts": 192,
+   "tris": 288,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "9a7b5c49dda4fff65c7f99bd125e510840e9a5da8c01f93ee96db164e8570577"
+  },
+  {
+   "name": "MN5 | Ring | Ecliptic graduations",
+   "parent": "MN5 | Pivot | Ecliptic ring",
+   "verts": 1536,
+   "tris": 2304,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "ff2c10ec343a9d86bd350c1aa7bfa2213d008c87b789607a8a1be245faaf98c6"
+  },
+  {
+   "name": "MN5 | Ring | Oblique band",
+   "parent": "MN5 | Pivot | Oblique ring",
+   "verts": 1920,
+   "tris": 3840,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "629dfe858db253ce4fdb6c11d0223bc049fca717e193d22791a5c3c02c1717fa"
+  },
+  {
+   "name": "MN5 | Ring | Oblique face keys",
+   "parent": "MN5 | Pivot | Oblique ring",
+   "verts": 192,
+   "tris": 288,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "d510ae056858d680a76f944d8fd0f4e506718fc4c3d8badc405b2cdcfa409dbe"
+  },
+  {
+   "name": "MN5 | Ring | Oblique graduations",
+   "parent": "MN5 | Pivot | Oblique ring",
+   "verts": 1536,
+   "tris": 2304,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "4800308e876611e6133b2d5a357ec691c9002833247dd308327b43b067f841b0"
+  },
+  {
+   "name": "MN5 | Ring | Prime band",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 2124,
+   "tris": 4244,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "4ef9f42d3316598963b5ecc27043db64c94dd0de09b8e5eae5d218383810a9cf"
+  },
+  {
+   "name": "MN5 | Ring | Prime face keys",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 96,
+   "tris": 144,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "2631d37f85432733d67321cbd8974da42acea5e2807f26be0f28e184f9036a59"
+  },
+  {
+   "name": "MN5 | Ring | Prime graduations",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 848,
+   "tris": 1272,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "1d70ca9148652c5573459af5998bd646623d2f7e0d2bd558b43800639cd4d169"
+  },
+  {
+   "name": "MN5 | Ring | Prime outer keys",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 32,
+   "tris": 48,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "f0e3df106ef638fd1ede6ba58b281ddcce8ecadb1d55b2f95165159ebc02ae2d"
+  },
+  {
+   "name": "MN5 | Spindle | North trunnion",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 576,
+   "tris": 1148,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "86a504909b678143b4badcd40b2b9bbbd30510b5a82b36602d497cdb467fd1b1"
+  },
+  {
+   "name": "MN5 | Spindle | South trunnion",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 192,
+   "tris": 380,
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "b033cb080ad6d13e131d99baf5b716e4986882bb073194de4076c976d92db63a"
+  },
+  {
+   "name": "MN5 | Support | Bearing yoke",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 1488,
+   "tris": 2928,
+   "materials": [
+    "MN | Aged bronze",
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "6716a355db4f9158ccc8605806fc9e88c4d5a68aede4f1e1f7c656c1860e3610"
+  },
+  {
+   "name": "MN5 | Support | Central tapered column",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 1386,
+   "tris": 2768,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "d7256521dee2d06ecfac5b6fe94ea777d53894cb1d0ee2c94f613027f5868b39"
+  },
+  {
+   "name": "MN5 | Support | Lower polar bearing",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 1536,
+   "tris": 3072,
+   "materials": [
+    "MN | Aged bronze",
+    "MN | Antique brass"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "948bd8a37984cd7f946fd52bb53d351fe58fa17ce26ed95448e81124a4fd8b89"
+  },
+  {
+   "name": "MN5 | Support | North polar seat",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 768,
+   "tris": 1536,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "5f3a5414ca7133e793176814712196a8c71535e13faf77a5d84ca15495f66c10"
+  },
+  {
+   "name": "MN5 | Support | Pedestal bearing adapter",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 1600,
+   "tris": 3200,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "e9775fb6dc481456b90efd28b223d8aca76300941c4875af4e559477e248be42"
+  },
+  {
+   "name": "MN5 | Support | South polar seat",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 768,
+   "tris": 1536,
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "57b63b1e9bd5ad11cb85ed9569262883ee9587c14ad4d9bc6b14c2f5188f99d0"
+  },
+  {
+   "name": "MN5 | Support | Upper bearing bridge",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "verts": 1992,
+   "tris": 3948,
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "topology": {
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "loose_vertices": 0,
+    "degenerate_faces": 0
+   },
+   "mesh_hash": "f88aa769c7bf3da89554557c8e745eb96249866438e5ea872d47218212e310af"
+  }
+ ],
+ "assembly_bbox": {
+  "min": [
+   -1.41500008,
+   -1.13147688,
+   2.71000004
+  ],
+  "max": [
+   1.41500008,
+   1.13147688,
+   5.49499989
+  ],
+  "size": [
+   2.83000016,
+   2.26295376,
+   2.78499985
+  ],
+  "center": [
+   0.0,
+   0.0,
+   4.10249996
+  ]
+ },
+ "measured_envelope": {
+  "radius_m": 1.558735,
+  "z_range_m": [
+   2.665973,
+   5.5
+  ]
+ },
+ "preservation": {
+  "objects_compared": 94,
+  "objects_passed": 94,
+  "object_errors": [],
+  "material_errors": [],
+  "image_errors": [],
+  "pass": true
+ },
+ "topology_errors": [],
+ "material_errors": [],
+ "element_errors": [],
+ "pivot_errors": [],
+ "checks": [
+  {
+   "check": "new_mesh_count",
+   "pass": true,
+   "detail": 41
+  },
+  {
+   "check": "topology",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "materials",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "envelope",
+   "pass": true,
+   "detail": {
+    "min": [
+     -1.41500008,
+     -1.13147688,
+     2.71000004
+    ],
+    "max": [
+     1.41500008,
+     1.13147688,
+     5.49499989
+    ],
+    "size": [
+     2.83000016,
+     2.26295376,
+     2.78499985
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.10249996
+    ]
+   }
+  },
+  {
+   "check": "elements",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "pivots",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "check": "preservation",
+   "pass": true,
+   "detail": {
+    "objects_compared": 94,
+    "objects_passed": 94,
+    "object_errors": [],
+    "material_errors": [],
+    "image_errors": [],
+    "pass": true
+   }
+  },
+  {
+   "check": "ring_bands",
+   "pass": true,
+   "detail": [
+    "MN5 | Ring | Prime band",
+    "MN5 | Ring | Oblique band",
+    "MN5 | Ring | Ecliptic band"
+   ]
+  }
+ ],
+ "failed_checks": [],
+ "removed_temporary_materials": [
+  "CTX | Fire (temporary)",
+  "CTX | Frost (temporary)",
+  "CTX | Nature (temporary)",
+  "CTX | Arcane (temporary)"
+ ]
+}

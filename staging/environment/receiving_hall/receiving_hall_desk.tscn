@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://staging/environment/receiving_hall/models/ReceivingHall.glb" id="1_art"]
+
+[sub_resource type="BoxShape3D" id="DeskBody"]
+size = Vector3(2.6032104, 0.97622682, 1.94183349)
+
+[sub_resource type="Animation" id="AtlasTurn"]
+resource_name = "sidereal_turn"
+length = 144.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Instrument/AtlasSphere:rotation:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {"times": PackedFloat32Array(0, 144), "transitions": PackedFloat32Array(1, 1), "update": 0, "values": [0.0, 6.28318530718]}
+
+[sub_resource type="AnimationLibrary" id="Motion"]
+_data = {&"sidereal_turn": SubResource("AtlasTurn")}
+
+[node name="ReceivingDesk" type="Node3D"]
+
+[node name="Instrument" parent="." instance=ExtResource("1_art")]
+
+[node name="DeskCollision" type="StaticBody3D" parent="."]
+
+[node name="Surface" type="CollisionShape3D" parent="DeskCollision"]
+position = Vector3(-0.012176514, 0.48976134, 0.005218506)
+shape = SubResource("DeskBody")
+
+[node name="AtlasMotion" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("Motion")}
+autoplay = "sidereal_turn"
+
+[node name="ReadingLight" type="OmniLight3D" parent="."]
+position = Vector3(0, 2.67, 0)
+light_color = Color(1, 0.86, 0.67, 1)
+light_energy = 0.72
+omni_range = 3.8

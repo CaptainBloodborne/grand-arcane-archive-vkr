@@ -1,0 +1,268 @@
+{
+  "source": "meridian_nexus_stage6_1_final.blend",
+  "sha256": "0c5cb15d9929f2b893929871380112538ededbcaefb0e7bc170c279ef306fd0a",
+  "blender": "5.3.1",
+  "method": "Independent rigid local Z spins 0\u2013360 degrees. Evaluated moving mesh annular cylinders vs fixed triangle r,z intervals; concentric spherical shells minus center offset between rotors. Triangle radius bounded by centroid-direction projection and max vertex norm.",
+  "scope": "Stage 5 armillary and globe. No fixed-fixed or same-rotor tests: intentional seats, static mount continuity and unrelated baseline contacts outside motion check. Nonpositive bound is inconclusive, not proof of collision.",
+  "numerical_margin_m": 1e-05,
+  "stage5_limits_m": {
+    "body": 0.01,
+    "mount": 0.005,
+    "trunnion": 0.0035,
+    "other": 0.0
+  },
+  "rotors": {
+    "MN5 | Pivot | Oblique ring": {
+      "swept_r_min_max_z_min_max_m": {
+        "MN5 | Ring | Oblique band": [
+          1.0856254909599146,
+          1.1540004014968872,
+          -0.031000107526779175,
+          0.03100016713142395
+        ],
+        "MN5 | Ring | Oblique face keys": [
+          1.104761838169699,
+          1.1472950762719418,
+          -0.029000043869018555,
+          0.029000133275985718
+        ],
+        "MN5 | Ring | Oblique graduations": [
+          1.1054965642354304,
+          1.1345042802922618,
+          -0.028000079095363617,
+          0.028000175952911377
+        ]
+      },
+      "sphere_radius_range_m": [
+        1.0856274204909104,
+        1.1544167082662333
+      ],
+      "minimum_by_class_m": {
+        "body": [
+          0.155365462312363,
+          "MN5R | Element | Nature containment shell"
+        ],
+        "mount": [
+          0.35309779517320516,
+          "MN5 | Element | Frost mount shoe"
+        ],
+        "other": [
+          0.0015121754254164388,
+          "MN5 | Guide | Oblique roller wheel B"
+        ]
+      },
+      "fixed_lower_bounds_m": {
+        "MN5 | Element | Arcane claw setting": 0.24592751210287628,
+        "MN5 | Element | Arcane mount arm": 0.46438667096006364,
+        "MN5 | Element | Arcane mount shoe": 0.48265633673235714,
+        "MN5 | Element | Fire claw setting": 0.38193356820617935,
+        "MN5 | Element | Fire mount arm": 0.3943793182726355,
+        "MN5 | Element | Fire mount shoe": 0.3541122537901939,
+        "MN5 | Element | Frost claw setting": 0.3825699561933244,
+        "MN5 | Element | Frost mount arm": 0.3943791215541802,
+        "MN5 | Element | Frost mount shoe": 0.35309779517320516,
+        "MN5 | Element | Nature claw setting": 0.24581797826590118,
+        "MN5 | Element | Nature mount arm": 0.4641110333216117,
+        "MN5 | Element | Nature mount shoe": 0.4819157801388446,
+        "MN5 | Guide | Ecliptic roller brackets": 0.4346728329988102,
+        "MN5 | Guide | Ecliptic roller wheel A": 0.45806694778242113,
+        "MN5 | Guide | Ecliptic roller wheel B": 0.4582691050642633,
+        "MN5 | Guide | Oblique roller brackets": 0.001989620348215103,
+        "MN5 | Guide | Oblique roller wheel A": 0.0015127228532386227,
+        "MN5 | Guide | Oblique roller wheel B": 0.0015121754254164388,
+        "MN5 | Ring | Prime band": 0.1646859141500706,
+        "MN5 | Ring | Prime face keys": 0.21404716751063005,
+        "MN5 | Ring | Prime graduations": 0.20176770038509717,
+        "MN5 | Ring | Prime outer keys": 0.5066664973525247,
+        "MN5 | Spindle | North trunnion": 0.14483192430973052,
+        "MN5 | Spindle | South trunnion": 0.14709143444264106,
+        "MN5 | Support | Bearing yoke": 0.09651203369502788,
+        "MN5 | Support | Central tapered column": 0.12190885709762574,
+        "MN5 | Support | Lower polar bearing": 0.10369192779433979,
+        "MN5 | Support | North polar seat": 0.12880969064612005,
+        "MN5 | Support | Pedestal bearing adapter": 0.20233586644160353,
+        "MN5 | Support | South polar seat": 0.12880949094482727,
+        "MN5 | Support | Upper bearing bridge": 0.17062849151542298,
+        "MN5R | Element | Arcane containment shell": 0.16029026064308946,
+        "MN5R | Element | Arcane elemental core": 0.21894744776429476,
+        "MN5R | Element | Fire containment shell": 0.42496609177310724,
+        "MN5R | Element | Fire elemental core": 0.4747325218531811,
+        "MN5R | Element | Frost containment shell": 0.4234471645737224,
+        "MN5R | Element | Frost elemental core": 0.4684300115274494,
+        "MN5R | Element | Nature containment shell": 0.155365462312363,
+        "MN5R | Element | Nature elemental core": 0.2206563378536969
+      }
+    },
+    "MN5 | Pivot | Ecliptic ring": {
+      "swept_r_min_max_z_min_max_m": {
+        "MN5 | Ring | Ecliptic band": [
+          1.2055842560875045,
+          1.2840002808458868,
+          -0.0350005067884922,
+          0.03500036522746086
+        ],
+        "MN5 | Ring | Ecliptic face keys": [
+          1.2297857730050714,
+          1.2722660079674768,
+          -0.03300034999847412,
+          0.033000215888023376
+        ],
+        "MN5 | Ring | Ecliptic graduations": [
+          1.2304966982063272,
+          1.259503837947651,
+          -0.03200043737888336,
+          0.032000306993722916
+        ]
+      },
+      "sphere_radius_range_m": [
+        1.2055861938870889,
+        1.2844772219622091
+      ],
+      "minimum_by_class_m": {
+        "body": [
+          0.33308247717261313,
+          "MN5R | Element | Fire containment shell"
+        ],
+        "mount": [
+          0.3285606005990505,
+          "MN5 | Element | Fire mount shoe"
+        ],
+        "other": [
+          0.0015125356354719999,
+          "MN5 | Guide | Ecliptic roller wheel B"
+        ]
+      },
+      "fixed_lower_bounds_m": {
+        "MN5 | Element | Arcane claw setting": 1.0809520788963265,
+        "MN5 | Element | Arcane mount arm": 1.1104573018349542,
+        "MN5 | Element | Arcane mount shoe": 1.0570714566380297,
+        "MN5 | Element | Fire claw setting": 0.32301838191390037,
+        "MN5 | Element | Fire mount arm": 0.3712521663928142,
+        "MN5 | Element | Fire mount shoe": 0.3285606005990505,
+        "MN5 | Element | Frost claw setting": 0.3230187916958332,
+        "MN5 | Element | Frost mount arm": 0.3712601394970747,
+        "MN5 | Element | Frost mount shoe": 0.32856101038098334,
+        "MN5 | Element | Nature claw setting": 1.0816286668520263,
+        "MN5 | Element | Nature mount arm": 1.1104568961654784,
+        "MN5 | Element | Nature mount shoe": 1.0570713048288785,
+        "MN5 | Guide | Ecliptic roller brackets": 0.00198899822473526,
+        "MN5 | Guide | Ecliptic roller wheel A": 0.0015125665231193286,
+        "MN5 | Guide | Ecliptic roller wheel B": 0.0015125356354719999,
+        "MN5 | Guide | Oblique roller brackets": 0.7948119362801747,
+        "MN5 | Guide | Oblique roller wheel A": 0.8393235400160544,
+        "MN5 | Guide | Oblique roller wheel B": 0.8393239470702465,
+        "MN5 | Ring | Prime band": 0.03600322145052432,
+        "MN5 | Ring | Prime face keys": 0.09036976959655116,
+        "MN5 | Ring | Prime graduations": 0.07156633334286851,
+        "MN5 | Ring | Prime outer keys": 0.10241423031852573,
+        "MN5 | Spindle | North trunnion": 0.8936372772493841,
+        "MN5 | Spindle | South trunnion": 0.9682206382768767,
+        "MN5 | Support | Bearing yoke": 0.9545225928040393,
+        "MN5 | Support | Central tapered column": 1.0060259070180788,
+        "MN5 | Support | Lower polar bearing": 0.9701651203536956,
+        "MN5 | Support | North polar seat": 0.9705203010442979,
+        "MN5 | Support | Pedestal bearing adapter": 1.098731663443339,
+        "MN5 | Support | South polar seat": 0.9705202155633545,
+        "MN5 | Support | Upper bearing bridge": 1.0721750664594458,
+        "MN5R | Element | Arcane containment shell": 1.106206127314873,
+        "MN5R | Element | Arcane elemental core": 1.173994324486415,
+        "MN5R | Element | Fire containment shell": 0.33308247717261313,
+        "MN5R | Element | Fire elemental core": 0.39343607949240106,
+        "MN5R | Element | Frost containment shell": 0.33308264853596686,
+        "MN5R | Element | Frost elemental core": 0.4040186727249622,
+        "MN5R | Element | Nature containment shell": 1.109510581585015,
+        "MN5R | Element | Nature elemental core": 1.1598191123705355
+      }
+    },
+    "GlobePivot": {
+      "swept_r_min_max_z_min_max_m": {
+        "Globe | Celestial atlas body": [
+          0,
+          0.9400000255007943,
+          -0.940000057220459,
+          0.940000057220459
+        ],
+        "Globe | Equatorial band": [
+          0.9296785381994913,
+          0.9600000277881037,
+          -0.02500009536743164,
+          0.02500009536743164
+        ],
+        "Globe | North polar fitting": [
+          0.060164499819805775,
+          0.08500000273708314,
+          0.9200000762939453,
+          0.9600000381469727
+        ],
+        "Globe | South polar fitting": [
+          0.060164499788641856,
+          0.08500000310046718,
+          -0.9600000381469727,
+          -0.9200000762939453
+        ]
+      },
+      "sphere_radius_range_m": [
+        0.9212112604809461,
+        0.963357205999127
+      ],
+      "minimum_by_class_m": {
+        "trunnion": [
+          0.0039899485015869145,
+          "MN5 | Spindle | South trunnion"
+        ],
+        "other": [
+          0.0019898550415039062,
+          "MN5 | Support | North polar seat"
+        ]
+      },
+      "fixed_lower_bounds_m": {
+        "MN5 | Element | Arcane claw setting": 0.2372257153952852,
+        "MN5 | Element | Arcane mount arm": 0.36597737587719864,
+        "MN5 | Element | Arcane mount shoe": 0.3150800776498987,
+        "MN5 | Element | Fire claw setting": 0.24040811343271623,
+        "MN5 | Element | Fire mount arm": 0.367233375133092,
+        "MN5 | Element | Fire mount shoe": 0.3212928535023573,
+        "MN5 | Element | Frost claw setting": 0.23937538138361564,
+        "MN5 | Element | Frost mount arm": 0.36723315512063776,
+        "MN5 | Element | Frost mount shoe": 0.32126996949530734,
+        "MN5 | Element | Nature claw setting": 0.23839682272105372,
+        "MN5 | Element | Nature mount arm": 0.3659771739548869,
+        "MN5 | Element | Nature mount shoe": 0.31509054850498436,
+        "MN5 | Guide | Ecliptic roller brackets": 0.3219285088388681,
+        "MN5 | Guide | Ecliptic roller wheel A": 0.33463268452767886,
+        "MN5 | Guide | Ecliptic roller wheel B": 0.3346489473636077,
+        "MN5 | Guide | Oblique roller brackets": 0.17260705364208978,
+        "MN5 | Guide | Oblique roller wheel A": 0.1844931068231343,
+        "MN5 | Guide | Oblique roller wheel B": 0.18580193994241506,
+        "MN5 | Ring | Prime band": 0.3392480539910429,
+        "MN5 | Ring | Prime face keys": 0.3660865898643397,
+        "MN5 | Ring | Prime graduations": 0.3904589913895264,
+        "MN5 | Ring | Prime outer keys": 0.4293587567291654,
+        "MN5 | Spindle | North trunnion": 0.003990186920166016,
+        "MN5 | Spindle | South trunnion": 0.0039899485015869145,
+        "MN5 | Support | Bearing yoke": 0.30008035636021585,
+        "MN5 | Support | Central tapered column": 0.11998988555908204,
+        "MN5 | Support | Lower polar bearing": 0.07798983024597168,
+        "MN5 | Support | North polar seat": 0.0019898550415039062,
+        "MN5 | Support | Pedestal bearing adapter": 0.3919899599456787,
+        "MN5 | Support | South polar seat": 0.0019898550415039062,
+        "MN5 | Support | Upper bearing bridge": 0.2739901678466797,
+        "MN5R | Element | Arcane containment shell": 0.24369630347497723,
+        "MN5R | Element | Arcane elemental core": 0.33337622177038145,
+        "MN5R | Element | Fire containment shell": 0.24525777060062354,
+        "MN5R | Element | Fire elemental core": 0.3231970023363188,
+        "MN5R | Element | Frost containment shell": 0.2452544833583314,
+        "MN5R | Element | Frost elemental core": 0.29596233660806787,
+        "MN5R | Element | Nature containment shell": 0.24369500265528615,
+        "MN5R | Element | Nature elemental core": 0.30571580693046035
+      }
+    }
+  },
+  "independent_rotor_lower_bounds_m": {
+    "MN5 | Pivot | Ecliptic ring vs MN5 | Pivot | Oblique ring": 0.051159485620855545,
+    "GlobePivot vs MN5 | Pivot | Oblique ring": 0.12226021449178344,
+    "GlobePivot vs MN5 | Pivot | Ecliptic ring": 0.24221898788796187
+  },
+  "uncertified": [],
+  "pass": true
+}

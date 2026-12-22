@@ -1,0 +1,49 @@
+# Godot and local build output
+.godot/
+*.tmp
+/android/
+__pycache__/
+*.py[cod]
+*.log
+*.gpu
+
+# Local artwork and review media (restore from the asset collection)
+/references/
+/review/
+*.blend
+*.blend[0-9]*
+*.[gG][lL][bB]
+*.[gG][lL][tT][fF]
+*.[fF][bB][xX]
+*.obj
+*.res
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.webp
+*.gif
+*.exr
+*.hdr
+*.mp4
+*.mov
+*.zip
+*.tar.gz
+# Keep Godot .import settings, .uid files, scenes, scripts and text materials.
+
+# Local assistant tooling and work records
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+ACTION_LOG.md
+.opencode/
+.claude/
+.codex/
+.cursor/
+.mcp.json
+/addons/godot_ai/
+/addons/.godot_ai_update/
+/tools/export_chatgpt_context.py
+/archive/diffs/
+*.patch
+.env
+.env.*

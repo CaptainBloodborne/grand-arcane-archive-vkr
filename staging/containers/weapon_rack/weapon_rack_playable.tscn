@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cbv8v2mkj7yhe"]
+
+[ext_resource type="PackedScene" path="res://staging/containers/weapon_rack/weapon_rack_review.tscn" id="rack"]
+
+[node name="WeaponRack" instance=ExtResource("rack")]
+
+[node name="Slot1" parent="Slots" index="0"]
+neutral_preview = true
+
+[node name="Slot2" parent="Slots" index="1"]
+neutral_preview = true
+
+[node name="Slot3" parent="Slots" index="2"]
+neutral_preview = true

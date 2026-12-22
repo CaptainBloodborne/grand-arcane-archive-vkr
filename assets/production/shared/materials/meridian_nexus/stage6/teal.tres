@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "MN | Meridian teal"
+albedo_color = Color(0.090195, 0.231372, 0.250979, 1)
+roughness = 0.34
+clearcoat_enabled = true
+clearcoat = 0.3
+clearcoat_roughness = 0.16

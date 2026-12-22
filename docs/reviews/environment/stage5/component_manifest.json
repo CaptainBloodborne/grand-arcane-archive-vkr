@@ -1,0 +1,2763 @@
+{
+ "stage": 5,
+ "generated": "2026-12-13T16:46:48.754387+00:00",
+ "blend": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5.blend",
+  "sha256": "a293c5c20f2bc5438a7a2096727df5d11f0a4bb39921609c4e1f28f335b49c98",
+  "bytes": 2338806
+ },
+ "source": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage2_refinement_pass2_c_maximum.blend",
+  "sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343",
+  "expected_sha256": "f417ca09cf7a9154f1da3585d34e1ec748f268f544e226232d51de4f812cc343"
+ },
+ "coordinate_system": {
+  "blender": "Z up, Y into the room, origin at foundation centre on the floor",
+  "godot": "Y up, -Z forward; Blender (x, y, z) maps to Godot (x, z, -y)",
+  "globe_center_m": [
+   0.0,
+   0.0,
+   4.08
+  ]
+ },
+ "collection": "03 | Armillary mechanism (Stage 5)",
+ "summary": {
+  "mesh_count": 41,
+  "empty_count": 8,
+  "object_count": 49,
+  "ring_band_count": 3,
+  "mineral_body_count": 4,
+  "mount_parts_per_element": 3,
+  "material_names": [
+   "MN | Aged bronze",
+   "MN | Antique brass",
+   "MN5 | Arcane fluorite",
+   "MN5 | Fire carnelian",
+   "MN5 | Frost quartz",
+   "MN5 | Nature jade"
+  ]
+ },
+ "pivots": [
+  {
+   "name": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "local_z_axis_world": [
+    0.0,
+    -1.0,
+    -3e-07
+   ],
+   "parent": "Armillary | origin",
+   "fixed": true,
+   "allowed_rotation_deg": 0.0,
+   "children": [
+    "MN5 | Element | Arcane mount arm",
+    "MN5 | Element | Arcane mount shoe",
+    "MN5 | Element | Arcane | Fixed pivot",
+    "MN5 | Element | Fire mount arm",
+    "MN5 | Element | Fire mount shoe",
+    "MN5 | Element | Fire | Fixed pivot",
+    "MN5 | Element | Frost mount arm",
+    "MN5 | Element | Frost mount shoe",
+    "MN5 | Element | Frost | Fixed pivot",
+    "MN5 | Element | Nature mount arm",
+    "MN5 | Element | Nature mount shoe",
+    "MN5 | Element | Nature | Fixed pivot",
+    "MN5 | Guide | Ecliptic roller brackets",
+    "MN5 | Guide | Ecliptic roller wheel A",
+    "MN5 | Guide | Ecliptic roller wheel B",
+    "MN5 | Guide | Oblique roller brackets",
+    "MN5 | Guide | Oblique roller wheel A",
+    "MN5 | Guide | Oblique roller wheel B",
+    "MN5 | Pivot | Ecliptic ring",
+    "MN5 | Pivot | Oblique ring",
+    "MN5 | Ring | Prime band",
+    "MN5 | Ring | Prime face keys",
+    "MN5 | Ring | Prime graduations",
+    "MN5 | Ring | Prime outer keys",
+    "MN5 | Spindle | North trunnion",
+    "MN5 | Spindle | South trunnion",
+    "MN5 | Support | Bearing yoke",
+    "MN5 | Support | Central tapered column",
+    "MN5 | Support | Lower polar bearing",
+    "MN5 | Support | North polar seat",
+    "MN5 | Support | Pedestal bearing adapter",
+    "MN5 | Support | South polar seat",
+    "MN5 | Support | Upper bearing bridge"
+   ]
+  },
+  {
+   "name": "MN5 | Pivot | Oblique ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "local_z_axis_world": [
+    -0.41985691,
+    -0.87461984,
+    -0.24240519
+   ],
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "fixed": false,
+   "allowed_rotation_deg": 360.0,
+   "children": [
+    "MN5 | Ring | Oblique band",
+    "MN5 | Ring | Oblique face keys",
+    "MN5 | Ring | Oblique graduations"
+   ]
+  },
+  {
+   "name": "MN5 | Pivot | Ecliptic ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "local_z_axis_world": [
+    -0.10388903,
+    0.49687999,
+    -0.8615784
+   ],
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "fixed": false,
+   "allowed_rotation_deg": 360.0,
+   "children": [
+    "MN5 | Ring | Ecliptic band",
+    "MN5 | Ring | Ecliptic face keys",
+    "MN5 | Ring | Ecliptic graduations"
+   ]
+  }
+ ],
+ "components": [
+  {
+   "name": "Armillary | origin",
+   "type": "EMPTY",
+   "parent": null,
+   "world_origin": [
+    0.0,
+    0.0,
+    2.6500001
+   ],
+   "custom_properties": {
+    "stage5_role": "armillary_origin",
+    "stage5_collection": "03 | Armillary mechanism (Stage 5)",
+    "stage5_reference_z_m": 2.65
+   }
+  },
+  {
+   "name": "MN5 | Element | Arcane claw setting",
+   "type": "MESH",
+   "parent": "MN5 | Element | Arcane | Fixed pivot",
+   "world_origin": [
+    0.65175498,
+    -0.62905002,
+    5.10802889
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "claw_setting",
+    "role": "reusable_element_mount",
+    "setting_axis_world": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "collar_major_radius_m": 0.105,
+    "collar_tube_radius_m": 0.012,
+    "claw_count": 4,
+    "claw_tip_clearance_m": 0.004,
+    "clamp_clearance_m": 0.012,
+    "element": "Arcane"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     0.50707823,
+     -0.58314836,
+     4.96256018
+    ],
+    "max": [
+     0.79643172,
+     -0.42105001,
+     5.2534976
+    ],
+    "size": [
+     0.28935349,
+     0.16209835,
+     0.29093742
+    ],
+    "center": [
+     0.65175498,
+     -0.50209916,
+     5.10802889
+    ]
+   },
+   "dimensions_m": [
+    0.28935349,
+    0.16209835,
+    0.29093742
+   ],
+   "vertices": 1132,
+   "polygons": 1012,
+   "triangles": 2172,
+   "mesh_hash": "2f85da1dbe78fa31e47565ccadc51002da67f5927cd07b66267101043ddb1be0"
+  },
+  {
+   "name": "MN5 | Element | Arcane mineral body",
+   "type": "MESH",
+   "parent": "MN5 | Element | Arcane | Fixed pivot",
+   "world_origin": [
+    0.65175498,
+    -0.62905002,
+    5.10802889
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mineral_body",
+    "role": "elemental_identity",
+    "element": "Arcane",
+    "center_world_m": [
+     0.65175498,
+     -0.62905002,
+     5.10802889
+    ],
+    "approx_diameter_m": 0.3737,
+    "nominal_diameter_m": 0.38,
+    "material": "MN5 | Arcane fluorite",
+    "faceted": true,
+    "emission_strength": 0.0
+   },
+   "materials": [
+    "MN5 | Arcane fluorite"
+   ],
+   "bbox": {
+    "min": [
+     0.46693316,
+     -0.81487328,
+     4.9229784
+    ],
+    "max": [
+     0.83657676,
+     -0.44322675,
+     5.30244589
+    ],
+    "size": [
+     0.3696436,
+     0.37164652,
+     0.37946749
+    ],
+    "center": [
+     0.65175498,
+     -0.62905002,
+     5.11271191
+    ]
+   },
+   "dimensions_m": [
+    0.3696436,
+    0.37164652,
+    0.37946749
+   ],
+   "vertices": 162,
+   "polygons": 320,
+   "triangles": 320,
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Arcane mount arm",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.72017336,
+    -0.073,
+    5.21594667
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_arm",
+    "role": "reusable_element_mount",
+    "arm_length_m": 0.354979,
+    "root_world_m": [
+     0.72017336,
+     -0.073,
+     5.21594667
+    ],
+    "end_world_m": [
+     0.59553325,
+     0.19499999,
+     5.0193491
+    ],
+    "taper_m": [
+     0.026,
+     0.016
+    ],
+    "design_family": "shoe_tapered_arm_claw_setting",
+    "element": "Arcane"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     0.56720936,
+     -0.09510089,
+     4.98485708
+    ],
+    "max": [
+     0.75200862,
+     0.23085071,
+     5.24420166
+    ],
+    "size": [
+     0.18479925,
+     0.32595161,
+     0.25934458
+    ],
+    "center": [
+     0.65960896,
+     0.06787491,
+     5.11452961
+    ]
+   },
+   "dimensions_m": [
+    0.18479925,
+    0.32595161,
+    0.25934458
+   ],
+   "vertices": 80,
+   "polygons": 46,
+   "triangles": 148,
+   "mesh_hash": "8a9a268466ee7de840e5fa35898bda0606aa0081ba98b988221960f5f9ebc52f"
+  },
+  {
+   "name": "MN5 | Element | Arcane mount shoe",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.72017336,
+    -0.043,
+    5.21594667
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_shoe",
+    "role": "reusable_element_mount",
+    "ring_face_world_y": -0.043,
+    "clamp_plate_m": [
+     0.13,
+     0.12,
+     0.016
+    ],
+    "ring_band_face_m": "prime_ring_near_face",
+    "element": "Arcane"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     0.63469523,
+     -0.073,
+     5.12892294
+    ],
+    "max": [
+     0.80565149,
+     -0.043,
+     5.30297041
+    ],
+    "size": [
+     0.17095625,
+     0.03,
+     0.17404747
+    ],
+    "center": [
+     0.72017336,
+     -0.058,
+     5.21594667
+    ]
+   },
+   "dimensions_m": [
+    0.17095625,
+    0.03,
+    0.17404747
+   ],
+   "vertices": 96,
+   "polygons": 56,
+   "triangles": 176,
+   "mesh_hash": "656991061e783f6f78a31649a6fbb52eb52530950ebd9f375433519e50396c3a"
+  },
+  {
+   "name": "MN5 | Element | Arcane | Fixed pivot",
+   "type": "EMPTY",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.65175498,
+    -0.62905002,
+    5.10802889
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "element_pivot",
+    "role": "fixed_element_body",
+    "element": "Arcane",
+    "center_world_m": [
+     0.65175498,
+     -0.62905002,
+     5.10802889
+    ],
+    "measured_radius_from_globe_center_m": 1.37015764,
+    "ring_plane_offset_m": 0.62905002,
+    "mount_angle_deg": 302.374086,
+    "allowed_rotation_deg": 0.0,
+    "design_family": "shoe_tapered_arm_claw_setting"
+   }
+  },
+  {
+   "name": "MN5 | Element | Fire claw setting",
+   "type": "MESH",
+   "parent": "MN5 | Element | Fire | Fixed pivot",
+   "world_origin": [
+    -1.20245802,
+    -0.26036501,
+    4.68302202
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "claw_setting",
+    "role": "reusable_element_mount",
+    "setting_axis_world": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "collar_major_radius_m": 0.105,
+    "collar_tube_radius_m": 0.012,
+    "claw_count": 4,
+    "claw_tip_clearance_m": 0.004,
+    "clamp_clearance_m": 0.012,
+    "element": "Fire"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.34713483,
+     -0.21446335,
+     4.53755331
+    ],
+    "max": [
+     -1.05778122,
+     -0.05236501,
+     4.82849073
+    ],
+    "size": [
+     0.28935361,
+     0.16209835,
+     0.29093742
+    ],
+    "center": [
+     -1.20245802,
+     -0.13341418,
+     4.68302202
+    ]
+   },
+   "dimensions_m": [
+    0.28935361,
+    0.16209835,
+    0.29093742
+   ],
+   "vertices": 1132,
+   "polygons": 1012,
+   "triangles": 2172,
+   "mesh_hash": "2f85da1dbe78fa31e47565ccadc51002da67f5927cd07b66267101043ddb1be0"
+  },
+  {
+   "name": "MN5 | Element | Fire mineral body",
+   "type": "MESH",
+   "parent": "MN5 | Element | Fire | Fixed pivot",
+   "world_origin": [
+    -1.20245802,
+    -0.26036501,
+    4.68302202
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mineral_body",
+    "role": "elemental_identity",
+    "element": "Fire",
+    "center_world_m": [
+     -1.20245802,
+     -0.26036501,
+     4.68302202
+    ],
+    "approx_diameter_m": 0.37,
+    "nominal_diameter_m": 0.38,
+    "material": "MN5 | Fire carnelian",
+    "faceted": true,
+    "emission_strength": 0.0
+   },
+   "materials": [
+    "MN5 | Fire carnelian"
+   ],
+   "bbox": {
+    "min": [
+     -1.39751315,
+     -0.44441366,
+     4.50022078
+    ],
+    "max": [
+     -1.02328789,
+     -0.07631637,
+     4.86582327
+    ],
+    "size": [
+     0.37422526,
+     0.36809731,
+     0.36560249
+    ],
+    "center": [
+     -1.21040058,
+     -0.26036501,
+     4.68302202
+    ]
+   },
+   "dimensions_m": [
+    0.37422526,
+    0.36809731,
+    0.36560249
+   ],
+   "vertices": 162,
+   "polygons": 320,
+   "triangles": 320,
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Fire mount arm",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -1.2022866,
+    -0.073,
+    4.68293619
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_arm",
+    "role": "reusable_element_mount",
+    "arm_length_m": 0.287765,
+    "root_world_m": [
+     -1.2022866,
+     -0.073,
+     4.68293619
+    ],
+    "end_world_m": [
+     -1.10859919,
+     0.19499999,
+     4.63595247
+    ],
+    "taper_m": [
+     0.026,
+     0.016
+    ],
+    "design_family": "shoe_tapered_arm_claw_setting",
+    "element": "Fire"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.23443425,
+     -0.08527169,
+     4.60945415
+    ],
+    "max": [
+     -1.08063531,
+     0.22634278,
+     4.71642542
+    ],
+    "size": [
+     0.15379894,
+     0.31161448,
+     0.10697126
+    ],
+    "center": [
+     -1.15753484,
+     0.07053554,
+     4.66294003
+    ]
+   },
+   "dimensions_m": [
+    0.15379894,
+    0.31161448,
+    0.10697126
+   ],
+   "vertices": 80,
+   "polygons": 46,
+   "triangles": 148,
+   "mesh_hash": "4f991bff4f9651f44a6d29a5d8fe65b2c3d0b55bfba209da1fa67d57fb1effbc"
+  },
+  {
+   "name": "MN5 | Element | Fire mount shoe",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -1.2022866,
+    -0.043,
+    4.68293619
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_shoe",
+    "role": "reusable_element_mount",
+    "ring_face_world_y": -0.043,
+    "clamp_plate_m": [
+     0.13,
+     0.12,
+     0.016
+    ],
+    "ring_band_face_m": "prime_ring_near_face",
+    "element": "Fire"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.2872864,
+     -0.073,
+     4.60016441
+    ],
+    "max": [
+     -1.1172868,
+     -0.043,
+     4.76570797
+    ],
+    "size": [
+     0.1699996,
+     0.03,
+     0.16554356
+    ],
+    "center": [
+     -1.2022866,
+     -0.058,
+     4.68293619
+    ]
+   },
+   "dimensions_m": [
+    0.1699996,
+    0.03,
+    0.16554356
+   ],
+   "vertices": 96,
+   "polygons": 56,
+   "triangles": 176,
+   "mesh_hash": "9d42649f7f6ae5aa2c27985c614808afdc3c9d57c02902549d9298b3ea1f3997"
+  },
+  {
+   "name": "MN5 | Element | Fire | Fixed pivot",
+   "type": "EMPTY",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -1.20245802,
+    -0.26036501,
+    4.68302202
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "element_pivot",
+    "role": "fixed_element_body",
+    "element": "Fire",
+    "center_world_m": [
+     -1.20245802,
+     -0.26036501,
+     4.68302202
+    ],
+    "measured_radius_from_globe_center_m": 1.37015726,
+    "ring_plane_offset_m": 0.26036501,
+    "mount_angle_deg": 206.633361,
+    "allowed_rotation_deg": 0.0,
+    "design_family": "shoe_tapered_arm_claw_setting"
+   }
+  },
+  {
+   "name": "MN5 | Element | Frost claw setting",
+   "type": "MESH",
+   "parent": "MN5 | Element | Frost | Fixed pivot",
+   "world_origin": [
+    1.20245802,
+    0.26036501,
+    3.47697711
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "claw_setting",
+    "role": "reusable_element_mount",
+    "setting_axis_world": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "collar_major_radius_m": 0.105,
+    "collar_tube_radius_m": 0.012,
+    "claw_count": 4,
+    "claw_tip_clearance_m": 0.004,
+    "clamp_clearance_m": 0.012,
+    "element": "Frost"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     1.05778122,
+     0.05236501,
+     3.33150864
+    ],
+    "max": [
+     1.34713483,
+     0.21446335,
+     3.62244558
+    ],
+    "size": [
+     0.28935361,
+     0.16209835,
+     0.29093695
+    ],
+    "center": [
+     1.20245802,
+     0.13341418,
+     3.47697711
+    ]
+   },
+   "dimensions_m": [
+    0.28935361,
+    0.16209835,
+    0.29093695
+   ],
+   "vertices": 1132,
+   "polygons": 1012,
+   "triangles": 2172,
+   "mesh_hash": "3fcba42bb400826e7bf19ce956b5730a5963338e58237fd3ccbf1bf29175333c"
+  },
+  {
+   "name": "MN5 | Element | Frost mineral body",
+   "type": "MESH",
+   "parent": "MN5 | Element | Frost | Fixed pivot",
+   "world_origin": [
+    1.20245802,
+    0.26036501,
+    3.47697711
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mineral_body",
+    "role": "elemental_identity",
+    "element": "Frost",
+    "center_world_m": [
+     1.20245802,
+     0.26036501,
+     3.47697711
+    ],
+    "approx_diameter_m": 0.37,
+    "nominal_diameter_m": 0.38,
+    "material": "MN5 | Frost quartz",
+    "faceted": true,
+    "emission_strength": 0.0
+   },
+   "materials": [
+    "MN5 | Frost quartz"
+   ],
+   "bbox": {
+    "min": [
+     1.01784873,
+     0.07833841,
+     3.29469514
+    ],
+    "max": [
+     1.39806414,
+     0.4423916,
+     3.65925908
+    ],
+    "size": [
+     0.38021541,
+     0.36405319,
+     0.36456394
+    ],
+    "center": [
+     1.20795643,
+     0.26036501,
+     3.47697711
+    ]
+   },
+   "dimensions_m": [
+    0.38021541,
+    0.36405319,
+    0.36456394
+   ],
+   "vertices": 162,
+   "polygons": 320,
+   "triangles": 320,
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Frost mount arm",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    1.20228636,
+    0.073,
+    3.47706318
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_arm",
+    "role": "reusable_element_mount",
+    "arm_length_m": 0.287765,
+    "root_world_m": [
+     1.20228636,
+     0.073,
+     3.47706318
+    ],
+    "end_world_m": [
+     1.10859931,
+     -0.19499999,
+     3.52404642
+    ],
+    "taper_m": [
+     0.026,
+     0.016
+    ],
+    "design_family": "shoe_tapered_arm_claw_setting",
+    "element": "Frost"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     1.08063543,
+     -0.22634275,
+     3.44357395
+    ],
+    "max": [
+     1.23443401,
+     0.08527164,
+     3.55054474
+    ],
+    "size": [
+     0.15379858,
+     0.31161439,
+     0.10697079
+    ],
+    "center": [
+     1.15753472,
+     -0.07053556,
+     3.49705935
+    ]
+   },
+   "dimensions_m": [
+    0.15379858,
+    0.31161439,
+    0.10697079
+   ],
+   "vertices": 80,
+   "polygons": 46,
+   "triangles": 148,
+   "mesh_hash": "2f630b0c2b25d25ea75b35020897b8eddf32cf78554b0eaa0cdd326e49fa7aa8"
+  },
+  {
+   "name": "MN5 | Element | Frost mount shoe",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    1.20228636,
+    0.043,
+    3.47706318
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_shoe",
+    "role": "reusable_element_mount",
+    "ring_face_world_y": 0.043,
+    "clamp_plate_m": [
+     0.13,
+     0.12,
+     0.016
+    ],
+    "ring_band_face_m": "prime_ring_near_face",
+    "element": "Frost"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     1.11728644,
+     0.043,
+     3.3942914
+    ],
+    "max": [
+     1.28728628,
+     0.073,
+     3.55983496
+    ],
+    "size": [
+     0.16999984,
+     0.03,
+     0.16554356
+    ],
+    "center": [
+     1.20228636,
+     0.058,
+     3.47706318
+    ]
+   },
+   "dimensions_m": [
+    0.16999984,
+    0.03,
+    0.16554356
+   ],
+   "vertices": 96,
+   "polygons": 56,
+   "triangles": 176,
+   "mesh_hash": "66a3d8deb679e8c8d2993ac32b014b3c6ab31adc561cf50bad67359e60df178c"
+  },
+  {
+   "name": "MN5 | Element | Frost | Fixed pivot",
+   "type": "EMPTY",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    1.20245802,
+    0.26036501,
+    3.47697711
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "element_pivot",
+    "role": "fixed_element_body",
+    "element": "Frost",
+    "center_world_m": [
+     1.20245802,
+     0.26036501,
+     3.47697711
+    ],
+    "measured_radius_from_globe_center_m": 1.37015758,
+    "ring_plane_offset_m": 0.26036501,
+    "mount_angle_deg": 26.633388,
+    "allowed_rotation_deg": 0.0,
+    "design_family": "shoe_tapered_arm_claw_setting"
+   }
+  },
+  {
+   "name": "MN5 | Element | Nature claw setting",
+   "type": "MESH",
+   "parent": "MN5 | Element | Nature | Fixed pivot",
+   "world_origin": [
+    -0.65175498,
+    0.62905002,
+    3.05197096
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "claw_setting",
+    "role": "reusable_element_mount",
+    "setting_axis_world": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "collar_major_radius_m": 0.105,
+    "collar_tube_radius_m": 0.012,
+    "claw_count": 4,
+    "claw_tip_clearance_m": 0.004,
+    "clamp_clearance_m": 0.012,
+    "element": "Nature"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.79643172,
+     0.42105001,
+     2.90650249
+    ],
+    "max": [
+     -0.50707823,
+     0.58314836,
+     3.19743943
+    ],
+    "size": [
+     0.28935349,
+     0.16209835,
+     0.29093695
+    ],
+    "center": [
+     -0.65175498,
+     0.50209916,
+     3.05197096
+    ]
+   },
+   "dimensions_m": [
+    0.28935349,
+    0.16209835,
+    0.29093695
+   ],
+   "vertices": 1132,
+   "polygons": 1012,
+   "triangles": 2172,
+   "mesh_hash": "3fcba42bb400826e7bf19ce956b5730a5963338e58237fd3ccbf1bf29175333c"
+  },
+  {
+   "name": "MN5 | Element | Nature mineral body",
+   "type": "MESH",
+   "parent": "MN5 | Element | Nature | Fixed pivot",
+   "world_origin": [
+    -0.65175498,
+    0.62905002,
+    3.05197096
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mineral_body",
+    "role": "elemental_identity",
+    "element": "Nature",
+    "center_world_m": [
+     -0.65175498,
+     0.62905002,
+     3.05197096
+    ],
+    "approx_diameter_m": 0.3774,
+    "nominal_diameter_m": 0.38,
+    "material": "MN5 | Nature jade",
+    "faceted": true,
+    "emission_strength": 0.0
+   },
+   "materials": [
+    "MN5 | Nature jade"
+   ],
+   "bbox": {
+    "min": [
+     -0.83697188,
+     0.44382131,
+     2.8582058
+    ],
+    "max": [
+     -0.46653807,
+     0.81427872,
+     3.23253322
+    ],
+    "size": [
+     0.37043381,
+     0.37045741,
+     0.37432742
+    ],
+    "center": [
+     -0.65175498,
+     0.62905002,
+     3.04536963
+    ]
+   },
+   "dimensions_m": [
+    0.37043381,
+    0.37045741,
+    0.37432742
+   ],
+   "vertices": 162,
+   "polygons": 320,
+   "triangles": 320,
+   "mesh_hash": "092c9a8ed74dbc885dcb5e7468d0b302bc069240188976ae3ecc774a24ad8af6"
+  },
+  {
+   "name": "MN5 | Element | Nature mount arm",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -0.72017336,
+    0.073,
+    2.94405317
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_arm",
+    "role": "reusable_element_mount",
+    "arm_length_m": 0.354979,
+    "root_world_m": [
+     -0.72017336,
+     0.073,
+     2.94405317
+    ],
+    "end_world_m": [
+     -0.59553325,
+     -0.19499999,
+     3.14065075
+    ],
+    "taper_m": [
+     0.026,
+     0.016
+    ],
+    "design_family": "shoe_tapered_arm_claw_setting",
+    "element": "Nature"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.75200862,
+     -0.23085071,
+     2.91579819
+    ],
+    "max": [
+     -0.56720936,
+     0.09510089,
+     3.175143
+    ],
+    "size": [
+     0.18479925,
+     0.32595161,
+     0.25934482
+    ],
+    "center": [
+     -0.65960896,
+     -0.06787491,
+     3.04547071
+    ]
+   },
+   "dimensions_m": [
+    0.18479925,
+    0.32595161,
+    0.25934482
+   ],
+   "vertices": 80,
+   "polygons": 46,
+   "triangles": 148,
+   "mesh_hash": "2d966648e3f1b1f7c7fce276710f6b523b9fa80624efcb9cc1ceaca88631d4b6"
+  },
+  {
+   "name": "MN5 | Element | Nature mount shoe",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -0.72017336,
+    0.043,
+    2.94405317
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "mount_shoe",
+    "role": "reusable_element_mount",
+    "ring_face_world_y": 0.043,
+    "clamp_plate_m": [
+     0.13,
+     0.12,
+     0.016
+    ],
+    "ring_band_face_m": "prime_ring_near_face",
+    "element": "Nature"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.80565149,
+     0.043,
+     2.85702944
+    ],
+    "max": [
+     -0.63469523,
+     0.073,
+     3.03107691
+    ],
+    "size": [
+     0.17095625,
+     0.03,
+     0.17404747
+    ],
+    "center": [
+     -0.72017336,
+     0.058,
+     2.94405317
+    ]
+   },
+   "dimensions_m": [
+    0.17095625,
+    0.03,
+    0.17404747
+   ],
+   "vertices": 96,
+   "polygons": 56,
+   "triangles": 176,
+   "mesh_hash": "f64d7e37be12fe98aa19c24953fbe579a03de389e1bb4c41bc250338a12b077b"
+  },
+  {
+   "name": "MN5 | Element | Nature | Fixed pivot",
+   "type": "EMPTY",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -0.65175498,
+    0.62905002,
+    3.05197096
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "element_pivot",
+    "role": "fixed_element_body",
+    "element": "Nature",
+    "center_world_m": [
+     -0.65175498,
+     0.62905002,
+     3.05197096
+    ],
+    "measured_radius_from_globe_center_m": 1.37015764,
+    "ring_plane_offset_m": 0.62905002,
+    "mount_angle_deg": 122.374086,
+    "allowed_rotation_deg": 0.0,
+    "design_family": "shoe_tapered_arm_claw_setting"
+   }
+  },
+  {
+   "name": "MN5 | Guide | Ecliptic roller brackets",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_guide_bracket",
+    "role": "ring_support",
+    "inner_ring_outer_radius_m": 1.284,
+    "inner_ring_half_thickness_m": 0.035,
+    "roller_radius_m": 0.014,
+    "roller_width_m": 0.03,
+    "radial_clearance_m": 0.0015,
+    "fork_plate_offset_m": 0.041,
+    "fork_count": 4
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.32809234,
+     -0.04976747,
+     3.87187934
+    ],
+    "max": [
+     1.32809234,
+     0.04976743,
+     4.28812027
+    ],
+    "size": [
+     2.65618467,
+     0.0995349,
+     0.41624093
+    ],
+    "center": [
+     0.0,
+     -2e-08,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.65618467,
+    0.0995349,
+    0.41624093
+   ],
+   "vertices": 404,
+   "polygons": 362,
+   "triangles": 768,
+   "mesh_hash": "de76bac0d1cbdff3dd5ef492e8ea64c5df72dd9ff1057e16dd5662ce0ba7fba3"
+  },
+  {
+   "name": "MN5 | Guide | Ecliptic roller wheel A",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    1.2901547,
+    0.0,
+    3.92443323
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_guide_wheel",
+    "role": "idler_roller",
+    "radius_m": 0.014,
+    "width_m": 0.03,
+    "rotation_axis": "LOCAL_Z",
+    "allowed_rotation_deg": 360.0,
+    "axle_clearance_m": 0.0005
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     1.27467215,
+     -0.01958094,
+     3.90442753
+    ],
+    "max": [
+     1.30563724,
+     0.01958094,
+     3.94443893
+    ],
+    "size": [
+     0.03096509,
+     0.03916188,
+     0.04001141
+    ],
+    "center": [
+     1.2901547,
+     0.0,
+     3.92443323
+    ]
+   },
+   "dimensions_m": [
+    0.03096509,
+    0.03916188,
+    0.04001141
+   ],
+   "vertices": 96,
+   "polygons": 96,
+   "triangles": 192,
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Guide | Ecliptic roller wheel B",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -1.2901547,
+    0.0,
+    4.23556662
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_guide_wheel",
+    "role": "idler_roller",
+    "radius_m": 0.014,
+    "width_m": 0.03,
+    "rotation_axis": "LOCAL_Z",
+    "allowed_rotation_deg": 360.0,
+    "axle_clearance_m": 0.0005
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -1.30563724,
+     -0.01958094,
+     4.21556091
+    ],
+    "max": [
+     -1.27467215,
+     0.01958094,
+     4.25557232
+    ],
+    "size": [
+     0.03096509,
+     0.03916188,
+     0.04001141
+    ],
+    "center": [
+     -1.2901547,
+     0.0,
+     4.23556662
+    ]
+   },
+   "dimensions_m": [
+    0.03096509,
+    0.03916188,
+    0.04001141
+   ],
+   "vertices": 96,
+   "polygons": 96,
+   "triangles": 192,
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Guide | Oblique roller brackets",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_guide_bracket",
+    "role": "ring_support",
+    "inner_ring_outer_radius_m": 1.154,
+    "inner_ring_half_thickness_m": 0.031,
+    "roller_radius_m": 0.014,
+    "roller_width_m": 0.03,
+    "radial_clearance_m": 0.0015,
+    "fork_plate_offset_m": 0.037,
+    "fork_count": 4
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.67441171,
+     -0.05616479,
+     2.92523122
+    ],
+    "max": [
+     0.67441171,
+     0.05616479,
+     5.23476839
+    ],
+    "size": [
+     1.34882343,
+     0.11232959,
+     2.30953717
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    1.34882343,
+    0.11232959,
+    2.30953717
+   ],
+   "vertices": 408,
+   "polygons": 368,
+   "triangles": 776,
+   "mesh_hash": "93daa9d4df4cd5c6fccad2cbe9e306c4086aa4eb0c8d2e96fd2f3ec1d2537d50"
+  },
+  {
+   "name": "MN5 | Guide | Oblique roller wheel A",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.58475083,
+    0.0,
+    3.06718349
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_guide_wheel",
+    "role": "idler_roller",
+    "radius_m": 0.014,
+    "width_m": 0.03,
+    "rotation_axis": "LOCAL_Z",
+    "allowed_rotation_deg": 360.0,
+    "axle_clearance_m": 0.0005
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     0.56574672,
+     -0.01989448,
+     3.05005598
+    ],
+    "max": [
+     0.60375494,
+     0.01989448,
+     3.08431101
+    ],
+    "size": [
+     0.03800821,
+     0.03978895,
+     0.03425503
+    ],
+    "center": [
+     0.58475083,
+     0.0,
+     3.06718349
+    ]
+   },
+   "dimensions_m": [
+    0.03800821,
+    0.03978895,
+    0.03425503
+   ],
+   "vertices": 96,
+   "polygons": 96,
+   "triangles": 192,
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Guide | Oblique roller wheel B",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    -0.58475083,
+    0.0,
+    5.09281635
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_guide_wheel",
+    "role": "idler_roller",
+    "radius_m": 0.014,
+    "width_m": 0.03,
+    "rotation_axis": "LOCAL_Z",
+    "allowed_rotation_deg": 360.0,
+    "axle_clearance_m": 0.0005
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -0.60375494,
+     -0.01989448,
+     5.07568884
+    ],
+    "max": [
+     -0.56574672,
+     0.01989448,
+     5.10994387
+    ],
+    "size": [
+     0.03800821,
+     0.03978895,
+     0.03425503
+    ],
+    "center": [
+     -0.58475083,
+     0.0,
+     5.09281635
+    ]
+   },
+   "dimensions_m": [
+    0.03800821,
+    0.03978895,
+    0.03425503
+   ],
+   "vertices": 96,
+   "polygons": 96,
+   "triangles": 192,
+   "mesh_hash": "95bcd3ab288e01a610690ea7e98a60bee7994f0da4afe7e31819a2fa1d2be7ba"
+  },
+  {
+   "name": "MN5 | Pivot | Ecliptic ring",
+   "type": "EMPTY",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "role": "ring_rotation_pivot",
+    "rotation_axis": "LOCAL_Z",
+    "world_center_m": [
+     0.0,
+     0.0,
+     4.07999992
+    ],
+    "plane_normal_world": [
+     -0.10388904,
+     0.49688017,
+     -0.86157829
+    ],
+    "fixed": false,
+    "allowed_rotation_deg": 360.0
+   }
+  },
+  {
+   "name": "MN5 | Pivot | Oblique ring",
+   "type": "EMPTY",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "role": "ring_rotation_pivot",
+    "rotation_axis": "LOCAL_Z",
+    "world_center_m": [
+     0.0,
+     0.0,
+     4.07999992
+    ],
+    "plane_normal_world": [
+     -0.41985694,
+     -0.8746199,
+     -0.24240497
+    ],
+    "fixed": false,
+    "allowed_rotation_deg": 360.0
+   }
+  },
+  {
+   "name": "MN5 | Pivot | Prime ring (fixed)",
+   "type": "EMPTY",
+   "parent": "Armillary | origin",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "role": "ring_rotation_pivot",
+    "rotation_axis": "LOCAL_Z",
+    "world_center_m": [
+     0.0,
+     0.0,
+     4.07999992
+    ],
+    "plane_normal_world": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "fixed": true,
+    "allowed_rotation_deg": 0.0
+   }
+  },
+  {
+   "name": "MN5 | Ring | Ecliptic band",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Ecliptic ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_band",
+    "role": "structural_ring",
+    "inner_radius_m": 1.206,
+    "outer_radius_m": 1.284,
+    "axial_half_thickness_m": 0.035,
+    "material_family": "antique_brass_aged_bronze"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.28068829,
+     -1.13147688,
+     3.39816117
+    ],
+    "max": [
+     1.28068829,
+     1.13147688,
+     4.76183844
+    ],
+    "size": [
+     2.56137657,
+     2.26295376,
+     1.36367726
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.56137657,
+    2.26295376,
+    1.36367726
+   ],
+   "vertices": 1920,
+   "polygons": 1920,
+   "triangles": 3840,
+   "mesh_hash": "483dabf7fe23751618f61874f9a7e5d9100ec56d0170a5c4506631b990d9651c"
+  },
+  {
+   "name": "MN5 | Ring | Ecliptic face keys",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Ecliptic ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_face_keys",
+    "angles_deg": [
+     0.0,
+     30.0,
+     60.0,
+     90.0,
+     120.0,
+     150.0,
+     180.0,
+     210.0,
+     240.0,
+     270.0,
+     300.0,
+     330.0
+    ]
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -1.26854551,
+     -1.11963761,
+     3.41375732
+    ],
+    "max": [
+     1.26854551,
+     1.11963761,
+     4.74624252
+    ],
+    "size": [
+     2.53709102,
+     2.23927522,
+     1.3324852
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.53709102,
+    2.23927522,
+    1.3324852
+   ],
+   "vertices": 192,
+   "polygons": 144,
+   "triangles": 288,
+   "mesh_hash": "9a7b5c49dda4fff65c7f99bd125e510840e9a5da8c01f93ee96db164e8570577"
+  },
+  {
+   "name": "MN5 | Ring | Ecliptic graduations",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Ecliptic ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_graduations",
+    "nominal_divisions": 96,
+    "divisions": 96,
+    "skip_ranges_deg": []
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -1.25600922,
+     -1.10891092,
+     3.41316462
+    ],
+    "max": [
+     1.25600922,
+     1.10891092,
+     4.74683523
+    ],
+    "size": [
+     2.51201844,
+     2.21782184,
+     1.33367062
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.51201844,
+    2.21782184,
+    1.33367062
+   ],
+   "vertices": 1536,
+   "polygons": 1152,
+   "triangles": 2304,
+   "mesh_hash": "ff2c10ec343a9d86bd350c1aa7bfa2213d008c87b789607a8a1be245faaf98c6"
+  },
+  {
+   "name": "MN5 | Ring | Oblique band",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Oblique ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_band",
+    "role": "structural_ring",
+    "inner_radius_m": 1.086,
+    "outer_radius_m": 1.154,
+    "axial_half_thickness_m": 0.031,
+    "material_family": "antique_brass_aged_bronze"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.06037474,
+     -0.58657455,
+     2.95290518
+    ],
+    "max": [
+     1.06037474,
+     0.58657455,
+     5.20709467
+    ],
+    "size": [
+     2.12074947,
+     1.17314911,
+     2.25418949
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.12074947,
+    1.17314911,
+    2.25418949
+   ],
+   "vertices": 1920,
+   "polygons": 1920,
+   "triangles": 3840,
+   "mesh_hash": "629dfe858db253ce4fdb6c11d0223bc049fca717e193d22791a5c3c02c1717fa"
+  },
+  {
+   "name": "MN5 | Ring | Oblique face keys",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Oblique ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_face_keys",
+    "angles_deg": [
+     0.0,
+     30.0,
+     60.0,
+     90.0,
+     120.0,
+     150.0,
+     180.0,
+     210.0,
+     240.0,
+     270.0,
+     300.0,
+     330.0
+    ]
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -1.05318189,
+     -0.58119863,
+     2.96472192
+    ],
+    "max": [
+     1.05318189,
+     0.58119863,
+     5.19527817
+    ],
+    "size": [
+     2.10636377,
+     1.16239727,
+     2.23055625
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.10636377,
+    1.16239727,
+    2.23055625
+   ],
+   "vertices": 192,
+   "polygons": 144,
+   "triangles": 288,
+   "mesh_hash": "d510ae056858d680a76f944d8fd0f4e506718fc4c3d8badc405b2cdcfa409dbe"
+  },
+  {
+   "name": "MN5 | Ring | Oblique graduations",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Oblique ring",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_graduations",
+    "nominal_divisions": 96,
+    "divisions": 96,
+    "skip_ranges_deg": []
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -1.04141712,
+     -0.57450181,
+     2.97264791
+    ],
+    "max": [
+     1.04141712,
+     0.57450181,
+     5.18735218
+    ],
+    "size": [
+     2.08283424,
+     1.14900362,
+     2.21470428
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.08283424,
+    1.14900362,
+    2.21470428
+   ],
+   "vertices": 1536,
+   "polygons": 1152,
+   "triangles": 2304,
+   "mesh_hash": "4800308e876611e6133b2d5a357ec691c9002833247dd308327b43b067f841b0"
+  },
+  {
+   "name": "MN5 | Ring | Prime band",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_band",
+    "role": "structural_ring",
+    "inner_radius_m": 1.325,
+    "outer_radius_m": 1.415,
+    "axial_half_thickness_m": 0.0428,
+    "material_family": "antique_brass_aged_bronze",
+    "bottom_trim_world_z_m": 2.78,
+    "trim_note": "horizontal seat cut for the bearing yoke"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.41499996,
+     -0.04280043,
+     2.78000021
+    ],
+    "max": [
+     1.41499996,
+     0.0428004,
+     5.49499989
+    ],
+    "size": [
+     2.82999992,
+     0.08560082,
+     2.71499968
+    ],
+    "center": [
+     0.0,
+     -2e-08,
+     4.13749981
+    ]
+   },
+   "dimensions_m": [
+    2.82999992,
+    0.08560082,
+    2.71499968
+   ],
+   "vertices": 2124,
+   "polygons": 2100,
+   "triangles": 4244,
+   "mesh_hash": "4ef9f42d3316598963b5ecc27043db64c94dd0de09b8e5eae5d218383810a9cf"
+  },
+  {
+   "name": "MN5 | Ring | Prime face keys",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_face_keys",
+    "angles_deg": [
+     0.0,
+     45.0,
+     135.0,
+     180.0,
+     225.0,
+     315.0
+    ]
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -1.39700007,
+     -0.03880031,
+     3.07378697
+    ],
+    "max": [
+     1.39700007,
+     0.03880031,
+     5.08621311
+    ],
+    "size": [
+     2.79400015,
+     0.07760061,
+     2.01242614
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.79400015,
+    0.07760061,
+    2.01242614
+   ],
+   "vertices": 96,
+   "polygons": 72,
+   "triangles": 144,
+   "mesh_hash": "2631d37f85432733d67321cbd8974da42acea5e2807f26be0f28e184f9036a59"
+  },
+  {
+   "name": "MN5 | Ring | Prime graduations",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_graduations",
+    "nominal_divisions": 96,
+    "divisions": 53,
+    "skip_ranges_deg": "[<bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>, <bpy id property array [2]>]"
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -1.3728838,
+     -0.03780042,
+     2.79974079
+    ],
+    "max": [
+     1.3728838,
+     0.03780039,
+     5.46449995
+    ],
+    "size": [
+     2.74576759,
+     0.0756008,
+     2.66475916
+    ],
+    "center": [
+     0.0,
+     -2e-08,
+     4.13212013
+    ]
+   },
+   "dimensions_m": [
+    2.74576759,
+    0.0756008,
+    2.66475916
+   ],
+   "vertices": 848,
+   "polygons": 636,
+   "triangles": 1272,
+   "mesh_hash": "1d70ca9148652c5573459af5998bd646623d2f7e0d2bd558b43800639cd4d169"
+  },
+  {
+   "name": "MN5 | Ring | Prime outer keys",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    4.07999992
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "ring_outer_keys",
+    "angles_deg": [
+     0.0,
+     180.0
+    ]
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -1.41500008,
+     -0.04750001,
+     4.03399992
+    ],
+    "max": [
+     1.41500008,
+     0.04750001,
+     4.12599993
+    ],
+    "size": [
+     2.83000016,
+     0.09500003,
+     0.09200001
+    ],
+    "center": [
+     0.0,
+     0.0,
+     4.07999992
+    ]
+   },
+   "dimensions_m": [
+    2.83000016,
+    0.09500003,
+    0.09200001
+   ],
+   "vertices": 32,
+   "polygons": 24,
+   "triangles": 48,
+   "mesh_hash": "f0e3df106ef638fd1ede6ba58b281ddcce8ecadb1d55b2f95165159ebc02ae2d"
+  },
+  {
+   "name": "MN5 | Spindle | North trunnion",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    5.02400017
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "north_polar_trunnion",
+    "role": "fixed_polar_axle",
+    "radius_m": 0.055,
+    "length_m": 0.386,
+    "z_range_m": [
+     5.024,
+     5.41
+    ],
+    "fitting_bore_m": 0.0602,
+    "radial_clearance_m": 0.0052,
+    "collar": true
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -0.075,
+     -0.075,
+     5.02400017
+    ],
+    "max": [
+     0.075,
+     0.075,
+     5.41000032
+    ],
+    "size": [
+     0.15000001,
+     0.15000001,
+     0.38600016
+    ],
+    "center": [
+     0.0,
+     0.0,
+     5.21700001
+    ]
+   },
+   "dimensions_m": [
+    0.15000001,
+    0.15000001,
+    0.38600016
+   ],
+   "vertices": 576,
+   "polygons": 546,
+   "triangles": 1148,
+   "mesh_hash": "86a504909b678143b4badcd40b2b9bbbd30510b5a82b36602d497cdb467fd1b1"
+  },
+  {
+   "name": "MN5 | Spindle | South trunnion",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    3.0
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "south_polar_trunnion",
+    "role": "fixed_polar_axle",
+    "radius_m": 0.055,
+    "length_m": 0.136,
+    "z_range_m": [
+     3.0,
+     3.136
+    ],
+    "fitting_bore_m": 0.0602,
+    "radial_clearance_m": 0.0052,
+    "collar": false
+   },
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -0.055,
+     -0.055,
+     3.0
+    ],
+    "max": [
+     0.055,
+     0.055,
+     3.13599992
+    ],
+    "size": [
+     0.11,
+     0.11,
+     0.13599992
+    ],
+    "center": [
+     0.0,
+     0.0,
+     3.06799984
+    ]
+   },
+   "dimensions_m": [
+    0.11,
+    0.11,
+    0.13599992
+   ],
+   "vertices": 192,
+   "polygons": 162,
+   "triangles": 380,
+   "mesh_hash": "b033cb080ad6d13e131d99baf5b716e4986882bb073194de4076c976d92db63a"
+  },
+  {
+   "name": "MN5 | Support | Bearing yoke",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    2.76999998
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "bearing_yoke",
+    "role": "primary_ring_bottom_support",
+    "yoke_z_m": 2.77,
+    "ring_trim_z_m": 2.78,
+    "shoe_centers_m": [
+     -0.42,
+     0.42
+    ],
+    "existing_interface": "central tapered column"
+   },
+   "materials": [
+    "MN | Aged bronze",
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -0.58500004,
+     -0.192,
+     2.72033119
+    ],
+    "max": [
+     0.58500004,
+     0.192,
+     2.8599999
+    ],
+    "size": [
+     1.17000008,
+     0.384,
+     0.1396687
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.79016542
+    ]
+   },
+   "dimensions_m": [
+    1.17000008,
+    0.384,
+    0.1396687
+   ],
+   "vertices": 1488,
+   "polygons": 1392,
+   "triangles": 2928,
+   "mesh_hash": "6716a355db4f9158ccc8605806fc9e88c4d5a68aede4f1e1f7c656c1860e3610"
+  },
+  {
+   "name": "MN5 | Support | Central tapered column",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    2.72799993
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "central_support_column",
+    "role": "fixed_support",
+    "base_z_m": 2.728,
+    "top_z_m": 3.0,
+    "height_m": 0.272,
+    "taper_base_radius_m": 0.17,
+    "taper_top_radius_m": 0.096
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.186,
+     -0.186,
+     2.72799993
+    ],
+    "max": [
+     0.186,
+     0.186,
+     3.0
+    ],
+    "size": [
+     0.37200001,
+     0.37200001,
+     0.27200007
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.86399984
+    ]
+   },
+   "dimensions_m": [
+    0.37200001,
+    0.37200001,
+    0.27200007
+   ],
+   "vertices": 1386,
+   "polygons": 1392,
+   "triangles": 2768,
+   "mesh_hash": "d7256521dee2d06ecfac5b6fe94ea777d53894cb1d0ee2c94f613027f5868b39"
+  },
+  {
+   "name": "MN5 | Support | Lower polar bearing",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    2.96000004
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "lower_polar_bearing",
+    "role": "fixed_trunnion_bearing",
+    "bore_radius_m": 0.058,
+    "bearing_z_range_m": [
+     2.96,
+     3.04
+    ]
+   },
+   "materials": [
+    "MN | Aged bronze",
+    "MN | Antique brass"
+   ],
+   "bbox": {
+    "min": [
+     -0.12800001,
+     -0.12800001,
+     2.96000004
+    ],
+    "max": [
+     0.12800001,
+     0.12800001,
+     3.04200006
+    ],
+    "size": [
+     0.25600001,
+     0.25600001,
+     0.08200002
+    ],
+    "center": [
+     0.0,
+     0.0,
+     3.00099993
+    ]
+   },
+   "dimensions_m": [
+    0.25600001,
+    0.25600001,
+    0.08200002
+   ],
+   "vertices": 1536,
+   "polygons": 1536,
+   "triangles": 3072,
+   "mesh_hash": "948bd8a37984cd7f946fd52bb53d351fe58fa17ce26ed95448e81124a4fd8b89"
+  },
+  {
+   "name": "MN5 | Support | North polar seat",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    5.04199982
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "north_polar_seat",
+    "role": "fixed_thrust_seat",
+    "bore_radius_m": 0.058,
+    "axial_gap_to_fitting_m": 0.002
+   },
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.10455538,
+     -0.10455538,
+     5.04199982
+    ],
+    "max": [
+     0.10455538,
+     0.10455538,
+     5.0999999
+    ],
+    "size": [
+     0.20911075,
+     0.20911075,
+     0.05800009
+    ],
+    "center": [
+     0.0,
+     0.0,
+     5.0710001
+    ]
+   },
+   "dimensions_m": [
+    0.20911075,
+    0.20911075,
+    0.05800009
+   ],
+   "vertices": 768,
+   "polygons": 768,
+   "triangles": 1536,
+   "mesh_hash": "5f3a5414ca7133e793176814712196a8c71535e13faf77a5d84ca15495f66c10"
+  },
+  {
+   "name": "MN5 | Support | Pedestal bearing adapter",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    2.71000004
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "pedestal_bearing_adapter",
+    "role": "fixed_support",
+    "seat_z_m": 2.71,
+    "seat_radius_m": 0.185,
+    "existing_interface": "Pedestal | Bearing hub cap"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.185,
+     -0.185,
+     2.71000004
+    ],
+    "max": [
+     0.185,
+     0.185,
+     2.72799993
+    ],
+    "size": [
+     0.37,
+     0.37,
+     0.01799989
+    ],
+    "center": [
+     0.0,
+     0.0,
+     2.71899986
+    ]
+   },
+   "dimensions_m": [
+    0.37,
+    0.37,
+    0.01799989
+   ],
+   "vertices": 1600,
+   "polygons": 1600,
+   "triangles": 3200,
+   "mesh_hash": "e9775fb6dc481456b90efd28b223d8aca76300941c4875af4e559477e248be42"
+  },
+  {
+   "name": "MN5 | Support | South polar seat",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    3.05999994
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "south_polar_seat",
+    "role": "fixed_thrust_seat",
+    "bore_radius_m": 0.058,
+    "axial_gap_to_fitting_m": 0.002
+   },
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.10455538,
+     -0.10455538,
+     3.05999994
+    ],
+    "max": [
+     0.10455538,
+     0.10455538,
+     3.11800003
+    ],
+    "size": [
+     0.20911075,
+     0.20911075,
+     0.05800009
+    ],
+    "center": [
+     0.0,
+     0.0,
+     3.08899999
+    ]
+   },
+   "dimensions_m": [
+    0.20911075,
+    0.20911075,
+    0.05800009
+   ],
+   "vertices": 768,
+   "polygons": 768,
+   "triangles": 1536,
+   "mesh_hash": "57b63b1e9bd5ad11cb85ed9569262883ee9587c14ad4d9bc6b14c2f5188f99d0"
+  },
+  {
+   "name": "MN5 | Support | Upper bearing bridge",
+   "type": "MESH",
+   "parent": "MN5 | Pivot | Prime ring (fixed)",
+   "world_origin": [
+    0.0,
+    0.0,
+    5.36000013
+   ],
+   "custom_properties": {
+    "stage": 5,
+    "part": "upper_bearing_bridge",
+    "role": "primary_ring_top_support",
+    "bridge_z_m": 5.36,
+    "saddle_z_range_m": [
+     5.43,
+     5.495
+    ],
+    "saddle_span_m": 0.28,
+    "strap_spacing_m": 0.144,
+    "bearing_bore_m": 0.058,
+    "existing_interface": "Globe | North polar fitting"
+   },
+   "materials": [
+    "MN | Antique brass",
+    "MN | Aged bronze"
+   ],
+   "bbox": {
+    "min": [
+     -0.14,
+     -0.122,
+     5.31400013
+    ],
+    "max": [
+     0.14,
+     0.122,
+     5.48900032
+    ],
+    "size": [
+     0.28,
+     0.244,
+     0.17500019
+    ],
+    "center": [
+     0.0,
+     0.0,
+     5.40150023
+    ]
+   },
+   "dimensions_m": [
+    0.28,
+    0.244,
+    0.17500019
+   ],
+   "vertices": 1992,
+   "polygons": 1950,
+   "triangles": 3948,
+   "mesh_hash": "f88aa769c7bf3da89554557c8e745eb96249866438e5ea872d47218212e310af"
+  }
+ ],
+ "reusable_families": [
+  {
+   "name": "shoe_tapered_arm_claw_setting",
+   "applies_to": [
+    "Fire",
+    "Frost",
+    "Nature",
+    "Arcane"
+   ],
+   "parts": [
+    "mount shoe",
+    "mount arm",
+    "claw setting",
+    "mineral body"
+   ],
+   "mounting_interface": "fixed prime ring band, near face"
+  }
+ ],
+ "interfaces": [
+  {
+   "name": "pedestal_to_support",
+   "fixed_part": "Pedestal | Bearing hub cap",
+   "new_part": "MN5 | Support | Pedestal bearing adapter",
+   "interface_z_m": 2.71,
+   "type": "flat seat"
+  },
+  {
+   "name": "south_polar_bearing",
+   "fixed_part": "Globe | South polar fitting",
+   "new_part": "MN5 | Spindle | South trunnion",
+   "interface_z_m": [
+    3.12,
+    3.136
+   ],
+   "type": "bore fit, radial clearance 0.0052 m"
+  },
+  {
+   "name": "north_polar_bearing",
+   "fixed_part": "Globe | North polar fitting",
+   "new_part": "MN5 | Spindle | North trunnion",
+   "interface_z_m": [
+    5.024,
+    5.04
+   ],
+   "type": "bore fit, radial clearance 0.0052 m"
+  },
+  {
+   "name": "prime_ring_bottom",
+   "fixed_part": "MN5 | Support | Bearing yoke",
+   "new_part": "MN5 | Ring | Prime band",
+   "interface_z_m": 2.78,
+   "type": "trimmed ring end in shoe cup"
+  },
+  {
+   "name": "prime_ring_top",
+   "fixed_part": "MN5 | Support | Upper bearing bridge",
+   "new_part": "MN5 | Ring | Prime band",
+   "interface_z_m": [
+    5.431,
+    5.489
+   ],
+   "type": "saddle clamp over band crown"
+  }
+ ],
+ "measurements_file": "review/stage5/measurements.json"
+}

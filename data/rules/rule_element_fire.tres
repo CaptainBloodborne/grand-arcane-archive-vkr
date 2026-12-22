@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ShelfRule" format=3]
+
+[ext_resource type="Script" path="res://scripts/shelf_rule.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+property = 1
+value = 1
+custom_label = "Flame Altar"

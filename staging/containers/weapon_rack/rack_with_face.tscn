@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://d2he7q42rm8we"]
+
+[ext_resource type="PackedScene" path="res://staging/containers/weapon_rack/weapon_rack_playable.tscn" id="rack"]
+[ext_resource type="Script" path="res://staging/containers/weapon_rack/rack_face.gd" id="face"]
+
+[node name="WeaponRack" instance=ExtResource("rack")]
+
+[node name="Sign" parent="." index="4"]
+position = Vector3(0, 1.732, 0.1565)
+script = ExtResource("face")

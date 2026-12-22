@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://c23v5mx6farkg"]
+
+[ext_resource type="PackedScene" path="res://assets/production/containers/apothecary_190/cabinet.glb" id="model"]
+[ext_resource type="FontFile" path="res://assets/production/containers/apothecary_190/LiberationSerif-Bold.ttf" id="font"]
+[ext_resource type="Script" path="res://scripts/apothecary_plaques.gd" id="ink"]
+[ext_resource type="Script" path="res://scripts/shelf.gd" id="shelf"]
+[ext_resource type="PackedScene" path="res://scenes/slot.tscn" id="slot"]
+[ext_resource type="Resource" path="res://data/rules/rule_potion.tres" id="rule"]
+
+[sub_resource type="BoxShape3D" id="Base"]
+size = Vector3(1.25, 0.64, 0.4)
+
+[sub_resource type="BoxShape3D" id="Back"]
+size = Vector3(1.05, 0.935, 0.03)
+
+[sub_resource type="BoxShape3D" id="Left"]
+size = Vector3(0.085, 0.935, 0.36)
+
+[sub_resource type="BoxShape3D" id="Middle"]
+size = Vector3(1.05, 0.025, 0.339)
+
+[sub_resource type="BoxShape3D" id="Lintel"]
+size = Vector3(1.19, 0.056, 0.37)
+
+[node name="Apothecary" type="Node3D"]
+script = ExtResource("shelf")
+rule = ExtResource("rule")
+slot_size = 0
+
+[node name="Cabinet" parent="." instance=ExtResource("model")]
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="Base" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 0.32, 0)
+shape = SubResource("Base")
+
+[node name="Back" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 1.1075, -0.173)
+shape = SubResource("Back")
+
+[node name="Left" type="CollisionShape3D" parent="Structure"]
+position = Vector3(-0.5675, 1.1075, 0)
+shape = SubResource("Left")
+
+[node name="Right" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0.5675, 1.1075, 0)
+shape = SubResource("Left")
+
+[node name="Middle" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 0.9475, 0.0115)
+shape = SubResource("Middle")
+
+[node name="Top" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 1.2675, 0.0115)
+shape = SubResource("Middle")
+
+[node name="Lintel" type="CollisionShape3D" parent="Structure"]
+position = Vector3(0, 1.603, -0.004)
+shape = SubResource("Lintel")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot1" parent="Slots" instance=ExtResource("slot")]
+position = Vector3(0, 0.64, 0.08)
+size_class = 0
+
+[node name="Slot2" parent="Slots" instance=ExtResource("slot")]
+position = Vector3(0, 0.96, 0.08)
+size_class = 0
+
+[node name="Slot3" parent="Slots" instance=ExtResource("slot")]
+position = Vector3(0, 1.28, 0.08)
+size_class = 0
+
+[node name="PlacementMarkers" type="Node3D" parent="."]
+
+[node name="Bottom1" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(-0.42, 0.64, 0.08)
+
+[node name="Bottom2" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(-0.21, 0.64, 0.08)
+
+[node name="Bottom3" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0, 0.64, 0.08)
+
+[node name="Bottom4" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0.21, 0.64, 0.08)
+
+[node name="Bottom5" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0.42, 0.64, 0.08)
+
+[node name="Middle1" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(-0.42, 0.96, 0.08)
+
+[node name="Middle2" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(-0.21, 0.96, 0.08)
+
+[node name="Middle3" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0, 0.96, 0.08)
+
+[node name="Middle4" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0.21, 0.96, 0.08)
+
+[node name="Middle5" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0.42, 0.96, 0.08)
+
+[node name="Top1" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(-0.42, 1.28, 0.08)
+
+[node name="Top2" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(-0.21, 1.28, 0.08)
+
+[node name="Top3" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0, 1.28, 0.08)
+
+[node name="Top4" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0.21, 1.28, 0.08)
+
+[node name="Top5" type="Marker3D" parent="PlacementMarkers"]
+position = Vector3(0.42, 1.28, 0.08)
+
+[node name="BottomLegend" type="Label3D" parent="."]
+position = Vector3(0, 0.618, 0.1932)
+pixel_size = 0.00033
+modulate = Color(0.22353, 0.10588, 0.06275, 1)
+font = ExtResource("font")
+font_size = 90
+outline_size = 0
+text = "Potion"
+
+[node name="TopLegend" type="Label3D" parent="."]
+position = Vector3(0, 1.258, 0.1932)
+pixel_size = 0.00033
+modulate = Color(0.22353, 0.10588, 0.06275, 1)
+font = ExtResource("font")
+font_size = 90
+outline_size = 0
+text = "Potion"
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 0.938, 0.1932)
+pixel_size = 0.00033
+modulate = Color(0.22353, 0.10588, 0.06275, 1)
+font = ExtResource("font")
+font_size = 90
+outline_size = 0
+text = "Potion"
+script = ExtResource("ink")

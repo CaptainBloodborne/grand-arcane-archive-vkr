@@ -1,0 +1,19 @@
+{
+  "triangles": 143930,
+  "vertices": 77404,
+  "boundary_edges": 10656,
+  "nonmanifold_edges": 10656,
+  "degenerate_faces": 0,
+  "dimensions_m": [
+    0.30215147137641907,
+    0.2730651795864105,
+    0.44999998807907104
+  ],
+  "materials": 2,
+  "engine_review": "pending",
+  "optimization": "Full-detail master; no decimation applied to preserve sun/moon relief",
+  "protected_vertices_unchanged_except_scale": 25732,
+  "raw_boundary_edges": 10656,
+  "welded_copy_boundary_edges": 102,
+  "boundary_note": "Imported mesh has split vertices; welding was tested only on a temporary copy, not applied to preserve UVs and normals."
+}

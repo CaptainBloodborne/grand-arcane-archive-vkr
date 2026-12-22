@@ -1,0 +1,153 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/production/shared/materials/dungeon_wall_stone.tres" id="1_stone"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/dungeon_floor_slate.tres" id="2_slate"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/timber_beam.tres" id="3_beam"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/rune_glow_cyan.tres" id="4_rune"]
+
+[sub_resource type="ConvexPolygonShape3D" id="BoxShape3D_ramp"]
+points = PackedVector3Array(-0.6, -3.2, 0.2, 0.6, -3.2, 0.2, -0.6, 0, 0.2, 0.6, 0, 0.2, -0.6, 0, -0.2, 0.6, 0, -0.2, -0.6, -3.2, -3.2, 0.6, -3.2, -3.2, -0.6, -3, -3.2, 0.6, -3, -3.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_shaft_wall"]
+material = ExtResource("1_stone")
+size = Vector3(0.2, 3.0, 3.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_parapet"]
+material = ExtResource("1_stone")
+size = Vector3(0.2, 0.9, 3.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_parapet_north"]
+material = ExtResource("1_stone")
+size = Vector3(1.6, 0.9, 0.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cap_side"]
+material = ExtResource("3_beam")
+size = Vector3(0.26, 0.08, 3.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cap_north"]
+material = ExtResource("3_beam")
+size = Vector3(1.66, 0.08, 0.26)
+
+[sub_resource type="BoxMesh" id="BoxMesh_arch_post"]
+material = ExtResource("1_stone")
+size = Vector3(0.35, 2.6, 0.35)
+
+[sub_resource type="BoxMesh" id="BoxMesh_arch_lintel"]
+material = ExtResource("1_stone")
+size = Vector3(1.9, 0.45, 0.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rune_keystone"]
+material = ExtResource("4_rune")
+size = Vector3(0.35, 0.35, 0.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_step"]
+material = ExtResource("2_slate")
+size = Vector3(1.2, 0.28, 0.35)
+
+[node name="StaircaseStone" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_ramp")
+
+[node name="ShaftWallL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, -1.5, -1.6)
+mesh = SubResource("BoxMesh_shaft_wall")
+
+[node name="ShaftWallR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, -1.5, -1.6)
+mesh = SubResource("BoxMesh_shaft_wall")
+
+[node name="ParapetL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.45, -1.6)
+mesh = SubResource("BoxMesh_parapet")
+
+[node name="CapL" type="MeshInstance3D" parent="ParapetL"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47, 0)
+mesh = SubResource("BoxMesh_cap_side")
+
+[node name="ParapetR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.45, -1.6)
+mesh = SubResource("BoxMesh_parapet")
+
+[node name="CapR" type="MeshInstance3D" parent="ParapetR"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47, 0)
+mesh = SubResource("BoxMesh_cap_side")
+
+[node name="ParapetNorth" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, -3.2)
+mesh = SubResource("BoxMesh_parapet_north")
+
+[node name="CapNorth" type="MeshInstance3D" parent="ParapetNorth"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47, 0)
+mesh = SubResource("BoxMesh_cap_north")
+
+[node name="ArchPostL" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 1.3, 0)
+mesh = SubResource("BoxMesh_arch_post")
+
+[node name="ArchPostR" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 1.3, 0)
+mesh = SubResource("BoxMesh_arch_post")
+
+[node name="ArchLintel" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 0)
+mesh = SubResource("BoxMesh_arch_lintel")
+
+[node name="RuneKeystone" type="MeshInstance3D" parent="ArchLintel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02)
+mesh = SubResource("BoxMesh_rune_keystone")
+
+[node name="Sign" type="Label3D" parent="ArchLintel"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0.25)
+text = "FORBIDDEN CRYPT"
+font_size = 22
+outline_size = 6
+
+[node name="EntranceLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0.3)
+light_color = Color(0.2, 0.85, 1.0, 1)
+light_energy = 2.5
+shadow_enabled = true
+omni_range = 6.0
+
+[node name="Steps" type="Node3D" parent="."]
+
+[node name="Step1" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, -0.3)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step2" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.45, -0.6)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step3" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.75, -0.9)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step4" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.05, -1.2)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step5" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.35, -1.5)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step6" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.65, -1.8)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step7" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.95, -2.1)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step8" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.25, -2.4)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step9" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.55, -2.7)
+mesh = SubResource("BoxMesh_step")
+
+[node name="Step10" type="MeshInstance3D" parent="Steps"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.85, -3.0)
+mesh = SubResource("BoxMesh_step")

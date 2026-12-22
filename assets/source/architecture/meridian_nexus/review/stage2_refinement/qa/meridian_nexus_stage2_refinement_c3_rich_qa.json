@@ -1,0 +1,953 @@
+{
+  "schema": "meridian_nexus_stage2_refinement_qa_v1",
+  "source": "meridian_nexus/meridian_nexus_stage2_refinement_c3_rich.blend",
+  "blender_version": "5.3.1",
+  "target_sha256": "a7b6d9aefae42238bef2bddec9fc73e5b317d14f6398c2f12ec3af016b799482",
+  "target_size_bytes": 1814786,
+  "assigned_candidate": "candidate_03_rich",
+  "approved_source_sha256": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d",
+  "counts": {
+    "objects": 109,
+    "types": {
+      "MESH": 79,
+      "EMPTY": 7,
+      "FONT": 10,
+      "CAMERA": 8,
+      "LIGHT": 5
+    },
+    "meshes": 79,
+    "materials": 20,
+    "candidate_materials": 3,
+    "images": 22,
+    "texts": 3,
+    "asset_meshes": 37,
+    "asset_triangles": 59104,
+    "asset_vertices": 30368,
+    "globe_meshes": 4,
+    "globe_triangles": 31712
+  },
+  "globe": {
+    "body": {
+      "vertices": 12642,
+      "edges": 25440,
+      "polygons": 12800,
+      "triangles": 25280,
+      "mesh_hash": "c8b34e7002750d477e3790ca3b3edf4bfab1fba9adfe84fd3eb776a5d862dba5"
+    },
+    "band": {
+      "vertices": 1536,
+      "edges": 2784,
+      "polygons": 1392,
+      "triangles": 2784,
+      "mesh_hash": "b7e651d20b7a6fc54ba4423ea323a50434078fd4dccb468031d3f8f58173354b"
+    },
+    "north_cap": {
+      "vertices": 960,
+      "edges": 1824,
+      "polygons": 912,
+      "triangles": 1824,
+      "mesh_hash": "d895bb144867194cd5d052273fbc4a9b3569d2ed215a704a5ee36866e08f01f9"
+    },
+    "south_cap": {
+      "vertices": 960,
+      "edges": 1824,
+      "polygons": 912,
+      "triangles": 1824,
+      "mesh_hash": "0e988afd23591998f2830f0bb3b9868248c82190808ac5f29c4c47c35d3196d5"
+    },
+    "body_bbox": {
+      "min": [
+        -0.94,
+        -0.94,
+        3.13999987
+      ],
+      "max": [
+        0.94,
+        0.94,
+        5.01999998
+      ],
+      "size": [
+        1.88,
+        1.88,
+        1.88000011
+      ],
+      "center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    "band_bbox": {
+      "min": [
+        -0.9599995,
+        -0.9599995,
+        4.05499983
+      ],
+      "max": [
+        0.9599995,
+        0.9599995,
+        4.10500002
+      ],
+      "size": [
+        1.919999,
+        1.919999,
+        0.05000019
+      ],
+      "center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    "north_bbox": {
+      "min": [
+        -0.085,
+        -0.085,
+        5.0
+      ],
+      "max": [
+        0.085,
+        0.085,
+        5.03999996
+      ],
+      "size": [
+        0.17,
+        0.17,
+        0.03999996
+      ],
+      "center": [
+        0.0,
+        0.0,
+        5.01999998
+      ]
+    },
+    "south_bbox": {
+      "min": [
+        -0.085,
+        -0.085,
+        3.11999989
+      ],
+      "max": [
+        0.085,
+        0.085,
+        3.15999985
+      ],
+      "size": [
+        0.17,
+        0.17,
+        0.03999996
+      ],
+      "center": [
+        0.0,
+        0.0,
+        3.13999987
+      ]
+    }
+  },
+  "candidates": {
+    "candidate_01_smooth": {
+      "groups": 8,
+      "stars": 56,
+      "connections": 59,
+      "isolated": 42,
+      "annotations": 0,
+      "front_groups": 2,
+      "minimum_group_separation_deg": 46.432,
+      "legacy_artwork": null
+    },
+    "candidate_02_balanced": {
+      "groups": 9,
+      "stars": 62,
+      "connections": 57,
+      "isolated": 48,
+      "annotations": 7,
+      "front_groups": 5,
+      "minimum_group_separation_deg": 26.766,
+      "legacy_artwork": null
+    },
+    "candidate_03_rich": {
+      "groups": 13,
+      "stars": 79,
+      "connections": 70,
+      "isolated": 60,
+      "annotations": 11,
+      "front_groups": 5,
+      "minimum_group_separation_deg": 26.766,
+      "legacy_artwork": null
+    }
+  },
+  "texture_sets": {
+    "candidate_01_smooth": {
+      "Atlas Base colour": {
+        "image": "Globe | Atlas | C01 | Base colour",
+        "filepath": "//textures/stage2_refinement/candidate_01_smooth/globe_basecolor.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "faec49c76ac4c1248503306143d982f8e5b6aa75c537d46788c13d7c2d25049c"
+      },
+      "Atlas Roughness": {
+        "image": "Globe | Atlas | C01 | Roughness",
+        "filepath": "//textures/stage2_refinement/candidate_01_smooth/globe_roughness.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "eaf2d4a9f66ccd18554e5d5992ea53c9565371eefc3e50a51aae83b1f6d2fdc4"
+      },
+      "Atlas Metallic": {
+        "image": "Globe | Atlas | C01 | Metallic",
+        "filepath": "//textures/stage2_refinement/candidate_01_smooth/globe_metallic.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "2ebbd4bb34584e3942b4cbd3c4b0fba08456da2997ef40588a3c03c5372de313"
+      },
+      "Atlas Normal": {
+        "image": "Globe | Atlas | C01 | Normal",
+        "filepath": "//textures/stage2_refinement/candidate_01_smooth/globe_normal.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "dc825f41d917c620c72236b189258ad4658c4235906b4ff8f04cbf14bf58c797"
+      },
+      "Atlas Emission mask": {
+        "image": "Globe | Atlas | C01 | Emission mask",
+        "filepath": "//textures/stage2_refinement/candidate_01_smooth/globe_emission_mask.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "f9db464e94bbc033446f09fa3a61072b386d3c4af797fc2dd5fe963794f8d95c"
+      }
+    },
+    "candidate_02_balanced": {
+      "Atlas Base colour": {
+        "image": "Globe | Atlas | C02 | Base colour",
+        "filepath": "//textures/stage2_refinement/candidate_02_balanced/globe_basecolor.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "f7a699f72129fdb63a1255f2521b93e414f3da551d4a9ae75c43c29324a40ab0"
+      },
+      "Atlas Roughness": {
+        "image": "Globe | Atlas | C02 | Roughness",
+        "filepath": "//textures/stage2_refinement/candidate_02_balanced/globe_roughness.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "dc45b13da6256782c0ac63415a844e5cc8be427e4bc4f95e4190c8d6c6f9d6d2"
+      },
+      "Atlas Metallic": {
+        "image": "Globe | Atlas | C02 | Metallic",
+        "filepath": "//textures/stage2_refinement/candidate_02_balanced/globe_metallic.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "9cea53c31aba694d18a6adfa815283d8623792fb7e64cfa9f7aa1fc5156ba722"
+      },
+      "Atlas Normal": {
+        "image": "Globe | Atlas | C02 | Normal",
+        "filepath": "//textures/stage2_refinement/candidate_02_balanced/globe_normal.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "3c628a0656cd9e161945be8c165c23fd88b22d131c4983eff7a6f6961f6f3cbc"
+      },
+      "Atlas Emission mask": {
+        "image": "Globe | Atlas | C02 | Emission mask",
+        "filepath": "//textures/stage2_refinement/candidate_02_balanced/globe_emission_mask.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "1d7768cfc0067a5265ee543fee73a0408072d371f026478a5ee6bc5efdff7ab1"
+      }
+    },
+    "candidate_03_rich": {
+      "Atlas Base colour": {
+        "image": "Globe | Atlas | C03 | Base colour",
+        "filepath": "//textures/stage2_refinement/candidate_03_rich/globe_basecolor.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "909d077ec43290019f5a5f00102683a34edb58862412f062beac8883ab57f018"
+      },
+      "Atlas Roughness": {
+        "image": "Globe | Atlas | C03 | Roughness",
+        "filepath": "//textures/stage2_refinement/candidate_03_rich/globe_roughness.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "ae75b15f5c517bb48be2035b0cbf42f336fd0a4b18627bce981ead76397362fe"
+      },
+      "Atlas Metallic": {
+        "image": "Globe | Atlas | C03 | Metallic",
+        "filepath": "//textures/stage2_refinement/candidate_03_rich/globe_metallic.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "d4699e3484c7375d4ed87c360a7c0ff6baba4962b85bb4bc18bd839416ad4d63"
+      },
+      "Atlas Normal": {
+        "image": "Globe | Atlas | C03 | Normal",
+        "filepath": "//textures/stage2_refinement/candidate_03_rich/globe_normal.png",
+        "size": [
+          2048,
+          1024
+        ],
+        "colorspace": "Non-Color",
+        "sha256": "1a3f7ae292dae7841f0327a7d72a2d5fc873c4a2a9544be12c7e56ab474776fe"
+      },
+      "Atlas Emission mask": {
+        "image": "Globe | Atlas | C03 | Emission mask",
+        "filepath": "//textures/stage2_refinement/candidate_03_rich/globe_emission_mask.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "colorspace": "sRGB",
+        "sha256": "1b888dedab351d5748eaa2af63839ef7a3d2f200393177ef7cec83a811d0c98d"
+      }
+    }
+  },
+  "seam_rms_255": {
+    "candidate_01_smooth": {
+      "base_color": 0.6627,
+      "emission": 0.1575,
+      "roughness": 0.2989,
+      "metallic": 0.0761,
+      "normal": 5.9968
+    },
+    "candidate_02_balanced": {
+      "base_color": 0.5318,
+      "emission": 0.0,
+      "roughness": 0.2936,
+      "metallic": 0.0,
+      "normal": 5.9947
+    },
+    "candidate_03_rich": {
+      "base_color": 0.5097,
+      "emission": 0.0,
+      "roughness": 0.2936,
+      "metallic": 0.0,
+      "normal": 5.9947
+    }
+  },
+  "coverage": {
+    "candidate_01_smooth": {
+      "coordinate_mask_fraction": 0.017745,
+      "constellation_line_fraction": 0.005719,
+      "constellation_star_fraction": 0.002652,
+      "ring_fraction": 0.000402,
+      "annotation_fraction": 0.0,
+      "emission_fraction": 0.012586
+    },
+    "candidate_02_balanced": {
+      "coordinate_mask_fraction": 0.017745,
+      "constellation_line_fraction": 0.003459,
+      "constellation_star_fraction": 0.001571,
+      "ring_fraction": 0.000212,
+      "annotation_fraction": 0.000446,
+      "emission_fraction": 0.007867
+    },
+    "candidate_03_rich": {
+      "coordinate_mask_fraction": 0.017745,
+      "constellation_line_fraction": 0.003796,
+      "constellation_star_fraction": 0.00162,
+      "ring_fraction": 0.000191,
+      "annotation_fraction": 0.000635,
+      "emission_fraction": 0.008507
+    }
+  },
+  "pivot_study": [
+    {
+      "angle_deg": 0,
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 45,
+      "surface_radius_from_center_m": 0.93999997,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 90,
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 135,
+      "surface_radius_from_center_m": 0.93999997,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 180,
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 225,
+      "surface_radius_from_center_m": 0.93999998,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 270,
+      "surface_radius_from_center_m": 0.94,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    },
+    {
+      "angle_deg": 315,
+      "surface_radius_from_center_m": 0.93999998,
+      "surface_z_m": 4.07999992,
+      "assembly_bbox_center": [
+        0.0,
+        0.0,
+        4.07999992
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "QA runs against a refinement master or candidate file",
+      "pass": true,
+      "detail": {
+        "file": "meridian_nexus_stage2_refinement_c3_rich.blend",
+        "expected_body_candidate": "candidate_03_rich"
+      }
+    },
+    {
+      "check": "approved Stage 2 source is byte-for-byte unchanged",
+      "pass": true,
+      "detail": "d61f12b5379e0b91aebec4a4933c6026c46125bd566f9f009edebdf29023a17d"
+    },
+    {
+      "check": "approved Stage 1.2 source is byte-for-byte unchanged",
+      "pass": true,
+      "detail": "5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd"
+    },
+    {
+      "check": "Stage 2 QA baseline records the same approved source hash",
+      "pass": true,
+      "detail": "Stage 2 checks 56; passed=True"
+    },
+    {
+      "check": "review scene keeps the Stage 2 object inventory",
+      "pass": true,
+      "detail": "109 objects; types {'MESH': 79, 'EMPTY': 7, 'FONT': 10, 'CAMERA': 8, 'LIGHT': 5}"
+    },
+    {
+      "check": "globe keeps one pivot and four independent meshes",
+      "pass": true,
+      "detail": {
+        "objects": [
+          "Globe | Celestial atlas body",
+          "Globe | Equatorial band",
+          "Globe | North polar fitting",
+          "Globe | South polar fitting",
+          "GlobePivot"
+        ],
+        "mesh_users": {
+          "Globe | Celestial atlas body": 1,
+          "Globe | Equatorial band": 1,
+          "Globe | North polar fitting": 1,
+          "Globe | South polar fitting": 1
+        }
+      }
+    },
+    {
+      "check": "asset scene keeps the approved 37-mesh lower assembly",
+      "pass": true,
+      "detail": {
+        "objects": 39,
+        "meshes": 37,
+        "triangles": 59104,
+        "vertices": 30368
+      }
+    },
+    {
+      "check": "globe meshes and UVs match the approved Stage 2 geometry hashes",
+      "pass": true,
+      "detail": "all four mesh hashes match"
+    },
+    {
+      "check": "globe body keeps the 1.880 m diameter at the 4.080 m centre",
+      "pass": true,
+      "detail": "bbox [1.88, 1.88, 1.88000011]; centre [0.0, 0.0, 4.07999992]"
+    },
+    {
+      "check": "globe vertices still lie on the 0.940 m sphere",
+      "pass": true,
+      "detail": "maximum radius error 0.000000051 m"
+    },
+    {
+      "check": "equatorial band and polar fitting envelopes are unchanged",
+      "pass": true,
+      "detail": {
+        "band": [
+          [
+            1.919999,
+            1.919999,
+            0.05000019
+          ],
+          [
+            0.0,
+            0.0,
+            4.07999992
+          ]
+        ],
+        "north": [
+          [
+            0.17,
+            0.17,
+            0.03999996
+          ],
+          [
+            0.0,
+            0.0,
+            5.01999998
+          ]
+        ],
+        "south": [
+          [
+            0.17,
+            0.17,
+            0.03999996
+          ],
+          [
+            0.0,
+            0.0,
+            3.13999987
+          ]
+        ]
+      }
+    },
+    {
+      "check": "GlobePivot remains at the sphere centre with a clean rest transform",
+      "pass": true,
+      "detail": {
+        "world": [
+          0.0,
+          0.0,
+          4.07999992
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "parent": "Armillary | origin"
+      }
+    },
+    {
+      "check": "globe, band and caps remain independent children of GlobePivot",
+      "pass": true,
+      "detail": {
+        "Globe | Celestial atlas body": "GlobePivot",
+        "Globe | Equatorial band": "GlobePivot",
+        "Globe | North polar fitting": "GlobePivot",
+        "Globe | South polar fitting": "GlobePivot"
+      }
+    },
+    {
+      "check": "globe assembly remains watertight, outward-facing and non-degenerate",
+      "pass": true,
+      "detail": "four closed outward meshes"
+    },
+    {
+      "check": "globe UVs keep full 0..1 coverage, no half-atlas faces and a +Y seam",
+      "pass": true,
+      "detail": {
+        "u": [
+          0.0,
+          1.0
+        ],
+        "v": [
+          0.0,
+          1.0
+        ],
+        "large_u_faces": [],
+        "seam_loops": 316
+      }
+    },
+    {
+      "check": "all three candidate materials are present with stable ids and fake users",
+      "pass": true,
+      "detail": {
+        "candidate_01_smooth": {
+          "name": "MAT | Globe | Meridian Celestial Atlas | C1 Smooth",
+          "fake_user": true,
+          "label": "Candidate 1 - Smooth Surface"
+        },
+        "candidate_02_balanced": {
+          "name": "MAT | Globe | Meridian Celestial Atlas | C2 Balanced",
+          "fake_user": true,
+          "label": "Candidate 2 - Balanced Celestial Atlas"
+        },
+        "candidate_03_rich": {
+          "name": "MAT | Globe | Meridian Celestial Atlas | C3 Rich",
+          "fake_user": true,
+          "label": "Candidate 3 - Rich Celestial Atlas"
+        }
+      }
+    },
+    {
+      "check": "the body is assigned to the candidate declared by this file name",
+      "pass": true,
+      "detail": {
+        "expected": "candidate_03_rich",
+        "assigned": "candidate_03_rich",
+        "material": "MAT | Globe | Meridian Celestial Atlas | C3 Rich"
+      }
+    },
+    {
+      "check": "each candidate material has a complete five-map texture set",
+      "pass": true,
+      "detail": {
+        "candidate_01_smooth": [
+          "Atlas Base colour",
+          "Atlas Emission mask",
+          "Atlas Metallic",
+          "Atlas Normal",
+          "Atlas Roughness"
+        ],
+        "candidate_02_balanced": [
+          "Atlas Base colour",
+          "Atlas Emission mask",
+          "Atlas Metallic",
+          "Atlas Normal",
+          "Atlas Roughness"
+        ],
+        "candidate_03_rich": [
+          "Atlas Base colour",
+          "Atlas Emission mask",
+          "Atlas Metallic",
+          "Atlas Normal",
+          "Atlas Roughness"
+        ]
+      }
+    },
+    {
+      "check": "static Emission Strength stays at 0.0 on every candidate",
+      "pass": true,
+      "detail": {
+        "candidate_01_smooth": 0.0,
+        "candidate_02_balanced": 0.0,
+        "candidate_03_rich": 0.0
+      }
+    },
+    {
+      "check": "the refined material is assigned only to the globe body",
+      "pass": true,
+      "detail": {
+        "body": [
+          "MAT | Globe | Meridian Celestial Atlas | C3 Rich"
+        ],
+        "users": 2
+      }
+    },
+    {
+      "check": "texture accounting matches the authored files, palette and satin ranges",
+      "pass": true,
+      "detail": {
+        "candidate_01_smooth": {
+          "base_mean": [
+            32.9111,
+            63.9503,
+            81.2596
+          ],
+          "roughness": [
+            0.527,
+            0.5361,
+            0.545
+          ],
+          "png_bytes": 1442949
+        },
+        "candidate_02_balanced": {
+          "base_mean": [
+            32.6327,
+            63.7277,
+            81.1894
+          ],
+          "roughness": [
+            0.527,
+            0.5361,
+            0.545
+          ],
+          "png_bytes": 1285248
+        },
+        "candidate_03_rich": {
+          "base_mean": [
+            32.6257,
+            63.7506,
+            81.1991
+          ],
+          "roughness": [
+            0.527,
+            0.5361,
+            0.545
+          ],
+          "png_bytes": 1351096
+        }
+      }
+    },
+    {
+      "check": "all candidate atlas seams stay within the authored thresholds",
+      "pass": true,
+      "detail": {
+        "candidate_01_smooth": {
+          "base_color": 0.6627,
+          "emission": 0.1575,
+          "roughness": 0.2989,
+          "metallic": 0.0761,
+          "normal": 5.9968
+        },
+        "candidate_02_balanced": {
+          "base_color": 0.5318,
+          "emission": 0.0,
+          "roughness": 0.2936,
+          "metallic": 0.0,
+          "normal": 5.9947
+        },
+        "candidate_03_rich": {
+          "base_color": 0.5097,
+          "emission": 0.0,
+          "roughness": 0.2936,
+          "metallic": 0.0,
+          "normal": 5.9947
+        }
+      }
+    },
+    {
+      "check": "atlas coverage remains subordinate and leaves generous negative space",
+      "pass": true,
+      "detail": {
+        "candidate_01_smooth": {
+          "coordinate_mask_fraction": 0.017745,
+          "constellation_line_fraction": 0.005719,
+          "constellation_star_fraction": 0.002652,
+          "ring_fraction": 0.000402,
+          "annotation_fraction": 0.0,
+          "emission_fraction": 0.012586
+        },
+        "candidate_02_balanced": {
+          "coordinate_mask_fraction": 0.017745,
+          "constellation_line_fraction": 0.003459,
+          "constellation_star_fraction": 0.001571,
+          "ring_fraction": 0.000212,
+          "annotation_fraction": 0.000446,
+          "emission_fraction": 0.007867
+        },
+        "candidate_03_rich": {
+          "coordinate_mask_fraction": 0.017745,
+          "constellation_line_fraction": 0.003796,
+          "constellation_star_fraction": 0.00162,
+          "ring_fraction": 0.000191,
+          "annotation_fraction": 0.000635,
+          "emission_fraction": 0.008507
+        }
+      }
+    },
+    {
+      "check": "candidate atlas sources meet the composition limits and C1 preserves Stage 2",
+      "pass": true,
+      "detail": {
+        "candidate_01_smooth": {
+          "groups": 8,
+          "stars": 56,
+          "connections": 59,
+          "isolated": 42,
+          "annotations": 0,
+          "front_groups": 2,
+          "minimum_group_separation_deg": 46.432,
+          "legacy_artwork": null
+        },
+        "candidate_02_balanced": {
+          "groups": 9,
+          "stars": 62,
+          "connections": 57,
+          "isolated": 48,
+          "annotations": 7,
+          "front_groups": 5,
+          "minimum_group_separation_deg": 26.766,
+          "legacy_artwork": null
+        },
+        "candidate_03_rich": {
+          "groups": 13,
+          "stars": 79,
+          "connections": 70,
+          "isolated": 60,
+          "annotations": 11,
+          "front_groups": 5,
+          "minimum_group_separation_deg": 26.766,
+          "legacy_artwork": null
+        }
+      }
+    },
+    {
+      "check": "band and caps still avoid the preserved armillary mechanism",
+      "pass": true,
+      "detail": "no overlaps"
+    },
+    {
+      "check": "globe body intersects only the historic spindle by design",
+      "pass": true,
+      "detail": [
+        [
+          "Armillary | Spindle",
+          720
+        ]
+      ]
+    },
+    {
+      "check": "polar fitting-to-globe contact remains intentional pole cover",
+      "pass": true,
+      "detail": [
+        [
+          "north",
+          1120
+        ],
+        [
+          "south",
+          1114
+        ]
+      ]
+    },
+    {
+      "check": "temporary 360 degree pivot study keeps centre, radius and equator stationary",
+      "pass": true,
+      "detail": {
+        "angles": [
+          0,
+          45,
+          90,
+          135,
+          180,
+          225,
+          270,
+          315
+        ],
+        "restored_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "check": "all preserved Stage 1.2 objects match the captured fingerprint",
+      "pass": true,
+      "detail": "preserved 104; errors none"
+    },
+    {
+      "check": "all 17 approved Stage 1.2 material definitions remain unchanged",
+      "pass": true,
+      "detail": "17 node-tree hashes match"
+    },
+    {
+      "check": "review cameras and lights match the preserved Stage 1.2 setup",
+      "pass": true,
+      "detail": "15 review objects; errors none"
+    },
+    {
+      "check": "review lighting and render settings are unchanged",
+      "pass": true,
+      "detail": {
+        "engine": "CYCLES",
+        "resolution": [
+          1200,
+          1200,
+          100
+        ],
+        "fps": 24,
+        "frames": [
+          1,
+          250
+        ],
+        "film_transparent": false,
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "exposure": 0.0,
+        "gamma": 1.0,
+        "samples": 48,
+        "denoising": true,
+        "device": "CPU",
+        "max_bounces": 6
+      }
+    },
+    {
+      "check": "embedded refinement manifest lists all three candidates and zero emission",
+      "pass": true,
+      "detail": "manifest ok"
+    },
+    {
+      "check": "three standalone candidate blends exist beside the master",
+      "pass": true,
+      "detail": {
+        "meridian_nexus_stage2_refinement_c1_smooth.blend": 1814786,
+        "meridian_nexus_stage2_refinement_c2_balanced.blend": 1813896,
+        "meridian_nexus_stage2_refinement_c3_rich.blend": 1814786
+      }
+    }
+  ],
+  "passed": true,
+  "failures": []
+}

@@ -1,0 +1,4378 @@
+{
+ "blender_version": "5.3.1",
+ "filepath": "assets/source/architecture/meridian_nexus/meridian_nexus_stage1_2.blend",
+ "materials": {
+  "CTX | Arcane (temporary)": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 1
+  },
+  "CTX | Basalt": {
+   "node_tree_hash": "04916bdffa545ae8f133ae3adeaaf4fcc6c83c8ded13cf672d998f5a54e69132",
+   "users": 2
+  },
+  "CTX | Fire (temporary)": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 1
+  },
+  "CTX | Frost (temporary)": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 1
+  },
+  "CTX | Lapis": {
+   "node_tree_hash": "04916bdffa545ae8f133ae3adeaaf4fcc6c83c8ded13cf672d998f5a54e69132",
+   "users": 2
+  },
+  "CTX | Nature (temporary)": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 1
+  },
+  "MN | Aged bronze": {
+   "node_tree_hash": "c268835c44ec634271c652f4752cfc5548be36f5d7016234a8b0d93b8bb6aa29",
+   "users": 25
+  },
+  "MN | Antique brass": {
+   "node_tree_hash": "04916bdffa545ae8f133ae3adeaaf4fcc6c83c8ded13cf672d998f5a54e69132",
+   "users": 25
+  },
+  "MN | Bearing race": {
+   "node_tree_hash": "c261bd31902dc4faa8ea6fe1a0b1a012b7126799cfc3e16c2005a3092c7cdc4e",
+   "users": 2
+  },
+  "MN | Limestone": {
+   "node_tree_hash": "0027ae026e178c47d735139188d57acf126d6b4d63ef26165b7293ab0c4fd8c1",
+   "users": 11
+  },
+  "MN | Limestone recess": {
+   "node_tree_hash": "04916bdffa545ae8f133ae3adeaaf4fcc6c83c8ded13cf672d998f5a54e69132",
+   "users": 2
+  },
+  "MN | Meridian teal": {
+   "node_tree_hash": "c261bd31902dc4faa8ea6fe1a0b1a012b7126799cfc3e16c2005a3092c7cdc4e",
+   "users": 2
+  },
+  "REF | Matte clay": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 1
+  },
+  "REVIEW | Backdrop": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 1
+  },
+  "REVIEW | Board": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 1
+  },
+  "REVIEW | Floor": {
+   "node_tree_hash": "c261bd31902dc4faa8ea6fe1a0b1a012b7126799cfc3e16c2005a3092c7cdc4e",
+   "users": 1
+  },
+  "REVIEW | Text": {
+   "node_tree_hash": "5b88bed1bf1c3832723952cf34853ee0abf14a84366816b4599db5128b304dc2",
+   "users": 10
+  }
+ },
+ "objects": {
+  "Armillary | Arcane (temporary)": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "CTX | Arcane (temporary)"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "5ff656bb3180628e02d3af63c19020aa468761377a7f2bac906353d905061e92",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 288,
+   "tris": 528,
+   "type": "MESH",
+   "verts": 266
+  },
+  "Armillary | Arcane socket": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "1ee290f7c333b45fa839d8040d091c237c17e0d3466d3485773ad3c828499f97",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 144,
+   "tris": 288,
+   "type": "MESH",
+   "verts": 144
+  },
+  "Armillary | Celestial globe (temporary)": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "CTX | Lapis"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "16908d90756d4b1fc112b1199261c1ad4f026afcb9e8cf04bfa09cc2015afaf8",
+   "parent": "Armillary | origin",
+   "polys": 2048,
+   "tris": 3968,
+   "type": "MESH",
+   "verts": 1986
+  },
+  "Armillary | Ecliptic": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "1b3476b8edfdc3c70d25e0b1252006ca945c8631e2d5e1d6347b2613aeb78020",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 640,
+   "tris": 1280,
+   "type": "MESH",
+   "verts": 640
+  },
+  "Armillary | Ecliptic plane": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": "Armillary | origin",
+   "polys": null,
+   "tris": null,
+   "type": "EMPTY",
+   "verts": null
+  },
+  "Armillary | Fire (temporary)": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "CTX | Fire (temporary)"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "bd518d412ae9d4cff3498c729e201004508d42a116fe932f28ec0798debcc703",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 288,
+   "tris": 528,
+   "type": "MESH",
+   "verts": 266
+  },
+  "Armillary | Fire socket": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "2a43cf15f08364dea44f637bd19d982b6cde899d2cae8861cf721ad226ae627a",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 144,
+   "tris": 288,
+   "type": "MESH",
+   "verts": 144
+  },
+  "Armillary | Frost (temporary)": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "CTX | Frost (temporary)"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "35ec6937b51a66ed1583cd10f6a25f637246ffd9e1b8e1cc90ef352f87c56647",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 288,
+   "tris": 528,
+   "type": "MESH",
+   "verts": 266
+  },
+  "Armillary | Frost socket": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "1974577eb47014a38d4c94084ebf0c4b2d9e36691d38aecebc711fa214679c21",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 144,
+   "tris": 288,
+   "type": "MESH",
+   "verts": 144
+  },
+  "Armillary | Globe equator": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "9d618263b3f13643137493707a49ca9fbd90441984ed93518481ccc430982b60",
+   "parent": "Armillary | origin",
+   "polys": 512,
+   "tris": 1024,
+   "type": "MESH",
+   "verts": 512
+  },
+  "Armillary | Nature (temporary)": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "CTX | Nature (temporary)"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "b054b31a451f049765c32aa5a294d4efc445df5b88bda10a490ee886afe8ed8b",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 288,
+   "tris": 528,
+   "type": "MESH",
+   "verts": 266
+  },
+  "Armillary | Nature socket": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     0.992809,
+     0.059483,
+     0.103889,
+     0.0
+    ],
+    [
+     0.0,
+     0.867819,
+     -0.49688,
+     0.0
+    ],
+    [
+     -0.119712,
+     0.493307,
+     0.861578,
+     4.08
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "bd2c0093ca9747a160d021a22b374460fa2af5f28b4a51a766146a330e825b4b",
+   "parent": "Armillary | Ecliptic plane",
+   "polys": 144,
+   "tris": 288,
+   "type": "MESH",
+   "verts": 144
+  },
+  "Armillary | Oblique meridian": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "c124242381ad182bcd8154dbdd5703d8df408cf7da6c734f1d21d93668733ec4",
+   "parent": "Armillary | origin",
+   "polys": 640,
+   "tris": 1280,
+   "type": "MESH",
+   "verts": 640
+  },
+  "Armillary | Pole cap": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "505b06079ff1ff427cfa4e1b28dc3496849d280a8e25180f52acff6b90daef46",
+   "parent": "Armillary | origin",
+   "polys": 170,
+   "tris": 380,
+   "type": "MESH",
+   "verts": 192
+  },
+  "Armillary | Pole cap.001": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "3229c776940ae8e9bde94250a4b85ef81e36f97ec822150eded2a393b98aff04",
+   "parent": "Armillary | origin",
+   "polys": 170,
+   "tris": 380,
+   "type": "MESH",
+   "verts": 192
+  },
+  "Armillary | Prime meridian": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "6e885337bf05af229c2b26f094a947cbe9522083aa7117faaeaf0c8463637dc0",
+   "parent": "Armillary | origin",
+   "polys": 640,
+   "tris": 1280,
+   "type": "MESH",
+   "verts": 640
+  },
+  "Armillary | Spindle": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "a7ce88183e54458332ff6118b17f96b7ded1aafc8fb5cbd089b4c43c17ed48dd",
+   "parent": "Armillary | origin",
+   "polys": 122,
+   "tris": 284,
+   "type": "MESH",
+   "verts": 144
+  },
+  "Armillary | Spindle lower collar": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "896c5579f22d2c1101b9bb73b6a8fb381b47b7eaaa67ead09e46b6f76068e27e",
+   "parent": "Armillary | origin",
+   "polys": 266,
+   "tris": 572,
+   "type": "MESH",
+   "verts": 288
+  },
+  "Armillary | Spindle upper collar": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "45c73c6e2f75425e349052da9665c421019b6a2c505cb48902c64424710c3329",
+   "parent": "Armillary | origin",
+   "polys": 266,
+   "tris": 572,
+   "type": "MESH",
+   "verts": 288
+  },
+  "Armillary | origin": {
+   "collections": [
+    "03 | Context | Armillary (temporary)"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     2.65
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "EMPTY",
+   "verts": null
+  },
+  "Board | Backing": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "REVIEW | Board"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "9a41b970289159065409368ac604bb54de2fb8e0b3fe8b2a673e296b9217df1c",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Label": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -1.71
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     1.315
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Label.001": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.57
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     1.315
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Label.002": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.57
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     1.315
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Label.003": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.71
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     1.315
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Label.004": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -1.71
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     0.515
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Label.005": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.57
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     0.515
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Label.006": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.57
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     0.515
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Label.007": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.71
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.517
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     0.515
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Subtitle": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.519
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     1.905
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "Board | Swatch": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "206ce92badf77cd376f899bb4b734c97cccb4cdbc0f959b04410cab101c9e2a5",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Swatch.001": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "MN | Limestone recess"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "6621b4b0d5f22059bcd6cb2e53dea683da279220eeb6d998412563d466f8c21b",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Swatch.002": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "69772aed44837668f83356e3f04c7ff6a55aa0d675cc03a809cb717651c44342",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Swatch.003": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "36cfba58cf358d237d5a3b2b815a6fc056d794761a3fc5f242191592c5602b1e",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Swatch.004": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "MN | Meridian teal"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "6fdfcfb2637ca91041ba5f48da1ba6b50be021942293276b7636a9652bcd6a35",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Swatch.005": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "MN | Bearing race"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "13df2753f61566aa5668e46edd8f539a3bd3f82aa9847f763a6713eee27d4d2b",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Swatch.006": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "CTX | Lapis"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "e530dcba0a47ec2a8aa5e4ca90b98e358d6ca0f6de1f0b50374c706ba6369d9b",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Swatch.007": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": [
+    "CTX | Basalt"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "c5dad80a8845ebbcb45177a1bb46f46e4a785320006ed2361873b706c2cc50d7",
+   "parent": null,
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Board | Title": {
+   "collections": [
+    "90b | Material board"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     0.519
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     2.055
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "FONT",
+   "verts": null
+  },
+  "CAM | Bearing close": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.875838,
+     -0.175219,
+     0.449673,
+     1.35
+    ],
+    [
+     0.482605,
+     0.31799,
+     -0.816073,
+     -2.45
+    ],
+    [
+     0.0,
+     0.931762,
+     0.363069,
+     3.75
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "CAM | Foundation close": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.846233,
+     -0.114958,
+     0.520264,
+     3.4
+    ],
+    [
+     0.532813,
+     0.18258,
+     -0.826302,
+     -5.4
+    ],
+    [
+     -0.0,
+     0.976447,
+     0.215757,
+     1.85
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "CAM | Front orthographic": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     -20.0
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     2.75
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "CAM | Full monument preview": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.809942,
+     -0.182877,
+     0.55727,
+     8.4
+    ],
+    [
+     0.58651,
+     0.252545,
+     -0.769563,
+     -11.6
+    ],
+    [
+     0.0,
+     0.950146,
+     0.311806,
+     7.2
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "CAM | Human scale": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.998011,
+     -0.002646,
+     -0.062977,
+     0.0
+    ],
+    [
+     -0.063032,
+     -0.041901,
+     -0.997132,
+     -9.5
+    ],
+    [
+     -0.0,
+     0.999118,
+     -0.041984,
+     2.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "CAM | Materials": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.0,
+     -1.0,
+     -8.0
+    ],
+    [
+     0.0,
+     1.0,
+     -0.0,
+     1.15
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "CAM | Pedestal close": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.859102,
+     -0.048429,
+     0.509509,
+     2.8
+    ],
+    [
+     0.511805,
+     0.081291,
+     -0.855247,
+     -4.7
+    ],
+    [
+     0.0,
+     0.995513,
+     0.094623,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "CAM | Three-quarter": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.795432,
+     0.09963,
+     -0.597798,
+     -8.0
+    ],
+    [
+     -0.606043,
+     0.130764,
+     -0.78461,
+     -10.5
+    ],
+    [
+     0.0,
+     0.986395,
+     0.164394,
+     4.8
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "CAMERA",
+   "verts": null
+  },
+  "Foundation | Brass cornice band": {
+   "collections": [
+    "01 | Foundation"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "e295aa1bc90277032f004801ba5dc27b13bec427e6df19d5a36fa252aa06cdaf",
+   "parent": "Foundation | origin",
+   "polys": 224,
+   "tris": 448,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Foundation | Brass lower band": {
+   "collections": [
+    "01 | Foundation"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "4f5017dcf81a2e0de5c4070a269b3cb50b86b55bb7582e84de2dae385b8cbd9d",
+   "parent": "Foundation | origin",
+   "polys": 224,
+   "tris": 448,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Foundation | Octagonal plinth": {
+   "collections": [
+    "01 | Foundation"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "147dc6f89f79846880232a1368f13fec411729fcc5446a8d3cd3eaa51f9ad3aa",
+   "parent": "Foundation | origin",
+   "polys": 1086,
+   "tris": 2188,
+   "type": "MESH",
+   "verts": 1096
+  },
+  "Foundation | Top bronze keys": {
+   "collections": [
+    "01 | Foundation"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "7a64c6513b1b00851a654c96fcf15d230ed564f3f1ac672e1c791ea7cfd86e03",
+   "parent": "Foundation | origin",
+   "polys": 432,
+   "tris": 864,
+   "type": "MESH",
+   "verts": 448
+  },
+  "Foundation | origin": {
+   "collections": [
+    "01 | Foundation"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "EMPTY",
+   "verts": null
+  },
+  "Human | origin": {
+   "collections": [
+    "05 | Reference | 1.8 m human"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -2.3
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "EMPTY",
+   "verts": null
+  },
+  "Mosaic | Brass perimeter": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "c00cfe8f79aedfede578666bdca51b80143345cf8ddc552712b3d1d6a903b90f",
+   "parent": "Mosaic | origin",
+   "polys": 1152,
+   "tris": 2304,
+   "type": "MESH",
+   "verts": 1152
+  },
+  "Mosaic | Cardinal ray": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "581ffb54ab9a86e91b268bcbbbd4170358d1f15f708618cfe6734eda2c18a96b",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Cardinal ray.001": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "a1f4fe0a57dcef47078d27e10c30a48ce655e7a86d57143efd546a159c2dfcd4",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Cardinal ray.002": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "da3cbf18fdf3048582f05f56bfceeb02ffecc90543e43dc3fa0528577efef462",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Cardinal ray.003": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "f6086bb59002ad50051a06e90902b9bacc86562217e4b4447ae3ef4c07b2a519",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Foundation setting ring": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "68a1a3b825177f3cf0e8c790c029653af8491ceb34b71e9a9a5baf6e795ee87d",
+   "parent": "Mosaic | origin",
+   "polys": 384,
+   "tris": 768,
+   "type": "MESH",
+   "verts": 384
+  },
+  "Mosaic | Ordinal ray": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "d4232d648b7a7f08f9eaf8aa6c1afca5248e59473401b041ef61d85f2144dd86",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Ordinal ray.001": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "9a59917a4d2524a4f83753e5819fcdc0817bfa15b1bd7db3b4093e30849809a2",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Ordinal ray.002": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "66d547c5a9992505c7231acb30f2df5d56628ab18647677c6fdd72f57d0e9070",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Ordinal ray.003": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "5676e24d27f72bae27976c4f990fc85cc353e193058f26fb5ff3ba73f5987205",
+   "parent": "Mosaic | origin",
+   "polys": 54,
+   "tris": 108,
+   "type": "MESH",
+   "verts": 56
+  },
+  "Mosaic | Slate field": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": [
+    "CTX | Basalt"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "596a56cc80fcdb6e75f7021c9b1eb44fa91c70843e8d7acc61f0e76b76f3a2df",
+   "parent": "Mosaic | origin",
+   "polys": 492,
+   "tris": 1184,
+   "type": "MESH",
+   "verts": 592
+  },
+  "Mosaic | origin": {
+   "collections": [
+    "04 | Context | Compass mosaic (temporary)"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "EMPTY",
+   "verts": null
+  },
+  "Pedestal | Abacus": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "ba89df1feb76d3bc98d2285c19d51d560d4d792b8dc43d8c52eb7b73c079f766",
+   "parent": "Pedestal | origin",
+   "polys": 218,
+   "tris": 444,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Pedestal | Abacus brass fillet": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "d7d957e046d30d6fb673a5e74167447fdc2b57fe13911b5fb9414ce013220105",
+   "parent": "Pedestal | origin",
+   "polys": 224,
+   "tris": 448,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Pedestal | Abacus bronze knops": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "22bbe6ecc1229baeeee5a027bcb6e4b0137f684c590619a276fd204586480d8d",
+   "parent": "Pedestal | origin",
+   "polys": 1024,
+   "tris": 1792,
+   "type": "MESH",
+   "verts": 912
+  },
+  "Pedestal | Bearing bolts": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "2b8a27360fd7b6dd2c424779b6d8276a779f495f656d0904dbc6bb5e311b484f",
+   "parent": "Pedestal | origin",
+   "polys": 432,
+   "tris": 864,
+   "type": "MESH",
+   "verts": 448
+  },
+  "Pedestal | Bearing dais": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "0fd37274363d6cff03f6093a6288b1b81f5cedb65f63d2524fca2f12b331fa29",
+   "parent": "Pedestal | origin",
+   "polys": 418,
+   "tris": 892,
+   "type": "MESH",
+   "verts": 448
+  },
+  "Pedestal | Bearing degree ticks": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "b05264e41485a71de0388f5302582229aa34de6507001b5d60ce8e53d9741bb8",
+   "parent": "Pedestal | origin",
+   "polys": 1296,
+   "tris": 2592,
+   "type": "MESH",
+   "verts": 1344
+  },
+  "Pedestal | Bearing hub": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "53620962a7cf54eeda9d8fa6a90386771a855564305a79cb13abde85aba2029a",
+   "parent": "Pedestal | origin",
+   "polys": 384,
+   "tris": 768,
+   "type": "MESH",
+   "verts": 384
+  },
+  "Pedestal | Bearing hub cap": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "f853bf4dc50611b86a20b1df4a5b05581e76d4475fd5dfd073f83d1a428d6017",
+   "parent": "Pedestal | origin",
+   "polys": 384,
+   "tris": 768,
+   "type": "MESH",
+   "verts": 384
+  },
+  "Pedestal | Bearing outer lip": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "39e052d73cbf57f91af346863fb77e341744828a942f186c08dcaa573bce0d6d",
+   "parent": "Pedestal | origin",
+   "polys": 768,
+   "tris": 1536,
+   "type": "MESH",
+   "verts": 768
+  },
+  "Pedestal | Bearing outer ring": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "14a01df1e14ed4a5fbf4b506d0e5998cd4f5399f2298bca39e372617bc2efbfd",
+   "parent": "Pedestal | origin",
+   "polys": 768,
+   "tris": 1536,
+   "type": "MESH",
+   "verts": 768
+  },
+  "Pedestal | Bearing race": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Bearing race"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "0f3a389e9ae13f812c26685493e9901ca108de3ebdb3f7e4d246fb5055b11b39",
+   "parent": "Pedestal | origin",
+   "polys": 768,
+   "tris": 1536,
+   "type": "MESH",
+   "verts": 768
+  },
+  "Pedestal | Bearing spokes": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "e76bbbe35202ddc9ea48b067854d53ae32a1cfadca20ee0efb680f2f3ec91d6b",
+   "parent": "Pedestal | origin",
+   "polys": 432,
+   "tris": 864,
+   "type": "MESH",
+   "verts": 448
+  },
+  "Pedestal | Brass panel borders": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "489e63d8e72140cfb51b8690beff0216f3f89d5515612399b8fe10a605d45d31",
+   "parent": "Pedestal | origin",
+   "polys": 1728,
+   "tris": 3456,
+   "type": "MESH",
+   "verts": 1792
+  },
+  "Pedestal | Bronze collars": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "213a271f7b0a88f9f0d8a80015a7b4babb6d44a16f9fe67672eb1d0a2103a561",
+   "parent": "Pedestal | origin",
+   "polys": 404,
+   "tris": 824,
+   "type": "MESH",
+   "verts": 416
+  },
+  "Pedestal | Bronze reinforcing ribs": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "58b9f4a3de9fdc0c1191d1c4cd97c7e11aea3a8d0a517034074c44fafafde9ba",
+   "parent": "Pedestal | origin",
+   "polys": 4952,
+   "tris": 9936,
+   "type": "MESH",
+   "verts": 5000
+  },
+  "Pedestal | Capital bell": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "30ae0edc692e9bb301a1499cd5c6c66c853776a051714285c2dc44fa8240c7a5",
+   "parent": "Pedestal | origin",
+   "polys": 314,
+   "tris": 636,
+   "type": "MESH",
+   "verts": 320
+  },
+  "Pedestal | Capital bronze brackets": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "f72222e3df9d93a146a16129f01441baf7865305f293e8523128125e57ec0cca",
+   "parent": "Pedestal | origin",
+   "polys": 1456,
+   "tris": 2928,
+   "type": "MESH",
+   "verts": 1480
+  },
+  "Pedestal | Collar bolts": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "19ac9c8c5b939c4268eaa0c1a859fda07ecfebb1306bb7d16589f2968a89dda1",
+   "parent": "Pedestal | origin",
+   "polys": 1280,
+   "tris": 2624,
+   "type": "MESH",
+   "verts": 1344
+  },
+  "Pedestal | Emblem bezel": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     0.707107,
+     0.707107,
+     0.0,
+     0.0
+    ],
+    [
+     -0.707107,
+     0.707107,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "64076352ba937225447eb70f3df3e8551fd4885a5ea4388989d35b5659722abd",
+   "parent": "Pedestal | origin",
+   "polys": 384,
+   "tris": 768,
+   "type": "MESH",
+   "verts": 384
+  },
+  "Pedestal | Emblem bezel.001": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "229cb432cabe11fac7dc33be66a35303d32415f839fa9aa0e02a5348851d3d13",
+   "parent": "Pedestal | origin",
+   "polys": 384,
+   "tris": 768,
+   "type": "MESH",
+   "verts": 384
+  },
+  "Pedestal | Emblem bezel.002": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     0.707107,
+     0.707107,
+     0.0,
+     0.0
+    ],
+    [
+     -0.707107,
+     0.707107,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "b1a6e1ec28fbc258f130b0b81ea60086f1ffa37bc8206600d1be49a75ed4b7fb",
+   "parent": "Pedestal | origin",
+   "polys": 384,
+   "tris": 768,
+   "type": "MESH",
+   "verts": 384
+  },
+  "Pedestal | Emblem bezel.003": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Aged bronze"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "c41a8ada8118a8b61c95f8bfba49e02b592acc69dd956f9914f52d009f910bc7",
+   "parent": "Pedestal | origin",
+   "polys": 384,
+   "tris": 768,
+   "type": "MESH",
+   "verts": 384
+  },
+  "Pedestal | Faceted stone core": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "3090b2cd4564ae7ac5d74a28f17db83815e9a4439e4d47981316490ba885a89b",
+   "parent": "Pedestal | origin",
+   "polys": 1202,
+   "tris": 2556,
+   "type": "MESH",
+   "verts": 1280
+  },
+  "Pedestal | Foot brass band lower": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "6c5187308cfe471aa06eb428705317e0e241bca4a335e52ec77fd950f2ddab5f",
+   "parent": "Pedestal | origin",
+   "polys": 224,
+   "tris": 448,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Pedestal | Foot brass band upper": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "77b80be61c79fe64f64301c6cfbe665720028a8921bbe3a8a5742508cf9ffc22",
+   "parent": "Pedestal | origin",
+   "polys": 224,
+   "tris": 448,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Pedestal | Meridian emblem": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     0.707107,
+     0.707107,
+     0.0,
+     0.686417
+    ],
+    [
+     -0.707107,
+     0.707107,
+     0.0,
+     0.284323
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "039ed9da0879e33f638629316552a41b218d278bae0c81f82efe93bfd6bd94db",
+   "parent": "Pedestal | origin",
+   "polys": 1762,
+   "tris": 3004,
+   "type": "MESH",
+   "verts": 1632
+  },
+  "Pedestal | Meridian emblem.001": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     -0.284323
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.686417
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "6b918fd61aa54ec31c8dfe35f156842ae2cf050fcdaf8588b4dae57e7777fcd5",
+   "parent": "Pedestal | origin",
+   "polys": 1762,
+   "tris": 3004,
+   "type": "MESH",
+   "verts": 1632
+  },
+  "Pedestal | Meridian emblem.002": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     0.707107,
+     0.707107,
+     0.0,
+     -0.686417
+    ],
+    [
+     -0.707107,
+     0.707107,
+     0.0,
+     -0.284323
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "3ddbe619b1682568c7472cb8bb2307a4f88f6a163ec08513bd7419506928fb48",
+   "parent": "Pedestal | origin",
+   "polys": 1762,
+   "tris": 3004,
+   "type": "MESH",
+   "verts": 1632
+  },
+  "Pedestal | Meridian emblem.003": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.284323
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -0.686417
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.67
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "6a20b4486e0b975a9a927dfbaba37971a4ff6ee6358fd475f89a477f195a7aa8",
+   "parent": "Pedestal | origin",
+   "polys": 1762,
+   "tris": 3004,
+   "type": "MESH",
+   "verts": 1632
+  },
+  "Pedestal | Raised stone tablets": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "01c983c63b2deb7e6869d98ebe541cab996d885dc294410ab00a2b7b4aedbc08",
+   "parent": "Pedestal | origin",
+   "polys": 216,
+   "tris": 432,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Pedestal | Splayed foot": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Limestone"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "fb29f3a76ce7c9097a05895b5a96893349ef12478ee332f4b723ec96ed380467",
+   "parent": "Pedestal | origin",
+   "polys": 434,
+   "tris": 876,
+   "type": "MESH",
+   "verts": 440
+  },
+  "Pedestal | Stone recessed panels": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Limestone recess"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "2a002f2a1ecfdc7d24936d6f8e541f11cc3933f972c80cab17e79fb52a60dc91",
+   "parent": "Pedestal | origin",
+   "polys": 216,
+   "tris": 432,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Pedestal | Teal enamel panels": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": [
+    "MN | Meridian teal"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "4129834e84035d191bc936016ee834a2e2dbc18e19c8c15e0fc78361910b5a40",
+   "parent": "Pedestal | origin",
+   "polys": 216,
+   "tris": 432,
+   "type": "MESH",
+   "verts": 224
+  },
+  "Pedestal | origin": {
+   "collections": [
+    "02 | Pedestal"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.72
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "EMPTY",
+   "verts": null
+  },
+  "Reference | Human 1.80 m": {
+   "collections": [
+    "05 | Reference | 1.8 m human"
+   ],
+   "materials": [
+    "REF | Matte clay"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     2.85
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     -2.3
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "55972286a25894435066012b8dc1fe4c56dcff0a0dae9ef41bc618dd9dc79353",
+   "parent": "Human | origin",
+   "polys": 1280,
+   "tris": 2552,
+   "type": "MESH",
+   "verts": 1314
+  },
+  "Review | Cyclorama": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": [
+    "REVIEW | Backdrop"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "7a0dc155e76b388bbdadd80103d0ef67997d77c0104bee02c16d60f804961f61",
+   "parent": null,
+   "polys": 96,
+   "tris": 192,
+   "type": "MESH",
+   "verts": 192
+  },
+  "Review | Fill": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.5547,
+     0.246827,
+     -0.794597,
+     -7.5
+    ],
+    [
+     -0.83205,
+     0.164551,
+     -0.529731,
+     -5.0
+    ],
+    [
+     -0.0,
+     0.954987,
+     0.296649,
+     4.8
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "LIGHT",
+   "verts": null
+  },
+  "Review | Floor": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": [
+    "REVIEW | Floor"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "281fddc807a3f5cd4a8331064eb92bfac2bdda30a757311b64408a94377ae2e4",
+   "parent": null,
+   "polys": 1,
+   "tris": 2,
+   "type": "MESH",
+   "verts": 4
+  },
+  "Review | Key": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     0.794358,
+     -0.304538,
+     0.525597,
+     6.5
+    ],
+    [
+     0.60745,
+     0.398242,
+     -0.687319,
+     -8.5
+    ],
+    [
+     0.0,
+     0.865251,
+     0.501339,
+     8.8
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "LIGHT",
+   "verts": null
+  },
+  "Review | Low bounce": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     -0.059892,
+     -0.998205,
+     -5.0
+    ],
+    [
+     0.0,
+     0.998205,
+     -0.059892,
+     0.7
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "LIGHT",
+   "verts": null
+  },
+  "Review | Rim": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     -0.948683,
+     -0.148363,
+     0.279264,
+     2.5
+    ],
+    [
+     0.316228,
+     -0.445088,
+     0.837793,
+     7.5
+    ],
+    [
+     -0.0,
+     0.883111,
+     0.469164,
+     7.2
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "LIGHT",
+   "verts": null
+  },
+  "Review | Top": {
+   "collections": [
+    "90 | Review setup"
+   ],
+   "materials": null,
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     11.5
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": null,
+   "parent": null,
+   "polys": null,
+   "tris": null,
+   "type": "LIGHT",
+   "verts": null
+  },
+  "SRC | Compass medallion": {
+   "collections": [
+    "91 | Source | Compass medallion (hidden)"
+   ],
+   "materials": [
+    "MN | Antique brass"
+   ],
+   "matrix_world": [
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "mesh_hash": "e5a41f6de421223afcdd312561f7e340cc506593e7174d14d581a4b94b0dd6dc",
+   "parent": null,
+   "polys": 402,
+   "tris": 828,
+   "type": "MESH",
+   "verts": 544
+  }
+ },
+ "review_object_names": [
+  "Board | Backing",
+  "Board | Label",
+  "Board | Label.001",
+  "Board | Label.002",
+  "Board | Label.003",
+  "Board | Label.004",
+  "Board | Label.005",
+  "Board | Label.006",
+  "Board | Label.007",
+  "Board | Subtitle",
+  "Board | Swatch",
+  "Board | Swatch.001",
+  "Board | Swatch.002",
+  "Board | Swatch.003",
+  "Board | Swatch.004",
+  "Board | Swatch.005",
+  "Board | Swatch.006",
+  "Board | Swatch.007",
+  "Board | Title",
+  "CAM | Bearing close",
+  "CAM | Foundation close",
+  "CAM | Front orthographic",
+  "CAM | Full monument preview",
+  "CAM | Human scale",
+  "CAM | Materials",
+  "CAM | Pedestal close",
+  "CAM | Three-quarter",
+  "Review | Cyclorama",
+  "Review | Fill",
+  "Review | Floor",
+  "Review | Key",
+  "Review | Low bounce",
+  "Review | Rim",
+  "Review | Top",
+  "SRC | Compass medallion"
+ ],
+ "scene": "Meridian Nexus | Review",
+ "schema": "meridian_nexus_stage1_2_fingerprint_v1",
+ "stage1_2_blend_sha256": "5ddc181126341e2ccca27f46f2773cc40a8be8f3b0c7a6c088bbf4da6df315bd"
+}

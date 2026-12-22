@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://baankab5nrhhk"]
+
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/meridian_nexus_stage4_review.tscn" id="Layout"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/models/meridian_nexus_stage6.tscn" id="Nexus"]
+[ext_resource type="Script" uid="uid://bl6lk5vbyip66" path="res://staging/environment/nexus/meridian_nexus_stage6_review.gd" id="Review"]
+
+[node name="MeridianNexusStage6Review" unique_id=1939846519 instance=ExtResource("Layout")]
+script = ExtResource("Review")
+
+[node name="FootLower" parent="PedestalCollision" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+
+[node name="FootUpper" parent="PedestalCollision" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9725, 0)
+
+[node name="Core" parent="PedestalCollision" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6625, 0)
+
+[node name="Capital" parent="PedestalCollision" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.465, 0)
+
+[node name="GlobeHull" parent="PedestalCollision" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.08, 0)
+
+[node name="NorthFloorWest" parent="Stage4Architecture/Floor" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.85, -0.1, -6.1)
+
+[node name="NorthFloorEast" parent="Stage4Architecture/Floor" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.85, -0.1, -6.1)
+
+[node name="NorthFloorSouth" parent="Stage4Architecture/Floor" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, -4.525)
+
+[node name="OldStairPatch" parent="Stage4Architecture/Floor" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.888965, -0.1, 2.4)
+
+[node name="WestWallSouth" parent="Stage4Architecture/CryptShell" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, -1.7, -4.425)
+
+[node name="WestWallReturn" parent="Stage4Architecture/CryptShell" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, -1.7, -9.65)
+
+[node name="BackWallEast" parent="Stage4Architecture/CryptShell" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.2, -1.7, -11.3)
+
+[node name="BackWallHeader" parent="Stage4Architecture/CryptShell" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, -0.4, -11.3)
+
+[node name="OldEntrySeal" parent="Stage4Architecture/CryptShell" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.898127, -1.7, 0.9)
+
+[node name="LandingFloor" parent="Stage4Architecture/StairLink" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, -3.1, -12.85)
+
+[node name="LandingNorthWall" parent="Stage4Architecture/StairLink" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, -1.7, -14.5)
+
+[node name="LandingWestWall" parent="Stage4Architecture/StairLink" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, -1.7, -13.675)
+
+[node name="LandingEastWall" parent="Stage4Architecture/StairLink" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4, -1.7, -12.95)
+
+[node name="LandingCanopy" parent="Stage4Architecture/StairLink" index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, -0.1, -13.75)
+
+[node name="StairFillLight" parent="Stage4Architecture/StairLink" index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.45, -11.4)
+
+[node name="LandingLight" parent="Stage4Architecture/StairLink" index="6"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, -1.15, -13.05)
+
+[node name="Placard" parent="ReviewHUD" index="0"]
+anchors_preset = 3
+
+[node name="Title" parent="ReviewHUD" index="1"]
+anchors_preset = 3
+
+[node name="Controls" parent="ReviewHUD" index="2"]
+anchors_preset = 3
+
+[node name="Note" parent="ReviewHUD" index="3"]
+anchors_preset = 3
+
+[node name="MeridianNexusStage6" parent="." index="6" unique_id=559374202 instance=ExtResource("Nexus")]
+
+[editable path="Hall"]
+[editable path="Hall/Balcony/WoodStair"]
+[editable path="Hall/Crypt/StoneStair"]
+[editable path="Hall/Stations/ArmorStand"]
+[editable path="Hall/Stations/ArmorStand2"]
+[editable path="Hall/Stations/StaffExhibit"]

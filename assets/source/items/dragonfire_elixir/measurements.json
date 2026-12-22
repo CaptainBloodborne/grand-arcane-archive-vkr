@@ -1,0 +1,439 @@
+{
+  "asset": "Dragonfire Elixir - shape silhouette study",
+  "stage": "shape study, untextured, awaiting human visual approval",
+  "units": "metres",
+  "axes": {
+    "up": "+Z",
+    "front": "-Y",
+    "right": "+X",
+    "width_axis": "X",
+    "depth_axis": "Y",
+    "height_axis": "Z"
+  },
+  "inventory_placement_envelope_m": {
+    "width_x": 0.07,
+    "height_z": 0.16,
+    "depth_y": 0.07,
+    "note": "Game dimensions width x height x depth. Placement metadata only; approved visual proportions preserved."
+  },
+  "visual_bounds_m": {
+    "min": [
+      -0.060006,
+      -0.060812,
+      -0.08
+    ],
+    "max": [
+      0.060006,
+      0.060812,
+      0.08
+    ],
+    "center": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "size_width_x": 0.120011,
+    "size_depth_y": 0.121625,
+    "size_height_z": 0.16
+  },
+  "ratio_width_to_height": 0.7501,
+  "ratio_depth_to_height": 0.7602,
+  "font": {
+    "requested": "Archive serif",
+    "used": "PT Serif Bold (embedded rubric font from Grand_Arcane_Shop_Studio.html)",
+    "packed": true
+  },
+  "text_objects": [
+    "FIRE"
+  ],
+  "liquid_surface_included": false,
+  "liquid_surface_reason": "Opaque glazed ceramic vessel; liquid surfaces are only included for glass.",
+  "collections": {
+    "asset": "Dragonfire_Elixir",
+    "children": [
+      "DE_Vessel",
+      "DE_Closure",
+      "DE_Label"
+    ],
+    "review_only": "DE_PreviewStudio"
+  },
+  "counts": {
+    "asset_objects": 13,
+    "triangles_evaluated": 129126,
+    "vertices_evaluated": 65105
+  },
+  "objects": [
+    {
+      "name": "Vessel_Body_OpaqueCeramic",
+      "type": "MESH",
+      "collection": "DE_Vessel",
+      "role": "main opaque glazed ceramic flask, no liquid surface",
+      "modifiers": [],
+      "triangles": 60160,
+      "vertices": 30082,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vessel_FriezeBand",
+      "type": "MESH",
+      "collection": "DE_Vessel",
+      "role": "raised horizontal band above Gothic frieze",
+      "modifiers": [],
+      "triangles": 5120,
+      "vertices": 2560,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vessel_FootRing",
+      "type": "MESH",
+      "collection": "DE_Vessel",
+      "role": "flared foot rim bead",
+      "modifiers": [],
+      "triangles": 5120,
+      "vertices": 2560,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vessel_GothicArch_Outer",
+      "type": "MESH",
+      "collection": "DE_Vessel",
+      "role": "raised Gothic arch moulding",
+      "modifiers": [],
+      "triangles": 2782,
+      "vertices": 1393,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vessel_GothicArch_Inner",
+      "type": "MESH",
+      "collection": "DE_Vessel",
+      "role": "raised Gothic arch moulding",
+      "modifiers": [],
+      "triangles": 2782,
+      "vertices": 1393,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Vessel_GothicFriezeArcade",
+      "type": "MESH",
+      "collection": "DE_Vessel",
+      "role": "raised Gothic lancet frieze, 16 modules around lower skirt",
+      "modifiers": [],
+      "triangles": 9120,
+      "vertices": 4592,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Closure_BrassCollar",
+      "type": "MESH",
+      "collection": "DE_Closure",
+      "role": "brass ferrule collar",
+      "modifiers": [],
+      "triangles": 2880,
+      "vertices": 1440,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Closure_Cork",
+      "type": "MESH",
+      "collection": "DE_Closure",
+      "role": "tapered cork stopper",
+      "modifiers": [],
+      "triangles": 7040,
+      "vertices": 3522,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Label_ParchmentPlate",
+      "type": "MESH",
+      "collection": "DE_Label",
+      "role": "curved bracket parchment plate",
+      "modifiers": [
+        "SOLIDIFY",
+        "BEVEL"
+      ],
+      "triangles": 6620,
+      "vertices": 3312,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Label_InsetBorder",
+      "type": "MESH",
+      "collection": "DE_Label",
+      "role": "raised inset border line on parchment plate",
+      "modifiers": [],
+      "triangles": 826,
+      "vertices": 413,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Label_FIRE_Text",
+      "type": "FONT",
+      "collection": "DE_Label",
+      "role": "editable Archive-serif FIRE lettering",
+      "modifiers": [
+        "SHRINKWRAP"
+      ],
+      "triangles": 980,
+      "vertices": 986,
+      "location": [
+        0.000266,
+        -0.084193,
+        -0.02698
+      ]
+    },
+    {
+      "name": "Label_Flame_Main",
+      "type": "MESH",
+      "collection": "DE_Label",
+      "role": "split amber flame - separate editable shape",
+      "modifiers": [
+        "SOLIDIFY"
+      ],
+      "triangles": 11840,
+      "vertices": 5922,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Label_Flame_Secondary",
+      "type": "MESH",
+      "collection": "DE_Label",
+      "role": "split amber flame - separate editable shape",
+      "modifiers": [
+        "SOLIDIFY"
+      ],
+      "triangles": 13856,
+      "vertices": 6930,
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "mesh_integrity_source": {
+    "Vessel_Body_OpaqueCeramic": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Vessel_FriezeBand": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Vessel_FootRing": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Vessel_GothicArch_Outer": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Vessel_GothicArch_Inner": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Vessel_GothicFriezeArcade": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Closure_BrassCollar": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Closure_Cork": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Label_ParchmentPlate": {
+      "source_open_boundary_edges": 156,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Label_InsetBorder": {
+      "source_open_boundary_edges": 0,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Label_FIRE_Text": {
+      "type": "FONT",
+      "note": "editable 2D text outline, intentionally open"
+    },
+    "Label_Flame_Main": {
+      "source_open_boundary_edges": 672,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    },
+    "Label_Flame_Secondary": {
+      "source_open_boundary_edges": 784,
+      "source_non_manifold_edges": 0,
+      "source_zero_area_faces": 0,
+      "evaluated_non_manifold_edges": 0,
+      "evaluated_zero_area_faces": 0,
+      "evaluated_closed_solid": true
+    }
+  },
+  "checks": {
+    "metric_metres": true,
+    "z_up_front_negative_y": true,
+    "collection_tree_vessel_closure_label": true,
+    "single_text_FIRE": true,
+    "font_packed": true,
+    "no_image_texture_nodes": true,
+    "no_external_images": true,
+    "no_liquid_surface_objects": true,
+    "origin_centred_within_0p1mm": true,
+    "height_16cm": true,
+    "inventory_envelope_metadata": true,
+    "text_conforms_to_plate": true,
+    "no_destructive_modifiers": true,
+    "evaluated_meshes_closed": true,
+    "asset_mesh_objects_origin_clean": true
+  },
+  "materials": {
+    "DE_Shape_Closure_Brass": {
+      "swatch_srgb_hex": "#B5873B",
+      "linear_rgb": [
+        0.46208,
+        0.24228,
+        0.04374
+      ],
+      "role": "untextured_shape_preview_swatch",
+      "finish_applied": false
+    },
+    "DE_Shape_Closure_Cork": {
+      "swatch_srgb_hex": "#B98B60",
+      "linear_rgb": [
+        0.48515,
+        0.25818,
+        0.11697
+      ],
+      "role": "untextured_shape_preview_swatch",
+      "finish_applied": false
+    },
+    "DE_Shape_Label_FlameAmber": {
+      "swatch_srgb_hex": "#E7A12C",
+      "linear_rgb": [
+        0.7991,
+        0.3564,
+        0.02519
+      ],
+      "role": "untextured_shape_preview_swatch",
+      "finish_applied": false
+    },
+    "DE_Shape_Label_Ink": {
+      "swatch_srgb_hex": "#3E2819",
+      "linear_rgb": [
+        0.04817,
+        0.02122,
+        0.00972
+      ],
+      "role": "untextured_shape_preview_swatch",
+      "finish_applied": false
+    },
+    "DE_Shape_Label_Parchment": {
+      "swatch_srgb_hex": "#E6D0A2",
+      "linear_rgb": [
+        0.7913,
+        0.63076,
+        0.36131
+      ],
+      "role": "untextured_shape_preview_swatch",
+      "finish_applied": false
+    },
+    "DE_Shape_Vessel_AmberRed": {
+      "swatch_srgb_hex": "#B43A25",
+      "linear_rgb": [
+        0.45641,
+        0.04231,
+        0.0185
+      ],
+      "role": "untextured_shape_preview_swatch",
+      "finish_applied": false
+    }
+  }
+}

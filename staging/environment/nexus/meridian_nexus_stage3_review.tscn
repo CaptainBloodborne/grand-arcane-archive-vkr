@@ -1,0 +1,164 @@
+[gd_scene load_steps=12 format=3]
+
+[ext_resource type="Script" path="res://staging/environment/nexus/meridian_nexus_stage3_review.gd" id="Review"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/receiving_hall_seven_stations.tscn" id="Hall"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/meridian_nexus.tscn" id="Context"]
+[ext_resource type="PackedScene" path="res://staging/environment/nexus/models/meridian_nexus_stage3.tscn" id="Monument"]
+
+[sub_resource type="StandardMaterial3D" id="PillarStone"]
+albedo_color = Color(0.39, 0.37, 0.34, 1)
+
+[sub_resource type="StandardMaterial3D" id="DisplayProxy"]
+albedo_color = Color(0.31, 0.26, 0.22, 1)
+
+[sub_resource type="CylinderShape3D" id="FootLower"]
+height = 0.12
+radius = 1.4
+
+[sub_resource type="CylinderShape3D" id="FootUpper"]
+height = 0.265
+radius = 1.0
+
+[sub_resource type="CylinderShape3D" id="Core"]
+height = 1.115
+radius = 0.9
+
+[sub_resource type="CylinderShape3D" id="Capital"]
+height = 0.49
+radius = 1.23
+
+[sub_resource type="SphereShape3D" id="GlobeHull"]
+radius = 0.96
+
+[node name="MeridianNexusStage3Review" type="Node3D"]
+script = ExtResource("Review")
+
+[node name="Hall" parent="." instance=ExtResource("Hall")]
+
+[node name="Table" parent="Hall" index="5"]
+visible = false
+process_mode = 4
+
+[node name="Monument" parent="." instance=ExtResource("Monument")]
+
+[node name="Context" parent="." instance=ExtResource("Context")]
+
+[node name="PedestalCollision" type="StaticBody3D" parent="."]
+
+[node name="FootLower" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 0.78, 0)
+shape = SubResource("FootLower")
+
+[node name="FootUpper" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 0.9725, 0)
+shape = SubResource("FootUpper")
+
+[node name="Core" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 1.6625, 0)
+shape = SubResource("Core")
+
+[node name="Capital" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 2.465, 0)
+shape = SubResource("Capital")
+
+[node name="GlobeHull" type="CollisionShape3D" parent="PedestalCollision"]
+position = Vector3(0, 4.08, 0)
+shape = SubResource("GlobeHull")
+
+[node name="Pillars" type="Node3D" parent="."]
+
+[node name="West" type="CSGBox3D" parent="Pillars"]
+position = Vector3(-8, 4.75, 0)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="East" type="CSGBox3D" parent="Pillars"]
+position = Vector3(8, 4.75, 0)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="Southwest" type="CSGBox3D" parent="Pillars"]
+position = Vector3(-8, 4.75, 8)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="Southeast" type="CSGBox3D" parent="Pillars"]
+position = Vector3(8, 4.75, 8)
+size = Vector3(0.95, 9.5, 0.95)
+material = SubResource("PillarStone")
+use_collision = true
+
+[node name="Displays" type="Node3D" parent="."]
+
+[node name="West" type="CSGBox3D" parent="Displays"]
+position = Vector3(-3, 0.5, 0.25)
+size = Vector3(1.3, 1, 1.3)
+material = SubResource("DisplayProxy")
+use_collision = true
+
+[node name="East" type="CSGBox3D" parent="Displays"]
+position = Vector3(3, 0.5, 0.25)
+size = Vector3(1.3, 1, 1.3)
+material = SubResource("DisplayProxy")
+use_collision = true
+
+[node name="ReviewHUD" type="CanvasLayer" parent="."]
+
+[node name="Placard" type="ColorRect" parent="ReviewHUD"]
+offset_left = 800.0
+offset_top = 16.0
+offset_right = 1144.0
+offset_bottom = 308.0
+mouse_filter = 2
+color = Color(0.02, 0.022, 0.03, 0.62)
+
+[node name="Title" type="Label" parent="ReviewHUD"]
+offset_left = 816.0
+offset_top = 28.0
+offset_right = 1128.0
+offset_bottom = 82.0
+theme_override_colors/font_color = Color(1, 0.94, 0.78, 1)
+theme_override_font_sizes/font_size = 20
+text = "MERIDIAN NEXUS · STAGE 3
+GODOT REVIEW"
+
+[node name="Variant" type="Label" parent="ReviewHUD"]
+offset_left = 816.0
+offset_top = 86.0
+offset_right = 1128.0
+offset_bottom = 150.0
+theme_override_colors/font_color = Color(0.86, 0.92, 0.95, 1)
+theme_override_font_sizes/font_size = 14
+text = "Variant C — Maximum Acceptable Density
+Approved Stage 1.2 lower assembly
++ Stage 2 globe"
+autowrap_mode = 2
+
+[node name="Controls" type="Label" parent="ReviewHUD"]
+offset_left = 816.0
+offset_top = 154.0
+offset_right = 1128.0
+offset_bottom = 200.0
+theme_override_colors/font_color = Color(0.8, 0.82, 0.8, 1)
+theme_override_font_sizes/font_size = 13
+text = "WASD walk · Click look · P displays
+A armillary · H text · Esc release cursor"
+
+[node name="Note" type="Label" parent="ReviewHUD"]
+offset_left = 816.0
+offset_top = 206.0
+offset_right = 1128.0
+offset_bottom = 300.0
+theme_override_colors/font_color = Color(0.66, 0.69, 0.7, 1)
+theme_override_font_sizes/font_size = 11
+text = "Blockout armillary, mosaic and display
+boxes are temporary review context, not
+approved production art. Review only.
+Production scenes and ReceivingDesk are
+unchanged."
+autowrap_mode = 2
+
+[editable path="Hall"]

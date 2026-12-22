@@ -1,0 +1,190 @@
+[gd_scene format=3 uid="uid://sblf4f11dhlv"]
+
+[ext_resource type="Script" uid="uid://b8xp7dg7hw2kt" path="res://staging/environment/meridian_upper_arcade/meridian_upper_arcade_preview.gd" id="1_preview"]
+[ext_resource type="PackedScene" path="res://staging/environment/meridian_upper_arcade/models/meridian_upper_arcade.tscn" id="2_arcade"]
+[ext_resource type="PackedScene" uid="uid://dfoajh214ix85" path="res://staging/environment/meridian_upper_arcade/meridian_bay_open.glb" id="3_bay"]
+[ext_resource type="PackedScene" uid="uid://c0m8as58f0exf" path="res://assets/production/containers/meridian_bookshelf/meridian_bookshelf.glb" id="4_shelf"]
+[ext_resource type="PackedScene" uid="uid://dj6flsub4hsuq" path="res://scenes/player.tscn" id="5_player"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/floor_stone_tiles.tres" id="6_floor"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wall_warm_plaster.tres" id="7_plaster"]
+
+[sub_resource type="Environment" id="Environment_review"]
+background_mode = 1
+background_color = Color(0.025, 0.03, 0.04, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.58, 0.65, 0.75, 1)
+ambient_light_energy = 0.65
+tonemap_mode = 4
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 0.25
+
+[sub_resource type="BoxShape3D" id="WallGuardShape"]
+size = Vector3(4.6, 9.5, 0.2)
+
+[sub_resource type="BoxShape3D" id="ShelfGuardShape"]
+size = Vector3(2.38, 2.8, 0.44)
+
+[sub_resource type="StandardMaterial3D" id="DaylightMaterial"]
+shading_mode = 0
+albedo_color = Color(0.72, 0.82, 0.9, 1)
+
+[sub_resource type="QuadMesh" id="DaylightCard"]
+material = SubResource("DaylightMaterial")
+size = Vector2(3.4, 2.8)
+
+[node name="MeridianUpperArcadePreview" type="Node3D" unique_id=1629205618]
+script = ExtResource("1_preview")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=745758451]
+environment = SubResource("Environment_review")
+
+[node name="Lighting" type="Node3D" parent="." unique_id=1957964548]
+
+[node name="WindowGlow" type="OmniLight3D" parent="Lighting" unique_id=418219816]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2, -0.38)
+light_color = Color(0.68, 0.82, 1, 1)
+light_energy = 2.4
+shadow_enabled = true
+omni_range = 4.5
+
+[node name="WindowWash" type="OmniLight3D" parent="Lighting" unique_id=425548866]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.6, 1.15)
+light_color = Color(0.7, 0.83, 1, 1)
+light_energy = 1.2
+omni_range = 5.5
+
+[node name="RoomFill" type="OmniLight3D" parent="Lighting" unique_id=466490937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 4.2)
+light_color = Color(1, 0.84, 0.66, 1)
+light_energy = 4.0
+omni_range = 10.0
+
+[node name="ShelfFill" type="OmniLight3D" parent="Lighting" unique_id=1571379669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2, 2.7, 2.4)
+light_color = Color(1, 0.9, 0.78, 1)
+light_energy = 1.6
+omni_range = 5.5
+
+[node name="Room" type="Node3D" parent="." unique_id=1028702165]
+
+[node name="Floor" type="CSGBox3D" parent="Room" unique_id=1630751554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 2.5)
+use_collision = true
+size = Vector3(10, 0.2, 12)
+material = ExtResource("6_floor")
+
+[node name="FrontWallWest" type="CSGBox3D" parent="Room" unique_id=1588579349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.33, 4.75, 0)
+use_collision = true
+size = Vector3(2.34, 9.5, 0.2)
+material = ExtResource("7_plaster")
+
+[node name="FrontWallEast" type="CSGBox3D" parent="Room" unique_id=1570801810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.33, 4.75, 0)
+use_collision = true
+size = Vector3(2.34, 9.5, 0.2)
+material = ExtResource("7_plaster")
+
+[node name="WestWall" type="CSGBox3D" parent="Room" unique_id=1571609494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 4.75, 4.3)
+use_collision = true
+size = Vector3(0.2, 9.5, 8.6)
+material = ExtResource("7_plaster")
+
+[node name="EastWall" type="CSGBox3D" parent="Room" unique_id=1731125434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 4.75, 4.3)
+use_collision = true
+size = Vector3(0.2, 9.5, 8.6)
+material = ExtResource("7_plaster")
+
+[node name="RearWall" type="CSGBox3D" parent="Room" unique_id=2015899844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.75, 8.6)
+use_collision = true
+size = Vector3(9, 9.5, 0.2)
+material = ExtResource("7_plaster")
+
+[node name="Ceiling" type="CSGBox3D" parent="Room" unique_id=402209772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.5, 4.3)
+use_collision = true
+size = Vector3(9, 0.2, 8.6)
+material = ExtResource("7_plaster")
+
+[node name="Guards" type="StaticBody3D" parent="Room" unique_id=1525117122]
+
+[node name="Wall" type="CollisionShape3D" parent="Room/Guards" unique_id=1517623158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.75, 0.04)
+shape = SubResource("WallGuardShape")
+
+[node name="Shelf" type="CollisionShape3D" parent="Room/Guards" unique_id=933880145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0.42)
+shape = SubResource("ShelfGuardShape")
+
+[node name="Bay" type="Node3D" parent="." unique_id=895999286]
+
+[node name="OpenBay" parent="Bay" unique_id=1448450972 instance=ExtResource("3_bay")]
+
+[node name="MeridianUpperArcade" parent="Bay" unique_id=383706572 instance=ExtResource("2_arcade")]
+
+[node name="Bookshelf" parent="Bay" unique_id=1540858656 instance=ExtResource("4_shelf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.2)
+
+[node name="DaylightCard" type="MeshInstance3D" parent="Bay" unique_id=1778128143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.12, -1.1)
+cast_shadow = 0
+mesh = SubResource("DaylightCard")
+
+[node name="Player" parent="." unique_id=246846084 instance=ExtResource("5_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 4.8)
+
+[node name="ReviewHUD" type="CanvasLayer" parent="." unique_id=1998193742]
+
+[node name="Placard" type="ColorRect" parent="ReviewHUD" unique_id=1571257705]
+offset_left = 812.0
+offset_top = 16.0
+offset_right = 1140.0
+offset_bottom = 332.0
+mouse_filter = 2
+color = Color(0.02, 0.022, 0.03, 0.62)
+
+[node name="Title" type="Label" parent="ReviewHUD" unique_id=1188112483]
+offset_left = 832.0
+offset_top = 30.0
+offset_right = 1120.0
+offset_bottom = 92.0
+theme_override_colors/font_color = Color(1, 0.94, 0.78, 1)
+theme_override_font_sizes/font_size = 20
+text = "MERIDIAN UPPER ARCADE
+GODOT REVIEW"
+
+[node name="Variant" type="Label" parent="ReviewHUD" unique_id=952342639]
+offset_left = 832.0
+offset_top = 112.0
+offset_right = 1120.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(0.86, 0.92, 0.95, 1)
+theme_override_font_sizes/font_size = 17
+text = "Variant: Glazed Gothic window (primary)"
+autowrap_mode = 2
+
+[node name="Controls" type="Label" parent="ReviewHUD" unique_id=1534751412]
+offset_left = 832.0
+offset_top = 174.0
+offset_right = 1120.0
+offset_bottom = 254.0
+theme_override_colors/font_color = Color(0.8, 0.82, 0.8, 1)
+theme_override_font_sizes/font_size = 15
+text = "WASD walk · Click look
+G glazed · B blind
+H hide text · Esc release cursor"
+
+[node name="Note" type="Label" parent="ReviewHUD" unique_id=1571329192]
+offset_left = 832.0
+offset_top = 262.0
+offset_right = 1120.0
+offset_bottom = 324.0
+theme_override_colors/font_color = Color(0.66, 0.69, 0.7, 1)
+theme_override_font_sizes/font_size = 13
+text = "Review only: static shelf, no sorting slots.
+Production wall, collision and sandbox
+are unchanged."

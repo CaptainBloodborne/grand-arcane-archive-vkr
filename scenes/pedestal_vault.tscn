@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c21580chrmtgs" path="res://scripts/shelf.gd" id="1_sh"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/wall_stone_blocks.tres" id="2_stone"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/pedestal_gold.tres" id="3_gold"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/rune_glow_cyan.tres" id="4_rune"]
+[ext_resource type="Material" path="res://assets/production/shared/materials/glass_bell_jar.tres" id="5_glass"]
+[ext_resource type="PackedScene" uid="uid://drxxy5w28lhak" path="res://scenes/slot.tscn" id="6_sl"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_base"]
+material = ExtResource("2_stone")
+top_radius = 0.55
+bottom_radius = 0.65
+height = 0.25
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_pillar"]
+material = ExtResource("2_stone")
+top_radius = 0.4
+bottom_radius = 0.45
+height = 0.65
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ring"]
+material = ExtResource("4_rune")
+top_radius = 0.42
+bottom_radius = 0.42
+height = 0.04
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_top"]
+material = ExtResource("3_gold")
+top_radius = 0.5
+bottom_radius = 0.45
+height = 0.1
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ped"]
+height = 1.0
+radius = 0.55
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_glass"]
+material = ExtResource("5_glass")
+top_radius = 0.35
+bottom_radius = 0.35
+height = 0.55
+
+[node name="PedestalVault" type="Node3D"]
+script = ExtResource("1_sh")
+slot_size = 3
+
+[node name="Structure" type="StaticBody3D" parent="."]
+
+[node name="Base" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.125, 0)
+mesh = SubResource("CylinderMesh_base")
+
+[node name="Pillar" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.575, 0)
+mesh = SubResource("CylinderMesh_pillar")
+
+[node name="RuneRing" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
+mesh = SubResource("CylinderMesh_ring")
+
+[node name="GoldTop" type="MeshInstance3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+mesh = SubResource("CylinderMesh_top")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Structure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CylinderShape3D_ped")
+
+[node name="Slots" type="Node3D" parent="."]
+
+[node name="Slot" parent="Slots" instance=ExtResource("6_sl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 0)
+size_class = 3
+
+[node name="GlassCloche" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.28, 0)
+mesh = SubResource("CylinderMesh_glass")
+
+[node name="VaultGlow" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0)
+light_color = Color(0.25, 0.85, 1.0, 1)
+light_energy = 2.0
+shadow_enabled = true
+omni_range = 5.0
+
+[node name="Sign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.85, 0)
+billboard = 1
+font_size = 28
+outline_size = 8

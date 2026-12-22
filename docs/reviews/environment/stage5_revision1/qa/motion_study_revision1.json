@@ -1,0 +1,1560 @@
+{
+ "schema": "meridian_nexus_stage5_revision1_motion_study_v1",
+ "stage": 5,
+ "revision": 1,
+ "generated": "2026-12-13T18:40:58.060150+00:00",
+ "blend": {
+  "path": "assets/source/architecture/meridian_nexus/meridian_nexus_stage5_revision1.blend"
+ },
+ "method": {
+  "step_deg": 15.0,
+  "angles": [
+   0.0,
+   15.0,
+   30.0,
+   45.0,
+   60.0,
+   75.0,
+   90.0,
+   105.0,
+   120.0,
+   135.0,
+   150.0,
+   165.0,
+   180.0,
+   195.0,
+   210.0,
+   225.0,
+   240.0,
+   255.0,
+   270.0,
+   285.0,
+   300.0,
+   315.0,
+   330.0,
+   345.0
+  ],
+  "moving_parts": "pivot descendants, evaluated mesh at each step",
+  "overlap": "BVHTree triangle-pair overlap against every static Stage 5 mesh and the preserved globe",
+  "distance": "bidirectional nearest-surface sample",
+  "excluded": "claw settings, because the shells are seated in them by design",
+  "restored_rotation": true
+ },
+ "criteria": {
+  "max_overlap_triangles": 0,
+  "body_clearance_m": 0.01,
+  "mount_clearance_m": 0.005,
+  "trunnion_clearance_m": 0.0035
+ },
+ "step_deg": 15.0,
+ "minimums": {
+  "body_clearance_m": 0.026136,
+  "mount_clearance_m": 0.127159,
+  "trunnion_clearance_m": 0.004
+ },
+ "records": {
+  "oblique_ring": {
+   "pivot": "MN5 | Pivot | Oblique ring",
+   "axis": "LOCAL_Z",
+   "angles_deg": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0,
+    105.0,
+    120.0,
+    135.0,
+    150.0,
+    165.0,
+    180.0,
+    195.0,
+    210.0,
+    225.0,
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0
+   ],
+   "min_body_clearance_m": 0.026136,
+   "min_mount_clearance_m": 0.127159,
+   "max_overlap_triangles": 0,
+   "rows": [
+    {
+     "angle_deg": 0.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420276,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413746,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064661,
+      "MN5R | Element | Arcane containment shell": 0.026282,
+      "MN5R | Element | Arcane elemental core": 0.105431
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 15.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.37204,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.37204,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.33291,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 30.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372068,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372067,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026194,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026194,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost mount shoe": 0.332955,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane mount shoe": 0.454975,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 45.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420276,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413746,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064662,
+      "MN5R | Element | Arcane containment shell": 0.026282,
+      "MN5R | Element | Arcane elemental core": 0.105431
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 60.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.37204,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.372039,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.332909,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 75.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372068,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372068,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026194,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026194,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane mount shoe": 0.454975,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 90.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420276,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413746,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064662,
+      "MN5R | Element | Arcane containment shell": 0.026282,
+      "MN5R | Element | Arcane elemental core": 0.105431
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 105.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372039,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.372039,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.332909,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 120.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372067,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372067,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026194,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026194,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332955,
+      "MN5 | Element | Fire mount arm": 0.127427,
+      "MN5 | Element | Frost mount shoe": 0.332955,
+      "MN5 | Element | Frost mount arm": 0.127427,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458191,
+      "MN5 | Element | Arcane mount shoe": 0.454975,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 135.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420276,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413746,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064661,
+      "MN5R | Element | Arcane containment shell": 0.026282,
+      "MN5R | Element | Arcane elemental core": 0.105431
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 150.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.37204,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.372039,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.33291,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 165.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372068,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372067,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026194,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026194,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127427,
+      "MN5 | Element | Frost mount shoe": 0.332955,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458191,
+      "MN5 | Element | Arcane mount shoe": 0.454974,
+      "MN5 | Element | Arcane mount arm": 0.458191
+     }
+    },
+    {
+     "angle_deg": 180.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420276,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413746,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064662,
+      "MN5R | Element | Arcane containment shell": 0.026282,
+      "MN5R | Element | Arcane elemental core": 0.105432
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 195.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.37204,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.37204,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.33291,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 210.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372068,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372068,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026194,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026194,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane mount shoe": 0.454975,
+      "MN5 | Element | Arcane mount arm": 0.458191
+     }
+    },
+    {
+     "angle_deg": 225.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420276,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413746,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064662,
+      "MN5R | Element | Arcane containment shell": 0.026282,
+      "MN5R | Element | Arcane elemental core": 0.105431
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 240.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.37204,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.37204,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.33291,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 255.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372068,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372067,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026194,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026193,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost mount shoe": 0.332955,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane mount shoe": 0.454975,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 270.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420277,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413747,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064661,
+      "MN5R | Element | Arcane containment shell": 0.026281,
+      "MN5R | Element | Arcane elemental core": 0.105431
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 285.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.37204,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.37204,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.33291,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 300.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372068,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372067,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026193,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026193,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane mount shoe": 0.454975,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    },
+    {
+     "angle_deg": 315.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372063,
+      "MN5R | Element | Fire elemental core": 0.420276,
+      "MN5R | Element | Frost containment shell": 0.372063,
+      "MN5R | Element | Frost elemental core": 0.413746,
+      "MN5R | Element | Nature containment shell": 0.026282,
+      "MN5R | Element | Nature elemental core": 0.064661,
+      "MN5R | Element | Arcane containment shell": 0.026282,
+      "MN5R | Element | Arcane elemental core": 0.105431
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127518,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127518,
+      "MN5 | Element | Nature mount shoe": 0.454981,
+      "MN5 | Element | Nature mount arm": 0.458204,
+      "MN5 | Element | Arcane mount shoe": 0.454981,
+      "MN5 | Element | Arcane mount arm": 0.458204
+     }
+    },
+    {
+     "angle_deg": 330.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.37204,
+      "MN5R | Element | Fire elemental core": 0.420301,
+      "MN5R | Element | Frost containment shell": 0.372039,
+      "MN5R | Element | Frost elemental core": 0.413744,
+      "MN5R | Element | Nature containment shell": 0.026136,
+      "MN5R | Element | Nature elemental core": 0.064583,
+      "MN5R | Element | Arcane containment shell": 0.026136,
+      "MN5R | Element | Arcane elemental core": 0.105543
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.33291,
+      "MN5 | Element | Fire mount arm": 0.127159,
+      "MN5 | Element | Frost mount shoe": 0.33291,
+      "MN5 | Element | Frost mount arm": 0.127159,
+      "MN5 | Element | Nature mount shoe": 0.454973,
+      "MN5 | Element | Nature mount arm": 0.458216,
+      "MN5 | Element | Arcane mount shoe": 0.454973,
+      "MN5 | Element | Arcane mount arm": 0.458216
+     }
+    },
+    {
+     "angle_deg": 345.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.372068,
+      "MN5R | Element | Fire elemental core": 0.420293,
+      "MN5R | Element | Frost containment shell": 0.372068,
+      "MN5R | Element | Frost elemental core": 0.413722,
+      "MN5R | Element | Nature containment shell": 0.026194,
+      "MN5R | Element | Nature elemental core": 0.064531,
+      "MN5R | Element | Arcane containment shell": 0.026194,
+      "MN5R | Element | Arcane elemental core": 0.105595
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.332956,
+      "MN5 | Element | Fire mount arm": 0.127428,
+      "MN5 | Element | Frost mount shoe": 0.332956,
+      "MN5 | Element | Frost mount arm": 0.127428,
+      "MN5 | Element | Nature mount shoe": 0.454975,
+      "MN5 | Element | Nature mount arm": 0.458192,
+      "MN5 | Element | Arcane mount shoe": 0.454975,
+      "MN5 | Element | Arcane mount arm": 0.458192
+     }
+    }
+   ]
+  },
+  "ecliptic_ring": {
+   "pivot": "MN5 | Pivot | Ecliptic ring",
+   "axis": "LOCAL_Z",
+   "angles_deg": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0,
+    105.0,
+    120.0,
+    135.0,
+    150.0,
+    165.0,
+    180.0,
+    195.0,
+    210.0,
+    225.0,
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0
+   ],
+   "min_body_clearance_m": 0.299185,
+   "min_mount_clearance_m": 0.19652,
+   "max_overlap_triangles": 0,
+   "rows": [
+    {
+     "angle_deg": 0.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299185,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217384,
+      "MN5R | Element | Nature elemental core": 1.271979,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313069,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196532,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 15.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272,
+      "MN5R | Element | Arcane containment shell": 1.217378,
+      "MN5R | Element | Arcane elemental core": 1.275626
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313062,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048114,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048114,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 30.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299187,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370427,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.21736,
+      "MN5R | Element | Arcane elemental core": 1.275613
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.801851
+     }
+    },
+    {
+     "angle_deg": 45.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299185,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217384,
+      "MN5R | Element | Nature elemental core": 1.27198,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313068,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196532,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 60.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272,
+      "MN5R | Element | Arcane containment shell": 1.217378,
+      "MN5R | Element | Arcane elemental core": 1.275626
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313061,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048114,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048114,
+      "MN5 | Element | Arcane mount arm": 0.801867
+     }
+    },
+    {
+     "angle_deg": 75.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299187,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370426,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.217361,
+      "MN5R | Element | Arcane elemental core": 1.275614
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.801851,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.801851
+     }
+    },
+    {
+     "angle_deg": 90.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217384,
+      "MN5R | Element | Nature elemental core": 1.27198,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313068,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 105.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272001,
+      "MN5R | Element | Arcane containment shell": 1.217379,
+      "MN5R | Element | Arcane elemental core": 1.275627
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313062,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048113,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048114,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 120.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299187,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370426,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.21736,
+      "MN5R | Element | Arcane elemental core": 1.275613
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 135.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299185,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217385,
+      "MN5R | Element | Nature elemental core": 1.27198,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313068,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 150.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272,
+      "MN5R | Element | Arcane containment shell": 1.217379,
+      "MN5R | Element | Arcane elemental core": 1.275627
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313062,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048113,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048113,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 165.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299187,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370427,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.21736,
+      "MN5R | Element | Arcane elemental core": 1.275613
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 180.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217384,
+      "MN5R | Element | Nature elemental core": 1.27198,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313068,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 195.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272,
+      "MN5R | Element | Arcane containment shell": 1.217378,
+      "MN5R | Element | Arcane elemental core": 1.275626
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313062,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048113,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048113,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 210.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299187,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370427,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.21736,
+      "MN5R | Element | Arcane elemental core": 1.275613
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.801851
+     }
+    },
+    {
+     "angle_deg": 225.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217384,
+      "MN5R | Element | Nature elemental core": 1.271979,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313068,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 240.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272,
+      "MN5R | Element | Arcane containment shell": 1.217378,
+      "MN5R | Element | Arcane elemental core": 1.275626
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313061,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048113,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048113,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 255.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299187,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370427,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.21736,
+      "MN5R | Element | Arcane elemental core": 1.275613
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 270.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299185,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217384,
+      "MN5R | Element | Nature elemental core": 1.27198,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313068,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 285.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299186,
+      "MN5R | Element | Fire elemental core": 0.359376,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272,
+      "MN5R | Element | Arcane containment shell": 1.217378,
+      "MN5R | Element | Arcane elemental core": 1.275626
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313062,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048113,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048113,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 300.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299188,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370427,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.21736,
+      "MN5R | Element | Arcane elemental core": 1.275613
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    },
+    {
+     "angle_deg": 315.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299185,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370428,
+      "MN5R | Element | Nature containment shell": 1.217384,
+      "MN5R | Element | Nature elemental core": 1.27198,
+      "MN5R | Element | Arcane containment shell": 1.217384,
+      "MN5R | Element | Arcane elemental core": 1.275649
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313068,
+      "MN5 | Element | Fire mount arm": 0.196532,
+      "MN5 | Element | Frost mount shoe": 0.313069,
+      "MN5 | Element | Frost mount arm": 0.196533,
+      "MN5 | Element | Nature mount shoe": 1.04811,
+      "MN5 | Element | Nature mount arm": 0.801902,
+      "MN5 | Element | Arcane mount shoe": 1.04811,
+      "MN5 | Element | Arcane mount arm": 0.801902
+     }
+    },
+    {
+     "angle_deg": 330.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299186,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299186,
+      "MN5R | Element | Frost elemental core": 0.370423,
+      "MN5R | Element | Nature containment shell": 1.217378,
+      "MN5R | Element | Nature elemental core": 1.272,
+      "MN5R | Element | Arcane containment shell": 1.217378,
+      "MN5R | Element | Arcane elemental core": 1.275626
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313062,
+      "MN5 | Element | Fire mount arm": 0.19652,
+      "MN5 | Element | Frost mount shoe": 0.313062,
+      "MN5 | Element | Frost mount arm": 0.196521,
+      "MN5 | Element | Nature mount shoe": 1.048113,
+      "MN5 | Element | Nature mount arm": 0.801866,
+      "MN5 | Element | Arcane mount shoe": 1.048113,
+      "MN5 | Element | Arcane mount arm": 0.801866
+     }
+    },
+    {
+     "angle_deg": 345.0,
+     "overlap_errors": [],
+     "non_zero_overlap_objects": {},
+     "body_clearance_m": {
+      "MN5R | Element | Fire containment shell": 0.299187,
+      "MN5R | Element | Fire elemental core": 0.359375,
+      "MN5R | Element | Frost containment shell": 0.299188,
+      "MN5R | Element | Frost elemental core": 0.370426,
+      "MN5R | Element | Nature containment shell": 1.21736,
+      "MN5R | Element | Nature elemental core": 1.272008,
+      "MN5R | Element | Arcane containment shell": 1.21736,
+      "MN5R | Element | Arcane elemental core": 1.275613
+     },
+     "mount_clearance_m": {
+      "MN5 | Element | Fire mount shoe": 0.313067,
+      "MN5 | Element | Fire mount arm": 0.196526,
+      "MN5 | Element | Frost mount shoe": 0.313068,
+      "MN5 | Element | Frost mount arm": 0.196527,
+      "MN5 | Element | Nature mount shoe": 1.04816,
+      "MN5 | Element | Nature mount arm": 0.80185,
+      "MN5 | Element | Arcane mount shoe": 1.04816,
+      "MN5 | Element | Arcane mount arm": 0.80185
+     }
+    }
+   ]
+  },
+  "globe": {
+   "pivot": "GlobePivot",
+   "axis": "LOCAL_Z",
+   "angles_deg": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0,
+    105.0,
+    120.0,
+    135.0,
+    150.0,
+    165.0,
+    180.0,
+    195.0,
+    210.0,
+    225.0,
+    240.0,
+    255.0,
+    270.0,
+    285.0,
+    300.0,
+    315.0,
+    330.0,
+    345.0
+   ],
+   "min_trunnion_clearance_m": 0.004,
+   "max_overlap_triangles": 0,
+   "rows": [
+    {
+     "angle_deg": 0.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 15.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 30.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 45.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 60.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 75.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 90.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 105.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 120.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 135.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 150.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 165.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 180.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 195.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 210.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 225.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 240.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 255.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 270.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 285.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 300.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 315.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 330.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    },
+    {
+     "angle_deg": 345.0,
+     "overlap_errors": [],
+     "trunnion_clearance_m": {
+      "MN5 | Spindle | South trunnion": 0.004,
+      "MN5 | Spindle | North trunnion": 0.004
+     }
+    }
+   ]
+  }
+ },
+ "failures": [],
+ "pass": true,
+ "limits": [
+  "The sweep proves sampled positions at 15 degree steps, not continuous motion.",
+  "Rotational symmetry of each band makes the sampled envelope representative, but the discrete graduation and key geometry is only sampled at these steps.",
+  "Claw settings are intentionally embedded in the shells and are excluded from the clearance threshold."
+ ]
+}

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ba2xhc52c0x6s"]
+
+[ext_resource type="PackedScene" uid="uid://b4jl3sekrbirt" path="res://models/book.glb" id="1_mudvb"]
+
+[node name="book" unique_id=1402321509 instance=ExtResource("1_mudvb")]
+
+[node name="TitleLabel" type="Label3D" parent="." index="2" unique_id=442090632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.062734336, 0.015517298)
+pixel_size = 0.0005
+outline_modulate = Color(0.9514076, 0.9514076, 0.9514076, 0)
+text = "Book Name"
+font_size = 22
+outline_size = 15

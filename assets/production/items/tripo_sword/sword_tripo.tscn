@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/production/items/tripo_sword/fantasy_sword_3d_model.fbx" id="1_fbx"]
+[ext_resource type="Material" path="res://assets/production/items/tripo_sword/tripo_sword_mat.tres" id="2_mat"]
+
+[node name="SwordTripo" type="Node3D"]
+
+[node name="Model" parent="." instance=ExtResource("1_fbx")]
+transform = Transform3D(0.295076, -0.274266, 0.000379, -0.274266, -0.295076, 0.000408, 0, -0.000557, -0.402854, 0.14707, 0.138306, 0.002729)
+
+[node name="tripo_node_e26c6819" parent="Model" index="0"]
+surface_material_override/0 = ExtResource("2_mat")
